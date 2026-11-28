@@ -2062,7 +2062,11 @@
           "session_key": 11424,
           "session_name": "Qualifying",
           "session_type": "Qualifying",
-          "date_start": "2026-11-28T18:00:00+00:00"
+          "date_start": "2026-11-28T18:00:00+00:00",
+          "weather": {
+            "temp": 22.6,
+            "weather_code": 1
+          }
         },
         {
           "session_key": 11428,
