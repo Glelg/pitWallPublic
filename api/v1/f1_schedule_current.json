@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "last_updated": "2026-11-28T13:32:27.606024Z",
+    "last_updated": "2026-11-28T16:02:24.649630Z",
     "year": 2026,
     "total_meetings": 27
   },
@@ -2055,7 +2055,7 @@
           "date_start": "2026-11-28T14:30:00+00:00",
           "weather": {
             "temp": 25.1,
-            "weather_code": 0
+            "weather_code": 1
           }
         },
         {
