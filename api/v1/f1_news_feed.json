@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "last_updated": "2026-11-28T21:32:32.233435Z",
+    "last_updated": "2026-11-28T22:02:34.121785Z",
     "total_news": 22
   },
   "news": [
@@ -12,6 +12,24 @@
       "source_name": "Sky Sports",
       "image_url": "https://e2.365dm.com/26/11/1920x1080/skysports-george-russell-mercedes_7419131.jpg?20261128192021",
       "published_at": 1795900500000
+    },
+    {
+      "id": "https://www.motorsport.com/f1/news/ferrari-floored-by-poor-qatar-gp-pace-were-closer-to-racing-bulls-than-to-red-bull/10878854/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "title": "Ferrari floored by poor Qatar GP pace: \"We're closer to Racing Bulls than to Red Bull\"",
+      "snippet": "Ferrari is chasing answers why its pace over the Qatar Grand Prix weekend has been so poor, effectively fighting Racing Bulls in the Formula 1 midfield.Charles Leclerc qualified seventh, a full second off polesitter George Russell in the dominant Mercedes, with Lewis Hamilton splitting the Racing Bulls cars of Arvid Lindblad and Liam Lawson in ninth.Qatar's twisty, high downforce Lusail ...Keep reading",
+      "link": "https://www.motorsport.com/f1/news/ferrari-floored-by-poor-qatar-gp-pace-were-closer-to-racing-bulls-than-to-red-bull/10878854/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "source_name": "Motorsport",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/YK15VXB0/s6/charles-leclerc-ferrari.jpg",
+      "published_at": 1795902858000
+    },
+    {
+      "id": "https://www.motorsport.com/f1/news/f1-2026-qualifying-head-to-head-qatar-gp/10878850/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "title": "F1 2026 qualifying head-to-head: Qatar GP",
+      "snippet": "After every Formula 1 qualifying session, Motorsport.com publishes each team's qualifying record in terms of team-mate battles.This record is based exclusively on qualifying results so that grid penalties don't alter the statistics.When a driver can't put in a representative lap time due to a technical issue or an incident, this will be mentioned in the table.Read ...Keep reading",
+      "link": "https://www.motorsport.com/f1/news/f1-2026-qualifying-head-to-head-qatar-gp/10878850/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "source_name": "Motorsport",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/YP74peG2/s6/george-russell-mercedes-andrea.jpg",
+      "published_at": 1795901804000
     },
     {
       "id": "https://www.motorsport.com/f1/news/fia-president-faces-criticism-as-question-to-george-russell-and-lando-norris-goes-viral/10878845/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
@@ -86,15 +104,6 @@
       "published_at": 1795895946000
     },
     {
-      "id": "https://www.skysports.com/watch/video/13617781/qatar-grand-prix-qualifying-highlights",
-      "title": "Qatar Grand Prix - Qualifying Highlights",
-      "snippet": "Highlights from qualifying at the 2026 Qatar Grand Prix.",
-      "link": "https://www.skysports.com/watch/video/13617781/qatar-grand-prix-qualifying-highlights",
-      "source_name": "Sky Sports",
-      "image_url": "https://e1.365dm.com/26/11/1920x1080/skysports-qualifying-highlights_7419127.jpg?20261128191315",
-      "published_at": 1795893180000
-    },
-    {
       "id": "https://www.autosport.com/f1/news/f1-qatar-gp-fp3-report/10878646/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
       "title": "F1 Qatar GP: Antonelli takes clean sweep of top spot in practice",
       "snippet": "Kimi Antonelli has handed Mercedes a clean sweep of Qatar Grand Prix practice sessions as the Silver Arrows head to Formula 1 qualifying with a huge advantage.George Russell went quickest before halfway as teams embarked on soft-tyre runs as Mercedes' continued its ominous form on the high-downforce motorcycle circuit of Lusail, only for Antonelli to take another chunk out of that lap time in ...Keep reading",
@@ -165,15 +174,6 @@
       "source_name": "Sky Sports",
       "image_url": "https://e1.365dm.com/26/11/1920x1080/skysports-f1-charles-leclerc_7418175.jpg?20261127200429",
       "published_at": 1795810800000
-    },
-    {
-      "id": "https://www.motorsport.com/f1/news/max-verstappen-feels-a-disconnect-as-red-bull-looks-to-solve-massive-limitation-in-qatar-gp-practice/10878436/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "title": "Max Verstappen feels a “disconnect” as Red Bull looks to solve “massive limitation” in Qatar GP practice",
-      "snippet": "A week after Max Verstappen's victory in Las Vegas, a completely different challenge awaits this weekend. While the street circuit along the Strip was characterised by long straights interspersed with slow corners, the Lusail International Circuit is almost the exact opposite.Apart from Turn 6 – the only slow corner on the circuit – the track predominantly features high-speed corners, and ...Keep reading",
-      "link": "https://www.motorsport.com/f1/news/max-verstappen-feels-a-disconnect-as-red-bull-looks-to-solve-massive-limitation-in-qatar-gp-practice/10878436/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "source_name": "Motorsport",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/2dEoRawY/s6/max-verstappen-red-bull-racing.jpg",
-      "published_at": 1795810418000
     },
     {
       "id": "https://www.bbc.co.uk/sport/formula1/articles/cqpv903y40jko?at_medium=RSS&at_campaign=rss",
