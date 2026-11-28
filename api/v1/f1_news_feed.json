@@ -1,26 +1,62 @@
 {
   "metadata": {
-    "last_updated": "2026-11-28T19:32:19.271083Z",
+    "last_updated": "2026-11-28T20:02:26.535908Z",
     "total_news": 22
   },
   "news": [
     {
-      "id": "https://www.autosport.com/f1/news/f1-qatar-gp-russell-beats-antonelli-to-pole/10878742/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "title": "F1 Qatar GP: Russell beats Antonelli to pole",
-      "snippet": "George Russell has grabbed an emphatic pole for Formula 1's Qatar Grand Prix, defeating team-mate Kimi Antonelli as Mercedes blitzed the competition in Doha.On the demanding, high-downforce circuit of Lusail, Mercedes proved a step ahead of the competition in every session over the weekend, and the Silver Arrows capitalised on their cornering advantage by locking out the front ...Keep reading",
-      "link": "https://www.autosport.com/f1/news/f1-qatar-gp-russell-beats-antonelli-to-pole/10878742/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "source_name": "Autosport",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/6zoDagl0/s6/george-russell-mercedes-2.jpg",
-      "published_at": 1795893317000
+      "id": "https://www.bbc.co.uk/sport/formula1/articles/ckz74rr521xpo?at_medium=RSS&at_campaign=rss",
+      "title": "Russell beats champion Antonelli to Qatar pole",
+      "snippet": "George Russell leads Kimi Antonelli to a one-two as Mercedes dominated qualifying at the Qatar Grand Prix.",
+      "link": "https://www.bbc.co.uk/sport/formula1/articles/ckz74rr521xpo?at_medium=RSS&at_campaign=rss",
+      "source_name": "BBC Sport",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e154/live/a0c68de0-eb64-11f1-810a-596661ce907b.jpg",
+      "published_at": 1795893477000
     },
     {
-      "id": "https://www.motorsport.com/f1/news/f1-qatar-gp-fp3-report/10878644/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "title": "F1 Qatar GP: Kimi Antonelli completes practice clean sweep as Mercedes dominates",
-      "snippet": "Kimi Antonelli has handed Mercedes a clean sweep of Qatar GP practice sessions as the Silver Arrows head to qualifying with a huge advantage.Russell went quickest before halfway as teams embarked on soft-tyre runs with Mercedes continuing its ominous form on the high-downforce motorcycle circuit of Lusail, only for Antonelli to take another chunk out of that laptime in the second ...Keep reading",
-      "link": "https://www.motorsport.com/f1/news/f1-qatar-gp-fp3-report/10878644/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "id": "https://www.motorsport.com/f1/news/red-bulls-isack-hadjar-explains-cockpit-bouncing-during-qatar-f1-qualifying/10878775/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "title": "Red Bull's Isack Hadjar explains cockpit bouncing during Qatar F1 qualifying",
+      "snippet": "Red Bull Formula 1 driver Isack Hadjar has admitted he was bouncing around in the cockpit like a karting driver during qualifying for the Qatar Grand Prix, in an attempt to find more speed on the straights.Bouncing back and forth in the seat is a trick many drivers pick up in karting, where it is used to try to squeeze a little extra speed out of the kart.Speaking to Sky Sports after the ...Keep reading",
+      "link": "https://www.motorsport.com/f1/news/red-bulls-isack-hadjar-explains-cockpit-bouncing-during-qatar-f1-qualifying/10878775/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
       "source_name": "Motorsport",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/2GdKBMrY/s6/andrea-kimi-antonelli-mercedes-2.jpg",
-      "published_at": 1795880368000
+      "image_url": "https://cdn-1.motorsport.com/images/amp/6n7bejo0/s6/isack-hadjar-red-bull-racing-a10878775-b707-2.jpg",
+      "published_at": 1795896043000
+    },
+    {
+      "id": "https://www.autosport.com/f1/news/why-mercedes-caused-an-unhappy-kimi-antonelli-in-q3-at-f1s-qatar-gp/10878769/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "title": "Why Mercedes caused an unhappy Antonelli in Q3 at F1's Qatar GP",
+      "snippet": "Mercedes boss Toto Wolff has explained why his team went against the wishes of an unhappy Kimi Antonelli during qualifying for the Formula 1 Qatar Grand Prix.The Silver Arrows took 1-2 for Sunday’s grid with George Russell on pole ahead of Antonelli, who trailed his team-mate by 0.128s while McLaren’s Lando Norris took third.Despite it being a strong performance from Mercedes ...Keep reading",
+      "link": "https://www.autosport.com/f1/news/why-mercedes-caused-an-unhappy-kimi-antonelli-in-q3-at-f1s-qatar-gp/10878769/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "source_name": "Autosport",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/0LdeXpJ0/s6/andrea-kimi-antonelli-mercedes-2.jpg",
+      "published_at": 1795895946000
+    },
+    {
+      "id": "https://www.motorsport.com/f1/news/toto-wolff-stands-firm-after-antonellis-furious-qatar-qualifying-radio-sometimes-its-feasible-somet/10878751/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "title": "Toto Wolff stands firm after Kimi Antonelli’s furious Qatar qualifying radio",
+      "snippet": "Mercedes locked out the front row of the Qatar Grand Prix for the first time since Canada in May, yet the mood inside the championship-winning garage after Saturday night qualifying wasn't overly calm.Having topped FP1, FP2, and FP3 at the Losail International Circuit, 2026 World Champion Kimi Antonelli saw pole slip away to team-mate George Russell, whose opening Q3 banker of 1m21.695s stood ...Keep reading",
+      "link": "https://www.motorsport.com/f1/news/toto-wolff-stands-firm-after-antonellis-furious-qatar-qualifying-radio-sometimes-its-feasible-somet/10878751/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "source_name": "Motorsport",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/27NooQX0/s6/toto-wolff-mercedes-a10878751-b705-2.jpg",
+      "published_at": 1795895702000
+    },
+    {
+      "id": "https://www.skysports.com/watch/video/13617781/qatar-grand-prix-qualifying-highlights",
+      "title": "Qatar Grand Prix - Qualifying Highlights",
+      "snippet": "Highlights from qualifying at the 2026 Qatar Grand Prix.",
+      "link": "https://www.skysports.com/watch/video/13617781/qatar-grand-prix-qualifying-highlights",
+      "source_name": "Sky Sports",
+      "image_url": "https://e1.365dm.com/26/11/1920x1080/skysports-qualifying-highlights_7419127.jpg?20261128191315",
+      "published_at": 1795893180000
+    },
+    {
+      "id": "https://www.autosport.com/f1/news/f1-qatar-gp-fp3-report/10878646/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "title": "F1 Qatar GP: Antonelli takes clean sweep of top spot in practice",
+      "snippet": "Kimi Antonelli has handed Mercedes a clean sweep of Qatar Grand Prix practice sessions as the Silver Arrows head to Formula 1 qualifying with a huge advantage.George Russell went quickest before halfway as teams embarked on soft-tyre runs as Mercedes' continued its ominous form on the high-downforce motorcycle circuit of Lusail, only for Antonelli to take another chunk out of that lap time in ...Keep reading",
+      "link": "https://www.autosport.com/f1/news/f1-qatar-gp-fp3-report/10878646/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "source_name": "Autosport",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/0Zq8mQ86/s6/andrea-kimi-antonelli-mercedes-2.jpg",
+      "published_at": 1795880213000
     },
     {
       "id": "https://www.motorsport.com/f1/news/fia-considering-return-of-drs-alongside-push-to-pass-for-f1-in-2030/10878475/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
@@ -86,15 +122,6 @@
       "published_at": 1795810800000
     },
     {
-      "id": "https://www.motorsport.com/f1/news/max-verstappen-feels-a-disconnect-as-red-bull-looks-to-solve-massive-limitation-in-qatar-gp-practice/10878436/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "title": "Max Verstappen feels a “disconnect” as Red Bull looks to solve “massive limitation” in Qatar GP practice",
-      "snippet": "A week after Max Verstappen's victory in Las Vegas, a completely different challenge awaits this weekend. While the street circuit along the Strip was characterised by long straights interspersed with slow corners, the Lusail International Circuit is almost the exact opposite.Apart from Turn 6 – the only slow corner on the circuit – the track predominantly features high-speed corners, and ...Keep reading",
-      "link": "https://www.motorsport.com/f1/news/max-verstappen-feels-a-disconnect-as-red-bull-looks-to-solve-massive-limitation-in-qatar-gp-practice/10878436/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "source_name": "Motorsport",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/2dEoRawY/s6/max-verstappen-red-bull-racing.jpg",
-      "published_at": 1795810418000
-    },
-    {
       "id": "https://www.motorsport.com/f1/news/lando-norris-mercedes-at-a-different-level-in-qatar/10878432/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
       "title": "Lando Norris: Mercedes “at a different level” in Qatar",
       "snippet": "Both practice sessions on Friday at the Formula 1 Qatar Grand Prix ended with new world champion Kimi Antonelli and his Mercedes team-mate George Russell in a closely matched 1-2, but nobody else could match their blistering pace around this high-speed circuit.Russell was half a second off Antonelli in the less representative first session, held during hotter daylight hours, but he found the ...Keep reading",
@@ -102,6 +129,15 @@
       "source_name": "Motorsport",
       "image_url": "https://cdn-1.motorsport.com/images/amp/0qgKmZkY/s6/george-russell-mercedes.jpg",
       "published_at": 1795809877000
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/formula1/articles/cqpv903y40jko?at_medium=RSS&at_campaign=rss",
+      "title": "Mercedes set pace in eventful Qatar second practice",
+      "snippet": "World champion Kimi Antonelli sets the pace ahead of Mercedes team-mate George Russell in a disrupted second practice at the Qatar Grand Prix.",
+      "link": "https://www.bbc.co.uk/sport/formula1/articles/cqpv903y40jko?at_medium=RSS&at_campaign=rss",
+      "source_name": "BBC Sport",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/30ee/live/355b1d70-ea90-11f1-a739-457c2295eaba.jpg",
+      "published_at": 1795809006000
     },
     {
       "id": "https://www.skysports.com/f1/live-blog/12433/12466779/f1-news-rumours-and-gossip-formula-1-latest-updates-on-teams-driver-transfer-market-and-contracts",
@@ -118,17 +154,17 @@
       "snippet": "All the key BBC coverage details for the Qatar Grand Prix, which takes place from 27 to 29 November.",
       "link": "https://www.bbc.co.uk/sport/formula1/articles/cjzx912pyekdo?at_medium=RSS&at_campaign=rss",
       "source_name": "BBC Sport",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/17e7/live/e3d9fed0-ea94-11f1-8d0e-57e68ad3d9a9.jpg",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3a64/live/48765400-eb63-11f1-810a-596661ce907b.jpg",
       "published_at": 1795806327000
     },
     {
-      "id": "https://www.autosport.com/f1/news/f1-qatar-gp-fp2-report/10878347/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "title": "F1 Qatar GP: Antonelli remains on top in FP2 stalled by two red flags",
-      "snippet": "Kimi Antonelli has swept Friday's running at Formula 1's Qatar Grand Prix in Doha after topping a second practice session that was interrupted by two red flags.Second practice in the cooler evening conditions presented more relevant conditions ahead of Saturday's qualifying session around the same time, with the track temperatures around 10 degrees lower than the afternoon's sweltering FP1 ...Keep reading",
-      "link": "https://www.autosport.com/f1/news/f1-qatar-gp-fp2-report/10878347/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "source_name": "Autosport",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/6x7LeR4Y/s6/andrea-kimi-antonelli-mercedes-3.jpg",
-      "published_at": 1795803655000
+      "id": "https://www.skysports.com/watch/video/13617299/qatar-grand-prix-practice-highlights",
+      "title": "Big spins and Verstappen-Hamilton near miss in dramatic Qatar practice",
+      "snippet": "Highlights from Friday's practice sessions at the Qatar Grand Prix.",
+      "link": "https://www.skysports.com/watch/video/13617299/qatar-grand-prix-practice-highlights",
+      "source_name": "Sky Sports",
+      "image_url": "https://e1.365dm.com/26/11/1920x1080/skysports-motorsport-f1_7418111.jpg?20261127182826",
+      "published_at": 1795803960000
     },
     {
       "id": "https://www.motorsport.com/f1/news/fia-confirms-f1-engine-freeze-and-imposes-testing-restrictions-ahead-of-v8-return/10878333/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
@@ -165,42 +201,6 @@
       "source_name": "Autosport",
       "image_url": "https://cdn-1.motorsport.com/images/amp/YK15zBk0/s6/fernando-alonso-aston-martin-r.jpg",
       "published_at": 1795777427000
-    },
-    {
-      "id": "https://www.bbc.co.uk/sport/formula1/articles/cqkgr0elvl5zo?at_medium=RSS&at_campaign=rss",
-      "title": "Bottas' stay at Cadillac confirmed for 2027",
-      "snippet": "Valtteri Bottas is retained by Cadillac for the 2027 Formula 1 season.",
-      "link": "https://www.bbc.co.uk/sport/formula1/articles/cqkgr0elvl5zo?at_medium=RSS&at_campaign=rss",
-      "source_name": "BBC Sport",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/caa0/live/585f6320-e393-11f1-b4f3-9f0685d52a1f.jpg",
-      "published_at": 1795036712000
-    },
-    {
-      "id": "https://www.bbc.co.uk/sport/formula1/articles/c60735md0jrpo?at_medium=RSS&at_campaign=rss",
-      "title": "Whatever happened to the diamond that went missing in F1 crash?",
-      "snippet": "Whatever happened to the diamond that went missing after the Formula 1 car it was attached to crashed?",
-      "link": "https://www.bbc.co.uk/sport/formula1/articles/c60735md0jrpo?at_medium=RSS&at_campaign=rss",
-      "source_name": "BBC Sport",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d8b0/live/da7ae610-deaa-11f1-8253-3f203a001288.jpg",
-      "published_at": 1794550340000
-    },
-    {
-      "id": "https://www.motorsport.com/f1/news/oliver-bearman-locks-in-haas-f1-seat-as-2027-grid-officially-set/10877802/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "title": "Oliver Bearman locks in Haas F1 seat as 2027 grid officially set",
-      "snippet": "Oliver Bearman will officially stay at Haas for the 2027 Formula 1 season after he and the team finally put pen to paper on a new deal.The American squad announced the renewal on Thursday, meaning the 21-year-old Briton will partner Brazilian rookie Rafael Camara at Haas next season.It means the 2027 grid is now complete ahead of the final two rounds of the 2026 campaign, one in which ...Keep reading",
-      "link": "https://www.motorsport.com/f1/news/oliver-bearman-locks-in-haas-f1-seat-as-2027-grid-officially-set/10877802/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "source_name": "Motorsport",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/YXyKMzx6/s6/oliver-bearman-haas.jpg",
-      "published_at": 1795683641000
-    },
-    {
-      "id": "https://www.autosport.com/f1/news/f1-las-vegas-gp-antonelli-tops-qualifying-but-verstappen-gets-pole/10876233/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "title": "F1 Las Vegas GP: Antonelli tops qualifying but Verstappen gets pole",
-      "snippet": "Max Verstappen will start on pole at the Formula 1 Las Vegas Grand Prix despite Kimi Antonelli going fastest - while Charles Leclerc and Lewis Hamilton both failed to make Q3. The 2026 world champion beat the Red Bull driver by 0.258s, but is set for a five-place grid drop due to a new internal combustion engine on his Mercedes. It came after Verstappen took provisional pole with a ...Keep reading",
-      "link": "https://www.autosport.com/f1/news/f1-las-vegas-gp-antonelli-tops-qualifying-but-verstappen-gets-pole/10876233/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "source_name": "Autosport",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/0rVPkgW0/s6/andrea-kimi-antonelli-mercedes-2.jpg",
-      "published_at": 1795238437000
     }
   ]
 }
