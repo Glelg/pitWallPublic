@@ -1,17 +1,17 @@
 {
   "metadata": {
-    "last_updated": "2026-11-28T19:03:19.973207Z",
+    "last_updated": "2026-11-28T19:32:19.271083Z",
     "total_news": 22
   },
   "news": [
     {
-      "id": "https://www.skysports.com/f1/live-blog/12433/13617474/f1-qatar-gp-qualifying-and-final-practice-updates-results-stream-and-highlights-from-formula-1-race-weekend-in-doha",
-      "title": "Qatar GP: Russell leads Antonelli in pole battle after first Q3 runs LIVE!",
-      "snippet": "",
-      "link": "https://www.skysports.com/f1/live-blog/12433/13617474/f1-qatar-gp-qualifying-and-final-practice-updates-results-stream-and-highlights-from-formula-1-race-weekend-in-doha",
-      "source_name": "Sky Sports",
-      "image_url": "https://e2.365dm.com/26/11/1920x1080/skysports-george-russell-mercedes_7419045.jpg?20261128180911",
-      "published_at": 1795885800000
+      "id": "https://www.autosport.com/f1/news/f1-qatar-gp-russell-beats-antonelli-to-pole/10878742/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "title": "F1 Qatar GP: Russell beats Antonelli to pole",
+      "snippet": "George Russell has grabbed an emphatic pole for Formula 1's Qatar Grand Prix, defeating team-mate Kimi Antonelli as Mercedes blitzed the competition in Doha.On the demanding, high-downforce circuit of Lusail, Mercedes proved a step ahead of the competition in every session over the weekend, and the Silver Arrows capitalised on their cornering advantage by locking out the front ...Keep reading",
+      "link": "https://www.autosport.com/f1/news/f1-qatar-gp-russell-beats-antonelli-to-pole/10878742/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "source_name": "Autosport",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/6zoDagl0/s6/george-russell-mercedes-2.jpg",
+      "published_at": 1795893317000
     },
     {
       "id": "https://www.motorsport.com/f1/news/f1-qatar-gp-fp3-report/10878644/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
@@ -167,15 +167,6 @@
       "published_at": 1795777427000
     },
     {
-      "id": "https://www.bbc.co.uk/sport/formula1/articles/cqlyj4yg366wo?at_medium=RSS&at_campaign=rss",
-      "title": "Antonelli fastest but penalty leaves Verstappen on pole",
-      "snippet": "Mercedes' Kimi Antonelli is fastest in qualifying for the Las Vegas Grand Prix but a grid penalty hands pole position to Red Bull's Max Verstappen.",
-      "link": "https://www.bbc.co.uk/sport/formula1/articles/cqlyj4yg366wo?at_medium=RSS&at_campaign=rss",
-      "source_name": "BBC Sport",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d5ba/live/bb976db0-e56f-11f1-b01f-57dbbf219200.jpg",
-      "published_at": 1795240450000
-    },
-    {
       "id": "https://www.bbc.co.uk/sport/formula1/articles/cqkgr0elvl5zo?at_medium=RSS&at_campaign=rss",
       "title": "Bottas' stay at Cadillac confirmed for 2027",
       "snippet": "Valtteri Bottas is retained by Cadillac for the 2027 Formula 1 season.",
@@ -201,6 +192,15 @@
       "source_name": "Motorsport",
       "image_url": "https://cdn-1.motorsport.com/images/amp/YXyKMzx6/s6/oliver-bearman-haas.jpg",
       "published_at": 1795683641000
+    },
+    {
+      "id": "https://www.autosport.com/f1/news/f1-las-vegas-gp-antonelli-tops-qualifying-but-verstappen-gets-pole/10876233/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "title": "F1 Las Vegas GP: Antonelli tops qualifying but Verstappen gets pole",
+      "snippet": "Max Verstappen will start on pole at the Formula 1 Las Vegas Grand Prix despite Kimi Antonelli going fastest - while Charles Leclerc and Lewis Hamilton both failed to make Q3. The 2026 world champion beat the Red Bull driver by 0.258s, but is set for a five-place grid drop due to a new internal combustion engine on his Mercedes. It came after Verstappen took provisional pole with a ...Keep reading",
+      "link": "https://www.autosport.com/f1/news/f1-las-vegas-gp-antonelli-tops-qualifying-but-verstappen-gets-pole/10876233/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "source_name": "Autosport",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/0rVPkgW0/s6/andrea-kimi-antonelli-mercedes-2.jpg",
+      "published_at": 1795238437000
     }
   ]
 }
