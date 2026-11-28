@@ -1,12 +1,12 @@
 {
   "metadata": {
-    "last_updated": "2026-11-28T18:33:15.544087Z",
+    "last_updated": "2026-11-28T19:03:19.973207Z",
     "total_news": 22
   },
   "news": [
     {
       "id": "https://www.skysports.com/f1/live-blog/12433/13617474/f1-qatar-gp-qualifying-and-final-practice-updates-results-stream-and-highlights-from-formula-1-race-weekend-in-doha",
-      "title": "Qatar GP Qualifying: Russell tops Q1 as Verstappen closes gap to Mercedes LIVE!",
+      "title": "Qatar GP: Russell leads Antonelli in pole battle after first Q3 runs LIVE!",
       "snippet": "",
       "link": "https://www.skysports.com/f1/live-blog/12433/13617474/f1-qatar-gp-qualifying-and-final-practice-updates-results-stream-and-highlights-from-formula-1-race-weekend-in-doha",
       "source_name": "Sky Sports",
@@ -66,15 +66,6 @@
       "source_name": "Motorsport",
       "image_url": "https://cdn-1.motorsport.com/images/amp/24QGyxNY/s6/gettyimages-2257247174.jpg",
       "published_at": 1795852803000
-    },
-    {
-      "id": "https://www.skysports.com/f1/live-blog/12433/13617151/f1-qatar-gp-live-friday-practice-updates-results-stream-highlights-from-formula-1-race-weekend-at-lusail-international-circuit",
-      "title": "Antonelli: Pole battle will be close between me and Russell",
-      "snippet": "",
-      "link": "https://www.skysports.com/f1/live-blog/12433/13617151/f1-qatar-gp-live-friday-practice-updates-results-stream-highlights-from-formula-1-race-weekend-at-lusail-international-circuit",
-      "source_name": "Sky Sports",
-      "image_url": "https://e1.365dm.com/26/11/1920x1080/skysports-f1-kimi-antonelli_7417890.jpg?20261127142554",
-      "published_at": 1795809000000
     },
     {
       "id": "https://www.motorsport.com/f1/news/charles-leclerc-explains-qatar-spin-after-painfully-slow-day-for-ferrari/10878445/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
@@ -201,6 +192,15 @@
       "source_name": "BBC Sport",
       "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d8b0/live/da7ae610-deaa-11f1-8253-3f203a001288.jpg",
       "published_at": 1794550340000
+    },
+    {
+      "id": "https://www.motorsport.com/f1/news/oliver-bearman-locks-in-haas-f1-seat-as-2027-grid-officially-set/10877802/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "title": "Oliver Bearman locks in Haas F1 seat as 2027 grid officially set",
+      "snippet": "Oliver Bearman will officially stay at Haas for the 2027 Formula 1 season after he and the team finally put pen to paper on a new deal.The American squad announced the renewal on Thursday, meaning the 21-year-old Briton will partner Brazilian rookie Rafael Camara at Haas next season.It means the 2027 grid is now complete ahead of the final two rounds of the 2026 campaign, one in which ...Keep reading",
+      "link": "https://www.motorsport.com/f1/news/oliver-bearman-locks-in-haas-f1-seat-as-2027-grid-officially-set/10877802/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "source_name": "Motorsport",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/YXyKMzx6/s6/oliver-bearman-haas.jpg",
+      "published_at": 1795683641000
     }
   ]
 }
