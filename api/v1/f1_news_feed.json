@@ -1,17 +1,53 @@
 {
   "metadata": {
-    "last_updated": "2026-11-28T21:02:30.854317Z",
+    "last_updated": "2026-11-28T21:32:32.233435Z",
     "total_news": 22
   },
   "news": [
     {
-      "id": "https://www.motorsport.com/f1/news/george-russell-sets-blunt-two-point-goal-to-convert-qatar-gp-pole-keep-it-out-of-the-wall/10878805/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "title": "George Russell sets a low bar after Qatar pole with joke response: \"Keep it out the wall\"",
-      "snippet": "George Russell has spent the last month proving there is nothing wrong with his Saturday speed. Turning those front-row performances into clean Sunday trophies has been an entirely different story.After trailing team-mate Kimi Antonelli through all three practice sessions at the Losail International Circuit, Russell flipped the script when qualifying began Saturday night - topping Q1, Q2, and ...Keep reading",
-      "link": "https://www.motorsport.com/f1/news/george-russell-sets-blunt-two-point-goal-to-convert-qatar-gp-pole-keep-it-out-of-the-wall/10878805/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "id": "https://www.skysports.com/f1/news/12433/13617466/qatar-gp-qualifying-george-russell-bounces-back-with-superb-performance-to-beat-mercedes-team-mate-kimi-antonelli-to-pole-position",
+      "title": "Russell bounces back by beating Antonelli to Qatar GP pole",
+      "snippet": "George Russell produced a superb performance in Qatar Grand Prix Qualifying to beat his Mercedes team-mate Kimi Antonelli to pole position.",
+      "link": "https://www.skysports.com/f1/news/12433/13617466/qatar-gp-qualifying-george-russell-bounces-back-with-superb-performance-to-beat-mercedes-team-mate-kimi-antonelli-to-pole-position",
+      "source_name": "Sky Sports",
+      "image_url": "https://e2.365dm.com/26/11/1920x1080/skysports-george-russell-mercedes_7419131.jpg?20261128192021",
+      "published_at": 1795900500000
+    },
+    {
+      "id": "https://www.motorsport.com/f1/news/fia-president-faces-criticism-as-question-to-george-russell-and-lando-norris-goes-viral/10878845/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "title": "FIA president faces criticism as question to George Russell and Lando Norris goes viral",
+      "snippet": "FIA president Mohammed Ben Sulayem has come under fire after he was spotted asking Mercedes' George Russell and McLaren's Lando Norris whether Qatar was more dangerous to visit than Mexico or Brazil.The exchange took place at the Losail International Circuit on Saturday evening, shortly after qualifying for the Qatar Grand Prix, in which Russell claimed pole position for Mercedes, Kimi ...Keep reading",
+      "link": "https://www.motorsport.com/f1/news/fia-president-faces-criticism-as-question-to-george-russell-and-lando-norris-goes-viral/10878845/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
       "source_name": "Motorsport",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/6x7La8rY/s6/george-russell-mercedes-a10878805-b705-2.jpg",
-      "published_at": 1795898349000
+      "image_url": "https://cdn-1.motorsport.com/images/amp/2jEDLab0/s6/fia-president-mohammed-ben-sul-a10878845-b708-2.jpg",
+      "published_at": 1795900659000
+    },
+    {
+      "id": "https://www.autosport.com/f1/news/verstappen-points-out-why-mercedes-has-dominated-in-qatar/10878841/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "title": "Verstappen points out why Mercedes has dominated in Qatar",
+      "snippet": "Max Verstappen feels Red Bull simply cannot match Mercedes in terms of performance around the Lusail International Circuit, having qualified in sixth place for the Formula 1 Qatar Grand Prix.After four victories in the past six grands prix for Verstappen, Mercedes is once again the dominant force in Qatar. The extent of its advantage is somewhat reminiscent of the start of this season ...Keep reading",
+      "link": "https://www.autosport.com/f1/news/verstappen-points-out-why-mercedes-has-dominated-in-qatar/10878841/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "source_name": "Autosport",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/Y9lNxBA2/s6/max-verstappen-red-bull-racing-2.jpg",
+      "published_at": 1795900574000
+    },
+    {
+      "id": "https://www.skysports.com/f1/news/12433/13617468/qatar-gp-ferrari-boss-frederic-vasseur-laments-worst-qualifying-of-2026-formula-1-season-for-lewis-hamilton-and-charles-leclerc",
+      "title": "Ferrari lament 'worst qualifying' of season",
+      "snippet": "Ferrari boss Frederic Vasseur says the team had their \"worst\" qualifying of the season after Charles Leclerc and Lewis Hamilton qualified seventh and ninth for the Qatar Grand Prix.",
+      "link": "https://www.skysports.com/f1/news/12433/13617468/qatar-gp-ferrari-boss-frederic-vasseur-laments-worst-qualifying-of-2026-formula-1-season-for-lewis-hamilton-and-charles-leclerc",
+      "source_name": "Sky Sports",
+      "image_url": "https://e2.365dm.com/26/11/1920x1080/skysports-f1-lewis-hamilton_7419226.jpg?20261128203833",
+      "published_at": 1795900200000
+    },
+    {
+      "id": "https://www.motorsport.com/f1/news/lewis-hamilton-casts-doubt-on-f1-qatar-gp-overtaking-potential-line-of-cars/10878832/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "title": "Lewis Hamilton casts doubt on F1 Qatar GP overtaking potential: \"Line of cars\"",
+      "snippet": "Seven-time Formula 1 champion Lewis Hamilton expects the Qatar Grand Prix to be \"a line of cars\", saying the Losail International Circuit is \"not really the most exciting track when it comes to racing\".Mercedes driver George Russell secured pole position and will be joined on the front row by his team-mate Kimi Antonelli. McLaren's Lando Norris and Oscar Piastri will start from third and ...Keep reading",
+      "link": "https://www.motorsport.com/f1/news/lewis-hamilton-casts-doubt-on-f1-qatar-gp-overtaking-potential-line-of-cars/10878832/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "source_name": "Motorsport",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/63QaDXg2/s6/lewis-hamilton-ferrari-a10878832-b704-2.jpg",
+      "published_at": 1795899656000
     },
     {
       "id": "https://www.motorsport.com/f1/news/lando-norris-shocked-by-dominant-mercedes-at-f1s-qatar-gp/10878824/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
@@ -39,15 +75,6 @@
       "source_name": "Motorsport",
       "image_url": "https://cdn-1.motorsport.com/images/amp/2GdK9VQY/s6/andrea-kimi-antonelli-mercedes.jpg",
       "published_at": 1795897124000
-    },
-    {
-      "id": "https://www.motorsport.com/f1/news/verstappen-writes-off-mercedes-threat-after-rough-qatar-qualifying-as-nine-point-mclaren-fight-take/10878772/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "title": "Max Verstappen writes off Mercedes threat after rough Qatar qualifying",
-      "snippet": "Max Verstappen has owned the Losail International Circuit since Formula 1 returned to Qatar in 2023, stringing together three consecutive victories at the desert venue. Yet heading into Sunday night’s 2026 Qatar Grand Prix, the four-time World Champion sounds more prepared for damage limitation than a fourth straight trophy.Fresh off winning in Las Vegas to extend an active nine-race podium ...Keep reading",
-      "link": "https://www.motorsport.com/f1/news/verstappen-writes-off-mercedes-threat-after-rough-qatar-qualifying-as-nine-point-mclaren-fight-take/10878772/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "source_name": "Motorsport",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/6Alv8GDY/s6/max-verstappen-red-bull-racing-a10878772-b707-2.jpg",
-      "published_at": 1795897092000
     },
     {
       "id": "https://www.autosport.com/f1/news/why-mercedes-caused-an-unhappy-kimi-antonelli-in-q3-at-f1s-qatar-gp/10878769/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
@@ -86,6 +113,15 @@
       "published_at": 1795867486000
     },
     {
+      "id": "https://www.motorsport.com/f1/news/two-years-later-george-russell-softens-stance-on-max-verstappens-infamous-2024-in-the-wall-threat/10878305/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "title": "George Russell softens stance on Max Verstappen’s infamous 2024 “in the wall” threat",
+      "snippet": "Two years ago at the Losail International Circuit, a routine qualifying cooldown lap turned a simmering paddock tension into open warfare. Now, returning to the exact venue where his feud with Max Verstappen detonated - and days after Las Vegas poured fresh gasoline on it - George Russell is offering a strikingly calmer verdict on the threat that once pushed him to brand the Dutchman a ...Keep reading",
+      "link": "https://www.motorsport.com/f1/news/two-years-later-george-russell-softens-stance-on-max-verstappens-infamous-2024-in-the-wall-threat/10878305/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "source_name": "Motorsport",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/6b8ZArn2/s6/george-russell-mercedes-a10878305-b705-2.jpg",
+      "published_at": 1795866902000
+    },
+    {
       "id": "https://www.autosport.com/f1/news/why-williams-breached-the-2025-f1-cost-cap/10878549/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
       "title": "Why Williams breached the 2025 F1 cost cap",
       "snippet": "Williams' breach of Formula 1's cost cap regulations for the 2025 season was down to a difference in interpretation between its own finance team and the FIA adjudicators, relating to the company's restructure as the team moved assets into a new limited liability partnership.The Grove squad was found to have committed a \"minor overspend breach\" of £627,000 in the 2025 cost cap, although the ...Keep reading",
@@ -93,15 +129,6 @@
       "source_name": "Autosport",
       "image_url": "https://cdn-1.motorsport.com/images/amp/24QeqOXY/s6/alexander-albon-williams-2.jpg",
       "published_at": 1795862511000
-    },
-    {
-      "id": "https://www.motorsport.com/f1/news/george-russell-draws-pointed-contrast-between-hamiltons-grace-and-dignity-and-verstappens-style/10878293/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "title": "George Russell says Lewis Hamilton offers a different example from Max Verstappen",
-      "snippet": "In an exclusive Sky Sports F1 interview with Martin Brundle - previewed Friday ahead of its full broadcast before Sunday’s Qatar Grand Prix - George Russell addressed his reignited Las Vegas feud with the four-time world champion Max Verstappen by drawing a quiet, unmistakable contrast between two of Formula 1’s modern giants.\"He [Verstappen] is a ruthless competitor, and I massively ...Keep reading",
-      "link": "https://www.motorsport.com/f1/news/george-russell-draws-pointed-contrast-between-hamiltons-grace-and-dignity-and-verstappens-style/10878293/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "source_name": "Motorsport",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/0LdemoV0/s6/george-russell-mercedes-a10878293-b705-3.jpg",
-      "published_at": 1795858978000
     },
     {
       "id": "https://www.autosport.com/f1/news/100-wear-in-15-laps-f1s-tyre-challenges-in-qatar-far-more-extreme-than-pirelli-expected/10878519/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
@@ -122,15 +149,6 @@
       "published_at": 1795852803000
     },
     {
-      "id": "https://www.skysports.com/f1/live-blog/12433/13617151/f1-qatar-gp-live-friday-practice-updates-results-stream-highlights-from-formula-1-race-weekend-at-lusail-international-circuit",
-      "title": "Antonelli: Pole battle will be close between me and Russell",
-      "snippet": "",
-      "link": "https://www.skysports.com/f1/live-blog/12433/13617151/f1-qatar-gp-live-friday-practice-updates-results-stream-highlights-from-formula-1-race-weekend-at-lusail-international-circuit",
-      "source_name": "Sky Sports",
-      "image_url": "https://e1.365dm.com/26/11/1920x1080/skysports-f1-kimi-antonelli_7417890.jpg?20261127142554",
-      "published_at": 1795809000000
-    },
-    {
       "id": "https://www.motorsport.com/f1/news/charles-leclerc-explains-qatar-spin-after-painfully-slow-day-for-ferrari/10878445/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
       "title": "Charles Leclerc explains Qatar GP practice spin after painfully \"slow\" day for Ferrari",
       "snippet": "Charles Leclerc rued a \"very, very difficult\" FP2 for Ferrari at the Formula 1 Qatar Grand Prix, with his early spin the symptom of a general lack of grip in the SF-26.Having already gotten off to a quiet start in FP1, Leclerc and team-mate Lewis Hamilton could only manage seventh and eighth in FP2, a full second adrift of Mercedes' leader Kimi Antonelli.Read Also:Formula 1F1 ...Keep reading",
@@ -147,6 +165,15 @@
       "source_name": "Sky Sports",
       "image_url": "https://e1.365dm.com/26/11/1920x1080/skysports-f1-charles-leclerc_7418175.jpg?20261127200429",
       "published_at": 1795810800000
+    },
+    {
+      "id": "https://www.motorsport.com/f1/news/max-verstappen-feels-a-disconnect-as-red-bull-looks-to-solve-massive-limitation-in-qatar-gp-practice/10878436/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "title": "Max Verstappen feels a “disconnect” as Red Bull looks to solve “massive limitation” in Qatar GP practice",
+      "snippet": "A week after Max Verstappen's victory in Las Vegas, a completely different challenge awaits this weekend. While the street circuit along the Strip was characterised by long straights interspersed with slow corners, the Lusail International Circuit is almost the exact opposite.Apart from Turn 6 – the only slow corner on the circuit – the track predominantly features high-speed corners, and ...Keep reading",
+      "link": "https://www.motorsport.com/f1/news/max-verstappen-feels-a-disconnect-as-red-bull-looks-to-solve-massive-limitation-in-qatar-gp-practice/10878436/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "source_name": "Motorsport",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/2dEoRawY/s6/max-verstappen-red-bull-racing.jpg",
+      "published_at": 1795810418000
     },
     {
       "id": "https://www.bbc.co.uk/sport/formula1/articles/cqpv903y40jko?at_medium=RSS&at_campaign=rss",
@@ -174,33 +201,6 @@
       "source_name": "BBC Sport",
       "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3a64/live/48765400-eb63-11f1-810a-596661ce907b.jpg",
       "published_at": 1795806327000
-    },
-    {
-      "id": "https://www.skysports.com/watch/video/13617299/qatar-grand-prix-practice-highlights",
-      "title": "Big spins and Verstappen-Hamilton near miss in dramatic Qatar practice",
-      "snippet": "Highlights from Friday's practice sessions at the Qatar Grand Prix.",
-      "link": "https://www.skysports.com/watch/video/13617299/qatar-grand-prix-practice-highlights",
-      "source_name": "Sky Sports",
-      "image_url": "https://e1.365dm.com/26/11/1920x1080/skysports-motorsport-f1_7418111.jpg?20261127182826",
-      "published_at": 1795803960000
-    },
-    {
-      "id": "https://www.motorsport.com/f1/news/fia-confirms-f1-engine-freeze-and-imposes-testing-restrictions-ahead-of-v8-return/10878333/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "title": "FIA confirms F1 engine freeze and imposes testing restrictions ahead of V8 return",
-      "snippet": "Formula 1 manufacturers will no longer be allowed to work on the current generation of power units from mid-2028, the FIA's single-seater director Nikolas Tombazis has revealed in an exclusive interview with Motorsport.com.First revealed by Motorsport.com over the Las Vegas Grand Prix weekend, the measure is intended to prevent manufacturers from having to work on two projects simultaneously ...Keep reading",
-      "link": "https://www.motorsport.com/f1/news/fia-confirms-f1-engine-freeze-and-imposes-testing-restrictions-ahead-of-v8-return/10878333/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "source_name": "Motorsport",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/0arED5G2/s6/arvid-lindblad-racing-bulls-an.jpg",
-      "published_at": 1795799713000
-    },
-    {
-      "id": "https://www.autosport.com/f1/news/carlos-sainz-explains-his-intriguing-drs-proposal-for-f1-2030/10878170/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "title": "Sainz proposes intriguing DRS solution for F1 2030",
-      "snippet": "With F1 close to signing off on the overarching tenets of its 2030 return to V8 power units, some of its leading drivers have fleshed out ideas of how to make those into a compelling product.F1 is set to move to all-new turbo V8 engines in 2030, with a smaller electric unit of up to 200kW and sustainable fuel. That should make engines simpler, cheaper and lighter, and therefore reduce the ...Keep reading",
-      "link": "https://www.autosport.com/f1/news/carlos-sainz-explains-his-intriguing-drs-proposal-for-f1-2030/10878170/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "source_name": "Autosport",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/YN7vBrV6/s6/carlos-sainz-williams-2.jpg",
-      "published_at": 1795780098000
     }
   ]
 }

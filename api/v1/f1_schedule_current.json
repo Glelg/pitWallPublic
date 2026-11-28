@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "last_updated": "2026-11-28T21:02:23.168554Z",
+    "last_updated": "2026-11-28T21:32:23.989401Z",
     "year": 2026,
     "total_meetings": 27
   },
@@ -2064,7 +2064,7 @@
           "session_type": "Qualifying",
           "date_start": "2026-11-28T18:00:00+00:00",
           "weather": {
-            "temp": 22.6,
+            "temp": 23.1,
             "weather_code": 1
           }
         },
