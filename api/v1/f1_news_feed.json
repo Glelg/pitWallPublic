@@ -1,9 +1,18 @@
 {
   "metadata": {
-    "last_updated": "2026-11-29T07:02:30.878683Z",
+    "last_updated": "2026-11-29T08:02:24.187555Z",
     "total_news": 22
   },
   "news": [
+    {
+      "id": "https://www.motorsport.com/f1/news/2026-f1-qatar-grand-prix-starting-grid/10878891/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "title": "2026 F1 Qatar Grand Prix starting grid",
+      "snippet": "1 George Russell(Mercedes) 2 Kimi Antonelli(Mercedes)3 Lando Norris(McLaren) 4 Oscar ...Keep reading",
+      "link": "https://www.motorsport.com/f1/news/2026-f1-qatar-grand-prix-starting-grid/10878891/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "source_name": "Motorsport",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/68Vwp9V2/s6/george-russell-mercedes-2.jpg",
+      "published_at": 1795937427000
+    },
     {
       "id": "https://www.skysports.com/f1/news/12433/13617466/qatar-gp-qualifying-george-russell-bounces-back-with-superb-performance-to-beat-mercedes-team-mate-kimi-antonelli-to-pole-position",
       "title": "Russell bounces back by beating Antonelli to Qatar GP pole",
@@ -192,15 +201,6 @@
       "source_name": "Motorsport",
       "image_url": "https://cdn-1.motorsport.com/images/amp/0Zq8m7b6/s6/charles-leclerc-ferrari-2.jpg",
       "published_at": 1795812737000
-    },
-    {
-      "id": "https://www.skysports.com/f1/news/12433/13617143/charles-leclerc-seeking-outlier-as-ferrari-mclaren-red-bull-try-to-catch-mercedes-at-qatar-grand-prix",
-      "title": "'A bit strange' - Leclerc seeking outlier to catch Mercedes in Qatar",
-      "snippet": "Charles Leclerc believes an &#8220;outlier&#8221; has given Mercedes a &#8220;massive&#8221; advantage at the Qatar Grand Prix, after Kimi Antonelli and George Russell dominated Friday&#8217;s practice sessions.",
-      "link": "https://www.skysports.com/f1/news/12433/13617143/charles-leclerc-seeking-outlier-as-ferrari-mclaren-red-bull-try-to-catch-mercedes-at-qatar-grand-prix",
-      "source_name": "Sky Sports",
-      "image_url": "https://e1.365dm.com/26/11/1920x1080/skysports-f1-charles-leclerc_7418175.jpg?20261127200429",
-      "published_at": 1795810800000
     }
   ]
 }
