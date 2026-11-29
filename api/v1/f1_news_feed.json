@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "last_updated": "2026-11-29T20:32:33.923504Z",
+    "last_updated": "2026-11-29T21:02:25.610999Z",
     "total_news": 22
   },
   "news": [
@@ -12,6 +12,33 @@
       "source_name": "Motorsport",
       "image_url": "https://cdn-1.motorsport.com/images/amp/2jEAeJq0/s6/andrea-kimi-antonelli-mercedes.jpg",
       "published_at": 1795982167000
+    },
+    {
+      "id": "https://www.motorsport.com/f1/news/toto-wolff-mercedes-needed-a-chainsaw-to-help-george-russell/10879246/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "title": "Toto Wolff: Mercedes needed a \"chainsaw\" to help George Russell with Qatar GP damage",
+      "snippet": "The first-lap contretemps between Racing Bulls drivers Liam Lawson and Arvid Lindblad had an entirely unexpected effect on the outcome of the Qatar Grand Prix.George Russell converted pole position into the race lead – then, at the start of the second lap, encountered a debris field which included Linblad’s front-wing endplate as well as various pieces of polystyrene advertising hoardings ...Keep reading",
+      "link": "https://www.motorsport.com/f1/news/toto-wolff-mercedes-needed-a-chainsaw-to-help-george-russell/10879246/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "source_name": "Motorsport",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/2y7QaEy6/s6/george-russell-mercedes.jpg",
+      "published_at": 1795985469000
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/formula1/articles/c3x29n5dkr47o?at_medium=RSS&at_campaign=rss",
+      "title": "How to follow Abu Dhabi Grand Prix on the BBC",
+      "snippet": "All the key BBC coverage details for the Abu Dhabi Grand Prix, which takes place from 4 to 6 December.",
+      "link": "https://www.bbc.co.uk/sport/formula1/articles/c3x29n5dkr47o?at_medium=RSS&at_campaign=rss",
+      "source_name": "BBC Sport",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ebf5/live/ed47a9e0-ec33-11f1-8af5-9744093ca9e9.jpg",
+      "published_at": 1795985407000
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/formula1/articles/cvrlg2800jewo?at_medium=RSS&at_campaign=rss",
+      "title": "What more could Russell have done? Driver ratings",
+      "snippet": "BBC Radio 5 Live F1 commentator Harry Benjamin rates how the drivers performed during the Qatar Grand Prix.",
+      "link": "https://www.bbc.co.uk/sport/formula1/articles/cvrlg2800jewo?at_medium=RSS&at_campaign=rss",
+      "source_name": "BBC Sport",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3fda/live/4ec0d910-ec31-11f1-8af5-9744093ca9e9.jpg",
+      "published_at": 1795984612000
     },
     {
       "id": "https://www.motorsport.com/f1/news/red-bull-reveals-the-extent-of-max-verstappens-damage-in-f1-qatar-grand-prix/10879233/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
@@ -30,15 +57,6 @@
       "source_name": "Motorsport",
       "image_url": "https://cdn-1.motorsport.com/images/amp/0mXyxxk6/s6/lewis-hamilton-ferrari-a10879191-b704-2.jpg",
       "published_at": 1795978300000
-    },
-    {
-      "id": "https://www.motorsport.com/f1/news/george-russell-i-need-to-convert-qatar-gp-pole-into-win-after-pretty-rubbish-performances/10878953/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "title": "George Russell: I need to convert Qatar GP pole into win after “pretty rubbish” performances",
-      "snippet": "George Russell admits he needs to turn his Qatar Grand Prix pole position into victory to build momentum, after some “pretty rubbish” race performances at the end of this Formula 1 season.The Mercedes driver took his first pole since September’s Azerbaijan GP – a race he went on to win – and has acknowledged he must do the same in Qatar after a run of poor performances.Read ...Keep reading",
-      "link": "https://www.motorsport.com/f1/news/george-russell-i-need-to-convert-qatar-gp-pole-into-win-after-pretty-rubbish-performances/10878953/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "source_name": "Motorsport",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/6x7La8rY/s6/george-russell-mercedes.jpg",
-      "published_at": 1795949322000
     },
     {
       "id": "https://www.bbc.co.uk/sport/formula1/articles/c3pw4v8z9p2yo?at_medium=RSS&at_campaign=rss",
@@ -158,6 +176,15 @@
       "published_at": 1795917051000
     },
     {
+      "id": "https://www.bbc.co.uk/sport/formula1/articles/cm4gn96zpv81o?at_medium=RSS&at_campaign=rss",
+      "title": "Russell looks to change 'rubbish' race performances",
+      "snippet": "George Russell admits his race performances have been \"pretty rubbish\" and he \"needs to try and convert\" his Qatar Grand Prix pole position into victory.",
+      "link": "https://www.bbc.co.uk/sport/formula1/articles/cm4gn96zpv81o?at_medium=RSS&at_campaign=rss",
+      "source_name": "BBC Sport",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fc06/live/f2ab6370-eb77-11f1-a458-2fccb488f36e.jpg",
+      "published_at": 1795904000000
+    },
+    {
       "id": "https://www.motorsport.com/f1/news/f1-2026-qualifying-head-to-head-qatar-gp/10878850/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
       "title": "F1 2026 qualifying head-to-head: Qatar GP",
       "snippet": "After every Formula 1 qualifying session, Motorsport.com publishes each team's qualifying record in terms of team-mate battles.This record is based exclusively on qualifying results so that grid penalties don't alter the statistics.When a driver can't put in a representative lap time due to a technical issue or an incident, this will be mentioned in the table.Read ...Keep reading",
@@ -174,33 +201,6 @@
       "source_name": "Motorsport",
       "image_url": "https://cdn-1.motorsport.com/images/amp/2jEDLab0/s6/fia-president-mohammed-ben-sul-a10878845-b708-2.jpg",
       "published_at": 1795900659000
-    },
-    {
-      "id": "https://www.autosport.com/f1/news/verstappen-points-out-why-mercedes-has-dominated-in-qatar/10878841/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "title": "Verstappen points out why Mercedes has dominated in Qatar",
-      "snippet": "Max Verstappen feels Red Bull simply cannot match Mercedes in terms of performance around the Lusail International Circuit, having qualified in sixth place for the Formula 1 Qatar Grand Prix.After four victories in the past six grands prix for Verstappen, Mercedes is once again the dominant force in Qatar. The extent of its advantage is somewhat reminiscent of the start of this season ...Keep reading",
-      "link": "https://www.autosport.com/f1/news/verstappen-points-out-why-mercedes-has-dominated-in-qatar/10878841/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "source_name": "Autosport",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/Y9lNxBA2/s6/max-verstappen-red-bull-racing-2.jpg",
-      "published_at": 1795900574000
-    },
-    {
-      "id": "https://www.skysports.com/f1/news/12433/13617468/qatar-gp-ferrari-boss-frederic-vasseur-laments-worst-qualifying-of-2026-formula-1-season-for-lewis-hamilton-and-charles-leclerc",
-      "title": "Ferrari lament 'worst qualifying' of season",
-      "snippet": "Ferrari boss Frederic Vasseur says the team had their \"worst\" qualifying of the season after Charles Leclerc and Lewis Hamilton qualified seventh and ninth for the Qatar Grand Prix.",
-      "link": "https://www.skysports.com/f1/news/12433/13617468/qatar-gp-ferrari-boss-frederic-vasseur-laments-worst-qualifying-of-2026-formula-1-season-for-lewis-hamilton-and-charles-leclerc",
-      "source_name": "Sky Sports",
-      "image_url": "https://e2.365dm.com/26/11/1920x1080/skysports-f1-lewis-hamilton_7419226.jpg?20261128203833",
-      "published_at": 1795900200000
-    },
-    {
-      "id": "https://www.motorsport.com/f1/news/lewis-hamilton-casts-doubt-on-f1-qatar-gp-overtaking-potential-line-of-cars/10878832/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "title": "Lewis Hamilton casts doubt on F1 Qatar GP overtaking potential: \"Line of cars\"",
-      "snippet": "Seven-time Formula 1 champion Lewis Hamilton expects the Qatar Grand Prix to be \"a line of cars\", saying the Losail International Circuit is \"not really the most exciting track when it comes to racing\".Mercedes driver George Russell secured pole position and will be joined on the front row by his team-mate Kimi Antonelli. McLaren's Lando Norris and Oscar Piastri will start from third and ...Keep reading",
-      "link": "https://www.motorsport.com/f1/news/lewis-hamilton-casts-doubt-on-f1-qatar-gp-overtaking-potential-line-of-cars/10878832/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "source_name": "Motorsport",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/63QaDXg2/s6/lewis-hamilton-ferrari-a10878832-b704-2.jpg",
-      "published_at": 1795899656000
     }
   ]
 }
