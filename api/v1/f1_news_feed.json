@@ -1,9 +1,18 @@
 {
   "metadata": {
-    "last_updated": "2026-11-29T19:02:27.958060Z",
+    "last_updated": "2026-11-29T19:32:26.840571Z",
     "total_news": 22
   },
   "news": [
+    {
+      "id": "https://www.motorsport.com/f1/news/max-verstappen-reveals-red-bull-damage-at-qatar-gp-half-my-car-was-full-of-holes/10879198/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "title": "Max Verstappen reveals Red Bull damage at Qatar GP: 'Half my car was full of holes'",
+      "snippet": "Four-time Formula 1 champion Max Verstappen explained \"half of my car on the left-hand side was full of holes\" after his Red Bull team-mate Isack Hadjar went off in front of him during the Qatar Grand Prix.Despite the damage, Verstappen managed to gain two places. He qualified sixth and finished fourth at the Losail International Circuit in a race he spent largely on his own.\"Sometimes can ...Keep reading",
+      "link": "https://www.motorsport.com/f1/news/max-verstappen-reveals-red-bull-damage-at-qatar-gp-half-my-car-was-full-of-holes/10879198/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "source_name": "Motorsport",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/0LdeXB90/s6/max-verstappen-red-bull-racing-a10879198-b707-2.jpg",
+      "published_at": 1795979223000
+    },
     {
       "id": "https://www.motorsport.com/f1/news/lewis-hamilton-opens-up-on-toll-of-f1-season-jokes-i-dont-know-how-im-still-doing-this/10879191/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
       "title": "Lewis Hamilton opens up on toll of F1 season, jokes \"I don't know how I'm still doing this\"",
@@ -104,15 +113,6 @@
       "published_at": 1795968480000
     },
     {
-      "id": "https://www.motorsport.com/f1/news/max-verstappen-expects-tyres-with-no-rubber-left-in-qatar-despite-pirelli-simulations/10879025/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "title": "Max Verstappen expects \"tyres with no rubber left\" in Qatar, despite Pirelli simulations",
-      "snippet": "As is the case every year, the extremely high tyre wear in Qatar is once again a major talking point in the Formula 1 paddock. Pirelli has again imposed a maximum stint length, with the limit set at 27 laps this year. That is two laps more than last season, a decision based on Pirelli's own simulations.However, Pirelli’s chief engineer Simone Berra concluded that some tyre sets had already ...Keep reading",
-      "link": "https://www.motorsport.com/f1/news/max-verstappen-expects-tyres-with-no-rubber-left-in-qatar-despite-pirelli-simulations/10879025/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "source_name": "Motorsport",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/YBVj7AJY/s6/max-verstappen-red-bull-racing.jpg",
-      "published_at": 1795961327000
-    },
-    {
       "id": "https://www.motorsport.com/f1/news/oliver-bearman-feels-stupid-for-celebrating-11th-in-f1-qatar-gp-qualifying/10878999/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
       "title": "Oliver Bearman feels \"stupid\" for celebrating 11th in F1 Qatar GP qualifying",
       "snippet": "Haas Formula 1 driver Oliver Bearman felt “stupid” for how he celebrated qualifying 11th at the Qatar Grand Prix - even though he reckons it was the “perfect lap”.The 21-year-old achieved his fourth best qualifying result of 2026 with a 1m23.367s at Lusail International Circuit - 0.240s off reaching Q3 instead of Racing Bulls man Liam Lawson.Although it may not be a standout ...Keep reading",
@@ -120,15 +120,6 @@
       "source_name": "Motorsport",
       "image_url": "https://cdn-1.motorsport.com/images/amp/0JXR5VRY/s6/oliver-bearman-haas-f1-team.jpg",
       "published_at": 1795958320000
-    },
-    {
-      "id": "https://www.autosport.com/f1/news/why-max-verstappen-thinks-qatar-gp-reality-check-is-actually-positive-for-red-bull/10879009/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "title": "Why Verstappen thinks Qatar GP reality check is actually positive for Red Bull",
-      "snippet": "Things have largely been on an upward trajectory for Max Verstappen and Red Bull over the past few Formula 1 weekends. In fact, since the Spanish Grand Prix in Madrid, Verstappen alone has scored more points than both Mercedes drivers combined, and the same applies when comparing his tally with those of Ferrari and McLaren.Ahead of the Qatar Grand Prix, Verstappen had already said that things ...Keep reading",
-      "link": "https://www.autosport.com/f1/news/why-max-verstappen-thinks-qatar-gp-reality-check-is-actually-positive-for-red-bull/10879009/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "source_name": "Autosport",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/68Vw5lG2/s6/max-verstappen-red-bull-racing.jpg",
-      "published_at": 1795955732000
     },
     {
       "id": "https://www.autosport.com/f1/news/mclaren-asks-for-clear-guidance-as-pirelli-maintains-qatar-gp-stint-limit/10878983/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
@@ -201,6 +192,15 @@
       "source_name": "Motorsport",
       "image_url": "https://cdn-1.motorsport.com/images/amp/63QaDXg2/s6/lewis-hamilton-ferrari-a10878832-b704-2.jpg",
       "published_at": 1795899656000
+    },
+    {
+      "id": "https://www.skysports.com/f1/live-blog/12433/13617474/f1-qatar-gp-qualifying-and-final-practice-updates-results-stream-and-highlights-from-formula-1-race-weekend-in-doha",
+      "title": "Camara given Qatar GP three-place grid drop for impeding Bortoleto",
+      "snippet": "",
+      "link": "https://www.skysports.com/f1/live-blog/12433/13617474/f1-qatar-gp-qualifying-and-final-practice-updates-results-stream-and-highlights-from-formula-1-race-weekend-in-doha",
+      "source_name": "Sky Sports",
+      "image_url": "https://e0.365dm.com/26/11/1920x1080/skysports-f1-rafael-camara_7419220.jpg?20261128203048",
+      "published_at": 1795897800000
     }
   ]
 }
