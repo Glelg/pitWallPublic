@@ -1,5 +1,16 @@
 {
   "meeting_key": 1301,
-  "updated_at": "2026-11-29T02:03:16Z",
-  "sessions": {}
+  "updated_at": "2026-11-29T02:33:17Z",
+  "sessions": {
+    "11428": {
+      "temp": 24.5,
+      "rain_chance": 0,
+      "weather_code": 3
+    },
+    "2026-11-29T16:00": {
+      "temp": 24.5,
+      "rain_chance": 0,
+      "weather_code": 3
+    }
+  }
 }
