@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "last_updated": "2026-11-28T23:32:21.029385Z",
+    "last_updated": "2026-11-29T00:02:26.701230Z",
     "year": 2026,
     "total_meetings": 27
   },
@@ -2054,8 +2054,8 @@
           "session_type": "Practice",
           "date_start": "2026-11-28T14:30:00+00:00",
           "weather": {
-            "temp": 25.1,
-            "weather_code": 1
+            "temp": 25.5,
+            "weather_code": 0
           }
         },
         {
@@ -2064,8 +2064,8 @@
           "session_type": "Qualifying",
           "date_start": "2026-11-28T18:00:00+00:00",
           "weather": {
-            "temp": 23.1,
-            "weather_code": 1
+            "temp": 23.7,
+            "weather_code": 0
           }
         },
         {
