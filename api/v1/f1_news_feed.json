@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "last_updated": "2026-11-29T17:33:13.025721Z",
+    "last_updated": "2026-11-29T18:32:28.705091Z",
     "total_news": 22
   },
   "news": [
@@ -12,6 +12,33 @@
       "source_name": "Motorsport",
       "image_url": "https://cdn-1.motorsport.com/images/amp/6x7La8rY/s6/george-russell-mercedes.jpg",
       "published_at": 1795949322000
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/formula1/articles/c3pw4v8z9p2yo?at_medium=RSS&at_campaign=rss",
+      "title": "Antonelli wins in Qatar after offering victory to Russell",
+      "snippet": "Kimi Antonelli beats George Russell in a private Mercedes battle for victory in the Qatar after the Briton was delayed by car damage.",
+      "link": "https://www.bbc.co.uk/sport/formula1/articles/c3pw4v8z9p2yo?at_medium=RSS&at_campaign=rss",
+      "source_name": "BBC Sport",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f370/live/9b13c9f0-ec20-11f1-b11d-3991e70125bb.jpg",
+      "published_at": 1795976055000
+    },
+    {
+      "id": "https://www.skysports.com/watch/video/13618087/qatar-grand-prix-race-highlights",
+      "title": "Qatar Grand Prix: Race highlights",
+      "snippet": "Highlights from the 2026 Qatar Grand Prix.",
+      "link": "https://www.skysports.com/watch/video/13618087/qatar-grand-prix-race-highlights",
+      "source_name": "Sky Sports",
+      "image_url": "https://e1.365dm.com/26/11/1920x1080/skysports-qatar-f1_7419877.jpg?20261129174516",
+      "published_at": 1795974180000
+    },
+    {
+      "id": "https://www.skysports.com/watch/video/13618082/qatar-gp-kimi-antonelli-offers-to-give-win-to-george-russell-in-wholesome-gesture",
+      "title": "Antonelli offers to give Russell win",
+      "snippet": "Kimi Antonelli offered to hand over his win to George Russell, although Mercedes advised against it due to Russell's time deficit.",
+      "link": "https://www.skysports.com/watch/video/13618082/qatar-gp-kimi-antonelli-offers-to-give-win-to-george-russell-in-wholesome-gesture",
+      "source_name": "Sky Sports",
+      "image_url": "https://e1.365dm.com/26/11/1920x1080/skysports-kimi-antonelli-f1_7419858.jpg?20261129173508",
+      "published_at": 1795973520000
     },
     {
       "id": "https://www.motorsport.com/f1/news/five-quick-takeaways-from-qatar-gp/10879092/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
@@ -32,6 +59,33 @@
       "published_at": 1795972462000
     },
     {
+      "id": "https://www.skysports.com/watch/video/13618064/qatar-gp-george-russell-loses-lead-after-team-struggle-to-remove-debris-from-car",
+      "title": "How Russell lost Qatar lead as team struggled to remove debris",
+      "snippet": "George Russell was forced to pit during the Qatar GP so the Mercedes team could remove debris stuck in his car.",
+      "link": "https://www.skysports.com/watch/video/13618064/qatar-gp-george-russell-loses-lead-after-team-struggle-to-remove-debris-from-car",
+      "source_name": "Sky Sports",
+      "image_url": "https://e1.365dm.com/26/11/1920x1080/skysports-george-russell-f1_7419812.jpg?20261129170513",
+      "published_at": 1795971480000
+    },
+    {
+      "id": "https://www.skysports.com/watch/video/13618048/qatar-gp-more-disaster-lewis-hamilton-confused-by-pit-call-as-charles-leclerc-gets-a-slow-stop",
+      "title": "Hamilton confused by pit call as Leclerc gets a slow stop!",
+      "snippet": "Lewis Hamilton was left confused after Ferrari stayed out during the VSC, followed by more disaster as Charles Leclerc got a slow stop in the pits.",
+      "link": "https://www.skysports.com/watch/video/13618048/qatar-gp-more-disaster-lewis-hamilton-confused-by-pit-call-as-charles-leclerc-gets-a-slow-stop",
+      "source_name": "Sky Sports",
+      "image_url": "https://e2.365dm.com/26/11/1920x1080/skysports-ferrari-f1_7419762.jpg?20261129163938",
+      "published_at": 1795970040000
+    },
+    {
+      "id": "https://www.skysports.com/watch/video/13618022/qatar-gp-russell-holds-lead-as-hamilton-passes-leclerc-on-opening-lap",
+      "title": "Opening lap carnage! Lindblad obliterates marker board as Hamilton passes Leclerc",
+      "snippet": "George Russell holds the lead on the opening lap of the Qatar GP, as Lewis Hamilton gets past Charles Leclerc.",
+      "link": "https://www.skysports.com/watch/video/13618022/qatar-gp-russell-holds-lead-as-hamilton-passes-leclerc-on-opening-lap",
+      "source_name": "Sky Sports",
+      "image_url": "https://e1.365dm.com/26/11/1920x1080/skysports-qatar-f1_7419713.jpg?20261129161303",
+      "published_at": 1795968480000
+    },
+    {
       "id": "https://www.motorsport.com/f1/news/max-verstappen-expects-tyres-with-no-rubber-left-in-qatar-despite-pirelli-simulations/10879025/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
       "title": "Max Verstappen expects \"tyres with no rubber left\" in Qatar, despite Pirelli simulations",
       "snippet": "As is the case every year, the extremely high tyre wear in Qatar is once again a major talking point in the Formula 1 paddock. Pirelli has again imposed a maximum stint length, with the limit set at 27 laps this year. That is two laps more than last season, a decision based on Pirelli's own simulations.However, Pirelli’s chief engineer Simone Berra concluded that some tyre sets had already ...Keep reading",
@@ -39,15 +93,6 @@
       "source_name": "Motorsport",
       "image_url": "https://cdn-1.motorsport.com/images/amp/YBVj7AJY/s6/max-verstappen-red-bull-racing.jpg",
       "published_at": 1795961327000
-    },
-    {
-      "id": "https://www.skysports.com/f1/live-blog/12433/13617480/f1-qatar-gp-live-race-updates-results-stream-and-highlights-from-22nd-round-of-2026-formula-1-season-in-doha",
-      "title": "Qatar GP: Antonelli wins after Russell's fresh misfortune LIVE!",
-      "snippet": "",
-      "link": "https://www.skysports.com/f1/live-blog/12433/13617480/f1-qatar-gp-live-race-updates-results-stream-and-highlights-from-22nd-round-of-2026-formula-1-season-in-doha",
-      "source_name": "Sky Sports",
-      "image_url": "https://e2.365dm.com/26/11/1920x1080/skysports-kimi-antonelli-mercedes_7419823.jpg?20261129171137",
-      "published_at": 1795960800000
     },
     {
       "id": "https://www.motorsport.com/f1/news/oliver-bearman-feels-stupid-for-celebrating-11th-in-f1-qatar-gp-qualifying/10878999/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
@@ -93,15 +138,6 @@
       "source_name": "Motorsport",
       "image_url": "https://cdn-1.motorsport.com/images/amp/2eZxe53Y/s6/george-russell-mercedes-2.jpg",
       "published_at": 1795917051000
-    },
-    {
-      "id": "https://www.skysports.com/f1/news/12433/13617471/kimi-antonelli-explains-qatar-gp-qualifying-unhappiness-as-george-russell-targets-victory-from-pole-position",
-      "title": "Can Russell end bruising week with big win after Antonelli’s annoyance?",
-      "snippet": "A frustrated Kimi Antonelli said he wanted to \"review\" with Mercedes why they did not grant his track-positioning request for the final run of a Qatar Grand Prix qualifying session in which he was beaten to pole position by team-mate George Russell.",
-      "link": "https://www.skysports.com/f1/news/12433/13617471/kimi-antonelli-explains-qatar-gp-qualifying-unhappiness-as-george-russell-targets-victory-from-pole-position",
-      "source_name": "Sky Sports",
-      "image_url": "https://e1.365dm.com/26/11/1920x1080/skysports-george-russell-mercedes_7419259.jpg?20261128213414",
-      "published_at": 1795902600000
     },
     {
       "id": "https://www.motorsport.com/f1/news/f1-2026-qualifying-head-to-head-qatar-gp/10878850/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
@@ -165,42 +201,6 @@
       "source_name": "Sky Sports",
       "image_url": "https://e0.365dm.com/26/11/1920x1080/skysports-f1-rafael-camara_7419220.jpg?20261128203048",
       "published_at": 1795897800000
-    },
-    {
-      "id": "https://www.bbc.co.uk/sounds/play/p0pqfq4x?at_medium=RSS&at_campaign=rss",
-      "title": "F1: Chequered Flag",
-      "snippet": "With Mercedes dominating the practice sessions in Qatar, who would take pole?",
-      "link": "https://www.bbc.co.uk/sounds/play/p0pqfq4x?at_medium=RSS&at_campaign=rss",
-      "source_name": "BBC Sport",
-      "image_url": "https://ichef.bbci.co.uk/images/ic/240x135/p0n5q1dv.jpg",
-      "published_at": 1795897500000
-    },
-    {
-      "id": "https://www.motorsport.com/f1/news/kimi-antonelli-explains-qatar-f1-frustration-it-definitely-had-an-impact-i-wanted-to-be-last-on-tra/10878778/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "title": "Kimi Antonelli explains Qatar GP qualifying frustration: \"It definitely had an impact, I wanted to be last on track\"",
-      "snippet": "World champion Kimi Antonelli says Mercedes going against his wishes in Qatar Grand Prix qualifying \"definitely had an impact\" as he was defeated by Formula 1 team-mate George Russell.Russell took his sixth pole of the season in Doha, making the difference with team-mate Antonelli in Lusail's second sector as he crossed the line with a 0.128s advantage.Antonelli was particularly upset ...Keep reading",
-      "link": "https://www.motorsport.com/f1/news/kimi-antonelli-explains-qatar-f1-frustration-it-definitely-had-an-impact-i-wanted-to-be-last-on-tra/10878778/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "source_name": "Motorsport",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/2GdK9VQY/s6/andrea-kimi-antonelli-mercedes.jpg",
-      "published_at": 1795897124000
-    },
-    {
-      "id": "https://www.autosport.com/f1/news/why-mercedes-caused-an-unhappy-kimi-antonelli-in-q3-at-f1s-qatar-gp/10878769/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "title": "Why Mercedes caused an unhappy Antonelli in Q3 at F1's Qatar GP",
-      "snippet": "Mercedes boss Toto Wolff has explained why his team went against the wishes of an unhappy Kimi Antonelli during qualifying for the Formula 1 Qatar Grand Prix.The Silver Arrows took 1-2 for Sunday’s grid with George Russell on pole ahead of Antonelli, who trailed his team-mate by 0.128s while McLaren’s Lando Norris took third.Despite it being a strong performance from Mercedes ...Keep reading",
-      "link": "https://www.autosport.com/f1/news/why-mercedes-caused-an-unhappy-kimi-antonelli-in-q3-at-f1s-qatar-gp/10878769/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "source_name": "Autosport",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/0LdeXpJ0/s6/andrea-kimi-antonelli-mercedes-2.jpg",
-      "published_at": 1795895946000
-    },
-    {
-      "id": "https://www.autosport.com/f1/news/f1-qatar-gp-fp3-report/10878646/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "title": "F1 Qatar GP: Antonelli takes clean sweep of top spot in practice",
-      "snippet": "Kimi Antonelli has handed Mercedes a clean sweep of Qatar Grand Prix practice sessions as the Silver Arrows head to Formula 1 qualifying with a huge advantage.George Russell went quickest before halfway as teams embarked on soft-tyre runs as Mercedes' continued its ominous form on the high-downforce motorcycle circuit of Lusail, only for Antonelli to take another chunk out of that lap time in ...Keep reading",
-      "link": "https://www.autosport.com/f1/news/f1-qatar-gp-fp3-report/10878646/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "source_name": "Autosport",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/0Zq8mQ86/s6/andrea-kimi-antonelli-mercedes-2.jpg",
-      "published_at": 1795880213000
     }
   ]
 }
