@@ -1,9 +1,18 @@
 {
   "metadata": {
-    "last_updated": "2026-11-29T19:32:26.840571Z",
+    "last_updated": "2026-11-29T20:02:40.460915Z",
     "total_news": 22
   },
   "news": [
+    {
+      "id": "https://www.motorsport.com/f1/news/winners-and-losers-from-f1s-lacklustre-qatar-grand-prix/10879223/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "title": "Winners and losers from F1's lacklustre Qatar Grand Prix",
+      "snippet": "One week after Las Vegas' overtaking bonanza, the contrast with Doha's Qatar Grand Prix could hardly be any bigger. The 2026 edition provided yet more evidence that the Lusail circuit, while great for bikes, is not a proper F1 grand prix venue. With a distinct lack of overtaking opportunities, the main excitement came from the amount of gravel and other debris that was strewn onto the racing ...Keep reading",
+      "link": "https://www.motorsport.com/f1/news/winners-and-losers-from-f1s-lacklustre-qatar-grand-prix/10879223/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "source_name": "Motorsport",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/2jEAeJq0/s6/andrea-kimi-antonelli-mercedes.jpg",
+      "published_at": 1795982167000
+    },
     {
       "id": "https://www.motorsport.com/f1/news/max-verstappen-reveals-red-bull-damage-at-qatar-gp-half-my-car-was-full-of-holes/10879198/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
       "title": "Max Verstappen reveals Red Bull damage at Qatar GP: 'Half my car was full of holes'",
@@ -192,15 +201,6 @@
       "source_name": "Motorsport",
       "image_url": "https://cdn-1.motorsport.com/images/amp/63QaDXg2/s6/lewis-hamilton-ferrari-a10878832-b704-2.jpg",
       "published_at": 1795899656000
-    },
-    {
-      "id": "https://www.skysports.com/f1/live-blog/12433/13617474/f1-qatar-gp-qualifying-and-final-practice-updates-results-stream-and-highlights-from-formula-1-race-weekend-in-doha",
-      "title": "Camara given Qatar GP three-place grid drop for impeding Bortoleto",
-      "snippet": "",
-      "link": "https://www.skysports.com/f1/live-blog/12433/13617474/f1-qatar-gp-qualifying-and-final-practice-updates-results-stream-and-highlights-from-formula-1-race-weekend-in-doha",
-      "source_name": "Sky Sports",
-      "image_url": "https://e0.365dm.com/26/11/1920x1080/skysports-f1-rafael-camara_7419220.jpg?20261128203048",
-      "published_at": 1795897800000
     }
   ]
 }
