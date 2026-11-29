@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "last_updated": "2026-11-29T15:02:33.331774Z",
+    "last_updated": "2026-11-29T16:33:13.801788Z",
     "total_news": 22
   },
   "news": [
@@ -33,11 +33,11 @@
     },
     {
       "id": "https://www.skysports.com/f1/live-blog/12433/13617480/f1-qatar-gp-live-race-updates-results-stream-and-highlights-from-22nd-round-of-2026-formula-1-season-in-doha",
-      "title": "Qatar GP: Russell heads Antonelli on front row with Mercedes rivals in behind LIVE!",
+      "title": "Qatar GP: Russell regains lead as Ferrari's race starts to unravel LIVE!",
       "snippet": "",
       "link": "https://www.skysports.com/f1/live-blog/12433/13617480/f1-qatar-gp-live-race-updates-results-stream-and-highlights-from-22nd-round-of-2026-formula-1-season-in-doha",
       "source_name": "Sky Sports",
-      "image_url": "https://e1.365dm.com/26/11/1920x1080/skysports-george-russell-mercedes_7419542.jpg?20261129142647",
+      "image_url": "https://e0.365dm.com/26/11/1920x1080/skysports-qatar-gp-race-start_7419729.jpg?20261129161940",
       "published_at": 1795960800000
     },
     {
@@ -176,6 +176,15 @@
       "published_at": 1795897124000
     },
     {
+      "id": "https://www.autosport.com/f1/news/why-mercedes-caused-an-unhappy-kimi-antonelli-in-q3-at-f1s-qatar-gp/10878769/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "title": "Why Mercedes caused an unhappy Antonelli in Q3 at F1's Qatar GP",
+      "snippet": "Mercedes boss Toto Wolff has explained why his team went against the wishes of an unhappy Kimi Antonelli during qualifying for the Formula 1 Qatar Grand Prix.The Silver Arrows took 1-2 for Sunday’s grid with George Russell on pole ahead of Antonelli, who trailed his team-mate by 0.128s while McLaren’s Lando Norris took third.Despite it being a strong performance from Mercedes ...Keep reading",
+      "link": "https://www.autosport.com/f1/news/why-mercedes-caused-an-unhappy-kimi-antonelli-in-q3-at-f1s-qatar-gp/10878769/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "source_name": "Autosport",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/0LdeXpJ0/s6/andrea-kimi-antonelli-mercedes-2.jpg",
+      "published_at": 1795895946000
+    },
+    {
       "id": "https://www.autosport.com/f1/news/f1-qatar-gp-fp3-report/10878646/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
       "title": "F1 Qatar GP: Antonelli takes clean sweep of top spot in practice",
       "snippet": "Kimi Antonelli has handed Mercedes a clean sweep of Qatar Grand Prix practice sessions as the Silver Arrows head to Formula 1 qualifying with a huge advantage.George Russell went quickest before halfway as teams embarked on soft-tyre runs as Mercedes' continued its ominous form on the high-downforce motorcycle circuit of Lusail, only for Antonelli to take another chunk out of that lap time in ...Keep reading",
@@ -192,15 +201,6 @@
       "source_name": "Motorsport",
       "image_url": "https://cdn-1.motorsport.com/images/amp/68VWnDB2/s6/nikolas-tombazis-fia.jpg",
       "published_at": 1795867486000
-    },
-    {
-      "id": "https://www.motorsport.com/f1/news/two-years-later-george-russell-softens-stance-on-max-verstappens-infamous-2024-in-the-wall-threat/10878305/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "title": "George Russell softens stance on Max Verstappen’s infamous 2024 “in the wall” threat",
-      "snippet": "Two years ago at the Losail International Circuit, a routine qualifying cooldown lap turned a simmering paddock tension into open warfare. Now, returning to the exact venue where his feud with Max Verstappen detonated - and days after Las Vegas poured fresh gasoline on it - George Russell is offering a strikingly calmer verdict on the threat that once pushed him to brand the Dutchman a ...Keep reading",
-      "link": "https://www.motorsport.com/f1/news/two-years-later-george-russell-softens-stance-on-max-verstappens-infamous-2024-in-the-wall-threat/10878305/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "source_name": "Motorsport",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/6b8ZArn2/s6/george-russell-mercedes-a10878305-b705-2.jpg",
-      "published_at": 1795866902000
     }
   ]
 }
