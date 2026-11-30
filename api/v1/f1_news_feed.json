@@ -1,9 +1,27 @@
 {
   "metadata": {
-    "last_updated": "2026-11-30T11:32:28.842583Z",
+    "last_updated": "2026-11-30T12:32:31.111720Z",
     "total_news": 22
   },
   "news": [
+    {
+      "id": "https://www.motorsport.com/f1/news/lewis-hamilton-claims-ferrari-is-up-to-40-bhp-down-as-frederic-vasseur-reveals-2027-rethink/10879354/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "title": "Lewis Hamilton claims Ferrari is up to 40 bhp down as Frederic Vasseur reveals 2027 rethink",
+      "snippet": "Ferrari secured second place in the constructors' championship in Qatar, although the Formula 1 weekends in Las Vegas and Lusail demonstrated that there is still plenty of work to be done if the Scuderia wants to aim one place higher next year.During qualifying in Vegas, Ferrari was particularly short of top speed, although that was somewhat masked in Saturday's race by the slipstream ...Keep reading",
+      "link": "https://www.motorsport.com/f1/news/lewis-hamilton-claims-ferrari-is-up-to-40-bhp-down-as-frederic-vasseur-reveals-2027-rethink/10879354/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "source_name": "Motorsport",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/2eZxe8jY/s6/lewis-hamilton-ferrari.jpg",
+      "published_at": 1796040783000
+    },
+    {
+      "id": "https://www.motorsport.com/f1/news/fred-vasseur-hits-back-at-ferrari-team-orders-questions-nothing-happened-today/10879345/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "title": "Fred Vasseur hits back at Ferrari team orders questions: “Nothing happened today”",
+      "snippet": "Fred Vasseur had zero patience for another round of Ferrari drama interrogation on Sunday night. Even after Lewis Hamilton and Charles Leclerc crossed the Losail finish line sixth and seventh 0.483 seconds apart under late hold-position instructions to clinch second place in the 2026 constructors’ championship, reporters immediately pressed the Ferrari boss on whether his drivers had finally ...Keep reading",
+      "link": "https://www.motorsport.com/f1/news/fred-vasseur-hits-back-at-ferrari-team-orders-questions-nothing-happened-today/10879345/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "source_name": "Motorsport",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/YN7vBdV6/s6/frederic-vasseur-ferrari-a10879345-b704-2.jpg",
+      "published_at": 1796038503000
+    },
     {
       "id": "https://www.skysports.com/f1/news/12433/13516662/f1-team-mate-2026-head-to-head-qualifying-race-sprint-latest-scores-results-from-formula-1-season",
       "title": "F1 2026 team-mate head-to-heads after Qatar GP",
@@ -48,15 +66,6 @@
       "source_name": "Motorsport",
       "image_url": "https://cdn-1.motorsport.com/images/amp/6lmAe1x0/s6/lance-stroll-aston-martin-raci-2.jpg",
       "published_at": 1796034997000
-    },
-    {
-      "id": "https://www.motorsport.com/f1/news/lewis-hamilton-leclerc-followed-ferrari-upgrades-he-asked-for/10879339/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "title": "Lewis Hamilton credits his own Ferrari requests after constructors' P2 sealed",
-      "snippet": "Ferrari left Losail on Sunday night far off the podium, yet with its primary late-season target locked down. By bringing home sixth and seventh behind Mercedes’ dominant 1–2 - with Lewis Hamilton holding off team-mate Charles Leclerc by 0.483 seconds under late team orders - the Scuderia mathematically clinched second place in the 2026 constructors’ championship on 531 points, moving 75 ...Keep reading",
-      "link": "https://www.motorsport.com/f1/news/lewis-hamilton-leclerc-followed-ferrari-upgrades-he-asked-for/10879339/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "source_name": "Motorsport",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/YK15V8X0/s6/lewis-hamilton-ferrari-a10879339-b704-2.jpg",
-      "published_at": 1796034204000
     },
     {
       "id": "https://www.motorsport.com/f1/news/oscar-piastris-unmatched-humour-praised-as-qatar-gp-cooldown-room-comment-goes-viral/10879349/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
@@ -156,15 +165,6 @@
       "source_name": "Autosport",
       "image_url": "https://cdn-1.motorsport.com/images/amp/0Zq8eeN6/s6/george-russell-mercedes-2.jpg",
       "published_at": 1795985355000
-    },
-    {
-      "id": "https://www.bbc.co.uk/sounds/play/p0pqk02g?at_medium=RSS&at_campaign=rss",
-      "title": "F1: Chequered Flag",
-      "snippet": "Could anyone stop the dominant Mercedes at the Qatar GP?",
-      "link": "https://www.bbc.co.uk/sounds/play/p0pqk02g?at_medium=RSS&at_campaign=rss",
-      "source_name": "BBC Sport",
-      "image_url": "https://ichef.bbci.co.uk/images/ic/240x135/p0n5q1dv.jpg",
-      "published_at": 1795984800000
     },
     {
       "id": "https://www.bbc.co.uk/sport/formula1/articles/cvrlg2800jewo?at_medium=RSS&at_campaign=rss",
