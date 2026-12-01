@@ -1,9 +1,18 @@
 {
   "metadata": {
-    "last_updated": "2026-12-01T17:32:27.838579Z",
+    "last_updated": "2026-12-01T18:02:27.349640Z",
     "total_news": 22
   },
   "news": [
+    {
+      "id": "https://www.motorsport.com/imsa/news/report-max-verstappen-to-compete-in-rolex-24-at-daytona/10879741/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "title": "Report: Max Verstappen to compete in Rolex 24 at Daytona",
+      "snippet": "Max Verstappen is set to make his Rolex 24 Hours at Daytona debut next January, according to a report from The Athletic. Verstappen recently traveled to Daytona for what he called a Red Bull filming trip ahead of the Las Vegas Grand Prix, and Motorsport.com understands that there have been discussions about a Rolex 24 outing for some time now.When asked last month about running the Rolex 24 ...Keep reading",
+      "link": "https://www.motorsport.com/imsa/news/report-max-verstappen-to-compete-in-rolex-24-at-daytona/10879741/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "source_name": "Motorsport",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/YMXbr132/s6/max-verstappen-red-bull-racing-2.jpg",
+      "published_at": 1796146437000
+    },
     {
       "id": "https://www.autosport.com/f1/news/antonelli-russell-qatar-gp-fight-gave-wolff-flashbacks-to-2016/10879725/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
       "title": "Antonelli-Russell fight at Qatar GP gave Wolff flashbacks to 2016",
@@ -192,15 +201,6 @@
       "source_name": "Motorsport",
       "image_url": "https://cdn-1.motorsport.com/images/amp/Y9lNLpG2/s6/toto-wolff-mercedes.jpg",
       "published_at": 1796036652000
-    },
-    {
-      "id": "https://www.skysports.com/f1/news/12433/13618293/qatar-grand-prix-martin-brundles-verdict-on-mercedes-dominance-george-russell-damage-and-struggle-for-ferraris",
-      "title": "Brundle's verdict on Mercedes dominance, 'hampered' Russell and struggling Ferraris",
-      "snippet": "It felt business as usual for the Qatar Grand Prix a race many of us suspected would not happen.",
-      "link": "https://www.skysports.com/f1/news/12433/13618293/qatar-grand-prix-martin-brundles-verdict-on-mercedes-dominance-george-russell-damage-and-struggle-for-ferraris",
-      "source_name": "Sky Sports",
-      "image_url": "https://e1.365dm.com/26/11/1920x1080/skysports-f1-george-russell_7420396.jpg?20261130102827",
-      "published_at": 1796035200000
     }
   ]
 }
