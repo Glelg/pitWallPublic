@@ -1,9 +1,18 @@
 {
   "metadata": {
-    "last_updated": "2026-12-01T23:02:30.341724Z",
+    "last_updated": "2026-12-01T23:32:28.053599Z",
     "total_news": 22
   },
   "news": [
+    {
+      "id": "https://www.motorsport.com/f1/news/mclaren-apologises-to-lando-norris-for-qatar-start-issue-should-never-happen-twice/10879394/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "title": "McLaren apologises to Lando Norris for Qatar start issue: “Should never happen twice”",
+      "snippet": "McLaren left the Losail International Circuit celebrating a crucial nine-point swing in the constructors’ championship, yet team principal Andrea Stella made clear Sunday night’s haul could - and should - have been bigger.Lining up third as the lead challenger behind Mercedes’ dominant front row, 2025 world champion Lando Norris saw his podium bid unravel the instant the lights went out ...Keep reading",
+      "link": "https://www.motorsport.com/f1/news/mclaren-apologises-to-lando-norris-for-qatar-start-issue-should-never-happen-twice/10879394/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "source_name": "Motorsport",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/6VyKNAvY/s6/lando-norris-mclaren-a10879394-b706-2.jpg",
+      "published_at": 1796167451000
+    },
     {
       "id": "https://www.motorsport.com/f1/news/alex-albon-marries-long-term-partner-lily-muni-he-lifetime-contract-signed/10879761/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
       "title": "Alex Albon marries long-term partner Lily Muni He: \"Lifetime contract signed\"",
@@ -192,15 +201,6 @@
       "source_name": "Motorsport",
       "image_url": "https://cdn-1.motorsport.com/images/amp/YN7vBdV6/s6/frederic-vasseur-ferrari-a10879345-b704-2.jpg",
       "published_at": 1796038503000
-    },
-    {
-      "id": "https://www.skysports.com/f1/news/12433/13516662/f1-team-mate-2026-head-to-head-qualifying-race-sprint-latest-scores-results-from-formula-1-season",
-      "title": "F1 2026 team-mate head-to-heads after Qatar GP",
-      "snippet": "The 2026 Formula 1 head-to-heads with all of the latest Qualifying, Sprint and Grand Prix scores in each of the 11 teams.",
-      "link": "https://www.skysports.com/f1/news/12433/13516662/f1-team-mate-2026-head-to-head-qualifying-race-sprint-latest-scores-results-from-formula-1-season",
-      "source_name": "Sky Sports",
-      "image_url": "https://e2.365dm.com/26/03/1920x1080/skysports-f1-f1-2026-f1-field_7186813.jpg?20260309102551",
-      "published_at": 1796037000000
     }
   ]
 }
