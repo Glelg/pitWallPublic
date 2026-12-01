@@ -1,9 +1,18 @@
 {
   "metadata": {
-    "last_updated": "2026-12-01T05:32:22.821951Z",
+    "last_updated": "2026-12-01T06:02:26.586299Z",
     "total_news": 22
   },
   "news": [
+    {
+      "id": "https://www.skysports.com/f1/news/12433/13618363/lewis-hamilton-reveals-extent-of-ferrari-power-deficit-to-mercedes-and-red-bull-ahead-of-abu-dhabi-grand-prix",
+      "title": "Hamilton reveals Ferrari power deficit to rivals",
+      "snippet": "Lewis Hamilton has revealed Ferrari face a deficit of 40 brake horsepower compared to Mercedes and Red Bull going into 2027.",
+      "link": "https://www.skysports.com/f1/news/12433/13618363/lewis-hamilton-reveals-extent-of-ferrari-power-deficit-to-mercedes-and-red-bull-ahead-of-abu-dhabi-grand-prix",
+      "source_name": "Sky Sports",
+      "image_url": "https://e0.365dm.com/26/11/1920x1080/skysports-f1-lewis-hamilton_7420581.jpg?20261130142733",
+      "published_at": 1796104800000
+    },
     {
       "id": "https://www.motorsport.com/f1/news/all-show-no-substance-toto-wolff-critical-of-mooted-cadillac-twg-sale/10879380/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
       "title": "\"All show, no substance\" - Toto Wolff critical of mooted Cadillac TWG sale",
@@ -59,15 +68,6 @@
       "published_at": 1796042818000
     },
     {
-      "id": "https://www.motorsport.com/f1/news/lewis-hamilton-claims-ferrari-is-up-to-40-bhp-down-as-frederic-vasseur-reveals-2027-rethink/10879354/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "title": "Lewis Hamilton claims Ferrari is up to 40 bhp down as Frederic Vasseur reveals 2027 rethink",
-      "snippet": "Ferrari secured second place in the constructors' championship in Qatar, although the Formula 1 weekends in Las Vegas and Lusail demonstrated that there is still plenty of work to be done if the Scuderia wants to aim one place higher next year.During qualifying in Vegas, Ferrari was particularly short of top speed, although that was somewhat masked in Saturday's race by the slipstream ...Keep reading",
-      "link": "https://www.motorsport.com/f1/news/lewis-hamilton-claims-ferrari-is-up-to-40-bhp-down-as-frederic-vasseur-reveals-2027-rethink/10879354/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "source_name": "Motorsport",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/2eZxe8jY/s6/lewis-hamilton-ferrari.jpg",
-      "published_at": 1796040783000
-    },
-    {
       "id": "https://www.motorsport.com/f1/news/fred-vasseur-hits-back-at-ferrari-team-orders-questions-nothing-happened-today/10879345/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
       "title": "Fred Vasseur hits back at Ferrari team orders questions: “Nothing happened today”",
       "snippet": "Fred Vasseur had zero patience for another round of Ferrari drama interrogation on Sunday night. Even after Lewis Hamilton and Charles Leclerc crossed the Losail finish line sixth and seventh 0.483 seconds apart under late hold-position instructions to clinch second place in the 2026 constructors’ championship, reporters immediately pressed the Ferrari boss on whether his drivers had finally ...Keep reading",
@@ -120,6 +120,15 @@
       "source_name": "Motorsport",
       "image_url": "https://cdn-1.motorsport.com/images/amp/6lmAe1x0/s6/lance-stroll-aston-martin-raci-2.jpg",
       "published_at": 1796034997000
+    },
+    {
+      "id": "https://www.motorsport.com/f1/news/lewis-hamilton-leclerc-followed-ferrari-upgrades-he-asked-for/10879339/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "title": "Lewis Hamilton credits his own Ferrari requests after constructors' P2 sealed",
+      "snippet": "Ferrari left Losail on Sunday night far off the podium, yet with its primary late-season target locked down. By bringing home sixth and seventh behind Mercedes’ dominant 1–2 - with Lewis Hamilton holding off team-mate Charles Leclerc by 0.483 seconds under late team orders - the Scuderia mathematically clinched second place in the 2026 constructors’ championship on 531 points, moving 75 ...Keep reading",
+      "link": "https://www.motorsport.com/f1/news/lewis-hamilton-leclerc-followed-ferrari-upgrades-he-asked-for/10879339/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "source_name": "Motorsport",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/YK15V8X0/s6/lewis-hamilton-ferrari-a10879339-b704-2.jpg",
+      "published_at": 1796034204000
     },
     {
       "id": "https://www.motorsport.com/f1/news/oscar-piastris-unmatched-humour-praised-as-qatar-gp-cooldown-room-comment-goes-viral/10879349/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
@@ -191,15 +200,6 @@
       "link": "https://www.skysports.com/f1/news/12433/13617919/lewis-hamilton-says-ferrari-made-right-call-on-holding-position-with-charles-leclerc-late-on-in-qatar-grand-prix",
       "source_name": "Sky Sports",
       "image_url": "https://e0.365dm.com/26/11/1920x1080/skysports-lewis-hamilton-charles-leclerc_7420132.jpg?20261129205313",
-      "published_at": 1795986000000
-    },
-    {
-      "id": "https://www.skysports.com/f1/live-blog/12433/13617480/f1-qatar-gp-live-race-updates-results-stream-and-highlights-from-22nd-round-of-2026-formula-1-season-in-doha",
-      "title": "Racing Bulls pair Lawson, Lindblad to review Qatar GP contact",
-      "snippet": "",
-      "link": "https://www.skysports.com/f1/live-blog/12433/13617480/f1-qatar-gp-live-race-updates-results-stream-and-highlights-from-22nd-round-of-2026-formula-1-season-in-doha",
-      "source_name": "Sky Sports",
-      "image_url": "https://e0.365dm.com/26/11/1920x1080/skysports-f1-arvid-lindblad_7420148.jpg?20261129211221",
       "published_at": 1795986000000
     }
   ]
