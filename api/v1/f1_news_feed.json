@@ -1,9 +1,18 @@
 {
   "metadata": {
-    "last_updated": "2026-12-01T17:02:21.853208Z",
+    "last_updated": "2026-12-01T17:32:27.838579Z",
     "total_news": 22
   },
   "news": [
+    {
+      "id": "https://www.autosport.com/f1/news/antonelli-russell-qatar-gp-fight-gave-wolff-flashbacks-to-2016/10879725/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "title": "Antonelli-Russell fight at Qatar GP gave Wolff flashbacks to 2016",
+      "snippet": "Mercedes Formula 1 boss Toto Wolff stopped Kimi Antonelli attacking team-mate George Russell at the Qatar Grand Prix - as it reminded him of the infamous Lewis Hamilton and NIco Rosberg rivalry.The Silver Arrows were dominant in Sunday’s race with Russell starting from pole and Antonelli in second; both streaked at least seven seconds clear in the opening 11 laps at Lusail.That was ...Keep reading",
+      "link": "https://www.autosport.com/f1/news/antonelli-russell-qatar-gp-fight-gave-wolff-flashbacks-to-2016/10879725/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "source_name": "Autosport",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/6zoDaZj0/s6/andrea-kimi-antonelli-mercedes-3.jpg",
+      "published_at": 1796144438000
+    },
     {
       "id": "https://www.motorsport.com/f1/news/lewis-hamilton-suggests-qatar-f1-track-changes-either-that-or-we-dont-race-here/10879581/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
       "title": "Lewis Hamilton suggests Qatar F1 track changes: \"Either that or we don't race here\"",
@@ -12,6 +21,15 @@
       "source_name": "Motorsport",
       "image_url": "https://cdn-1.motorsport.com/images/amp/YvKBazn6/s6/lewis-hamilton-ferrari.jpg",
       "published_at": 1796143684000
+    },
+    {
+      "id": "https://www.skysports.com/f1/news/12822277/the-f1-show-podcast-sky-sports",
+      "title": "The F1 Show: Antonelli's Russell offer & have Ferrari set new ground rules?",
+      "snippet": "",
+      "link": "https://www.skysports.com/f1/news/12822277/the-f1-show-podcast-sky-sports",
+      "source_name": "Sky Sports",
+      "image_url": "https://e0.365dm.com/26/03/1920x1080/skysports-the-f1-show-formula-one_7179666.png?20260302111438",
+      "published_at": 1796142960000
     },
     {
       "id": "https://www.motorsport.com/f1/news/f1-abu-dhabi-gp-2026-start-time-schedule-how-to-watch/10879708/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
@@ -23,13 +41,13 @@
       "published_at": 1796141425000
     },
     {
-      "id": "https://www.motorsport.com/f1/news/the-reason-for-toto-wolff-stopping-kimi-antonellis-fight-with-george-russell-at-f1s-qatar-gp/10879607/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "title": "The reason why Toto Wolff stopped Kimi Antonelli's fight with George Russell at Qatar GP",
-      "snippet": "Mercedes Formula 1 boss Toto Wolff stopped Kimi Antonelli attacking team-mate George Russell at the Qatar Grand Prix - as it reminded him of the infamous Lewis Hamilton and NIco Rosberg rivalry.The Silver Arrows were dominant in Sunday’s race with Russell starting from pole and Antonelli in second; both streaked at least seven seconds clear in the opening 11 laps at Lusail.That was ...Keep reading",
-      "link": "https://www.motorsport.com/f1/news/the-reason-for-toto-wolff-stopping-kimi-antonellis-fight-with-george-russell-at-f1s-qatar-gp/10879607/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "id": "https://www.motorsport.com/f1/news/mercedes-apologises-to-ferrari-after-toto-wolff-wrongly-blames-ferrari-for-russells-qatar-gp-damage/10879406/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "title": "Mercedes issues apology after mistakenly blaming Ferrari for George Russell’s Qatar GP damage",
+      "snippet": "Mercedes had to offer Ferrari a tongue-in-cheek apology after sharing behind-the-scenes garage footage from the 2026 Qatar Grand Prix in which team principal Toto Wolff mistakenly pinned George Russell’s race-ruining floor damage on the Maranello outfit.In a clip filmed inside the Losail garage shortly after Sunday’s chequered flag, Wolff crouched beside Russell’s No. 63 W17 to examine a ...Keep reading",
+      "link": "https://www.motorsport.com/f1/news/mercedes-apologises-to-ferrari-after-toto-wolff-wrongly-blames-ferrari-for-russells-qatar-gp-damage/10879406/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
       "source_name": "Motorsport",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/6zoDaxe0/s6/george-russell-mercedes-2.jpg",
-      "published_at": 1796137994000
+      "image_url": "https://cdn-1.motorsport.com/images/amp/2dEoejBY/s6/george-russell-mercedes-a10879406-b705-2.jpg",
+      "published_at": 1796133602000
     },
     {
       "id": "https://www.motorsport.com/f1/news/oscar-piastri-power-units-arent-really-the-cause-of-my-struggles-in-2026/10879389/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
@@ -140,6 +158,15 @@
       "published_at": 1796048465000
     },
     {
+      "id": "https://www.motorsport.com/f1/news/toto-wolff-gives-kimi-antonelli-green-light-to-race-nordschleife-with-max-verstappen/10879367/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "title": "Toto Wolff gives Kimi Antonelli green light to race Nordschleife with Max Verstappen",
+      "snippet": "Kimi Antonelli barely had to ask twice. Three days after the newly crowned 2026 Formula 1 world champion revealed he had already discussed sharing a car with Max Verstappen at the Nürburgring Nordschleife, Mercedes team principal Toto Wolff cleared the biggest hurdle on Sunday night in Qatar. Asked post-race whether it was still too soon to let his 20-year-old star tackle the famed \"Green ...Keep reading",
+      "link": "https://www.motorsport.com/f1/news/toto-wolff-gives-kimi-antonelli-green-light-to-race-nordschleife-with-max-verstappen/10879367/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "source_name": "Motorsport",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/25dLZ990/s6/andrea-kimi-antonelli-mercedes-a10879367-b708-3.jpg",
+      "published_at": 1796042818000
+    },
+    {
       "id": "https://www.motorsport.com/f1/news/fred-vasseur-hits-back-at-ferrari-team-orders-questions-nothing-happened-today/10879345/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
       "title": "Fred Vasseur hits back at Ferrari team orders questions: “Nothing happened today”",
       "snippet": "Fred Vasseur had zero patience for another round of Ferrari drama interrogation on Sunday night. Even after Lewis Hamilton and Charles Leclerc crossed the Losail finish line sixth and seventh 0.483 seconds apart under late hold-position instructions to clinch second place in the 2026 constructors’ championship, reporters immediately pressed the Ferrari boss on whether his drivers had finally ...Keep reading",
@@ -174,33 +201,6 @@
       "source_name": "Sky Sports",
       "image_url": "https://e1.365dm.com/26/11/1920x1080/skysports-f1-george-russell_7420396.jpg?20261130102827",
       "published_at": 1796035200000
-    },
-    {
-      "id": "https://www.motorsport.com/f1/news/lance-stroll-in-doubt-for-f1s-abu-dhabi-gp-after-back-pain-in-qatar/10879372/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "title": "Lance Stroll a doubt for F1's Abu Dhabi GP after back pain in Qatar",
-      "snippet": "Aston Martin Formula 1 driver Lance Stroll is a fitness doubt for this weekend’s Abu Dhabi season finale after retiring from the Qatar Grand Prix due to back pain.The 28-year-old completed just 25 of the scheduled 57 laps at Lusail International Circuit on Sunday with the same pain that is understood to have bothered him since Friday.So it is a waiting game for Stroll with such a quick ...Keep reading",
-      "link": "https://www.motorsport.com/f1/news/lance-stroll-in-doubt-for-f1s-abu-dhabi-gp-after-back-pain-in-qatar/10879372/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "source_name": "Motorsport",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/6lmAe1x0/s6/lance-stroll-aston-martin-raci-2.jpg",
-      "published_at": 1796034997000
-    },
-    {
-      "id": "https://www.motorsport.com/f1/news/lewis-hamilton-leclerc-followed-ferrari-upgrades-he-asked-for/10879339/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "title": "Lewis Hamilton credits his own Ferrari requests after constructors' P2 sealed",
-      "snippet": "Ferrari left Losail on Sunday night far off the podium, yet with its primary late-season target locked down. By bringing home sixth and seventh behind Mercedes’ dominant 1–2 - with Lewis Hamilton holding off team-mate Charles Leclerc by 0.483 seconds under late team orders - the Scuderia mathematically clinched second place in the 2026 constructors’ championship on 531 points, moving 75 ...Keep reading",
-      "link": "https://www.motorsport.com/f1/news/lewis-hamilton-leclerc-followed-ferrari-upgrades-he-asked-for/10879339/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "source_name": "Motorsport",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/YK15V8X0/s6/lewis-hamilton-ferrari-a10879339-b704-2.jpg",
-      "published_at": 1796034204000
-    },
-    {
-      "id": "https://www.motorsport.com/f1/news/oscar-piastris-unmatched-humour-praised-as-qatar-gp-cooldown-room-comment-goes-viral/10879349/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "title": "Oscar Piastri's \"unmatched\" humour praised as Qatar GP cooldown room comment goes viral",
-      "snippet": "McLaren Formula 1 driver Oscar Piastri's dry sense of humour has gone viral after the Qatar Grand Prix, when he asked Mercedes' Kimi Antonelli and George Russell why they had not taken each other out.Piastri finished third at the Losail International Circuit behind a Mercedes 1-2, and in the cooldown room afterwards the three drivers watched a replay of Antonelli and Russell almost touching as ...Keep reading",
-      "link": "https://www.motorsport.com/f1/news/oscar-piastris-unmatched-humour-praised-as-qatar-gp-cooldown-room-comment-goes-viral/10879349/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "source_name": "Motorsport",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/0R7B33o2/s6/oscar-piastri-mclaren-a10879349-b706-2.jpg",
-      "published_at": 1796033081000
     }
   ]
 }
