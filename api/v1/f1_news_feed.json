@@ -1,9 +1,18 @@
 {
   "metadata": {
-    "last_updated": "2026-12-01T09:02:35.276946Z",
+    "last_updated": "2026-12-01T09:32:27.652243Z",
     "total_news": 22
   },
   "news": [
+    {
+      "id": "https://www.motorsport.com/f1/news/liam-lawson-apologises-for-rude-clash-with-arvid-lindblad-in-qatar-gp/10879481/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "title": "Liam Lawson apologises for \"rude\" clash with Arvid Lindblad in Qatar GP",
+      "snippet": "Liam Lawson apologised for the lap-one clash with his Racing Bulls Formula 1 team-mate Arvid Lindblad at the Qatar Grand Prix.Lindblad started eighth with Lawson in 10th at Lusail on Sunday but the former dropped behind Ferrari’s Lewis Hamilton at Turn 1, leaving him vulnerable to an attack from the Kiwi.Lawson made his move for ninth approaching the second corner, but not being fully on ...Keep reading",
+      "link": "https://www.motorsport.com/f1/news/liam-lawson-apologises-for-rude-clash-with-arvid-lindblad-in-qatar-gp/10879481/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "source_name": "Motorsport",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/0rVPaOm0/s6/liam-lawson-racing-bulls-2.jpg",
+      "published_at": 1796116834000
+    },
     {
       "id": "https://www.bbc.co.uk/sport/formula1/articles/c62l5p18vj5ko?at_medium=RSS&at_campaign=rss",
       "title": "Mercedes' rivals in 2027, Honda and penalties - F1 Q&A",
@@ -192,15 +201,6 @@
       "source_name": "Sky Sports",
       "image_url": "https://e0.365dm.com/26/11/1920x1080/skysports-f1-george-russell_7420135.jpg?20261129205731",
       "published_at": 1795986900000
-    },
-    {
-      "id": "https://www.motorsport.com/f1/news/i-have-to-pay-for-many-pizzas-how-mclarens-team-boss-lost-a-max-verstappen-lando-norris-bet/10879251/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "title": "\"I have to pay for many pizzas\" – How McLaren's team boss lost a Max Verstappen-Lando Norris bet",
-      "snippet": "Although McLaren has gained points on Red Bull in the battle for third place in the Formula 1 constructors' championship and heads into the season finale in Abu Dhabi level on points, the weekend in Qatar could have gone even better.Red Bull was vulnerable due to damage to both cars, but Max Verstappen nevertheless managed to hold on to fourth place. Lando Norris closed the gap twice, but was ...Keep reading",
-      "link": "https://www.motorsport.com/f1/news/i-have-to-pay-for-many-pizzas-how-mclarens-team-boss-lost-a-max-verstappen-lando-norris-bet/10879251/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "source_name": "Motorsport",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/2jEAeON0/s6/max-verstappen-red-bull-racing-2.jpg",
-      "published_at": 1795986207000
     }
   ]
 }
