@@ -1,9 +1,18 @@
 {
   "metadata": {
-    "last_updated": "2026-12-01T07:02:31.017581Z",
+    "last_updated": "2026-12-01T08:02:34.100593Z",
     "total_news": 22
   },
   "news": [
+    {
+      "id": "https://www.bbc.co.uk/sport/formula1/articles/c62l5p18vj5ko?at_medium=RSS&at_campaign=rss",
+      "title": "Mercedes' rivals in 2027, Honda and penalties - F1 Q&A",
+      "snippet": "BBC F1 correspondent Andrew Benson answers your latest questions after the Qatar Grand Prix.",
+      "link": "https://www.bbc.co.uk/sport/formula1/articles/c62l5p18vj5ko?at_medium=RSS&at_campaign=rss",
+      "source_name": "BBC Sport",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d6b7/live/01440890-ecce-11f1-9bde-a990e3a760d4.jpg",
+      "published_at": 1796110539000
+    },
     {
       "id": "https://www.skysports.com/f1/news/12433/13618363/lewis-hamilton-reveals-extent-of-ferrari-power-deficit-to-mercedes-and-red-bull-ahead-of-abu-dhabi-grand-prix",
       "title": "Hamilton reveals Ferrari power deficit to rivals",
@@ -192,15 +201,6 @@
       "source_name": "Motorsport",
       "image_url": "https://cdn-1.motorsport.com/images/amp/2jEAeON0/s6/max-verstappen-red-bull-racing-2.jpg",
       "published_at": 1795986207000
-    },
-    {
-      "id": "https://www.skysports.com/f1/news/12433/13617919/lewis-hamilton-says-ferrari-made-right-call-on-holding-position-with-charles-leclerc-late-on-in-qatar-grand-prix",
-      "title": "'Why risk it?' - Hamilton defends Ferrari call to hold position",
-      "snippet": "Lewis Hamilton says Ferrari made \"the smartest decision\" to freeze the position of their cars for the final laps of the Qatar Grand Prix given recent incidents after Charles Leclerc finished on his tail for sixth place.",
-      "link": "https://www.skysports.com/f1/news/12433/13617919/lewis-hamilton-says-ferrari-made-right-call-on-holding-position-with-charles-leclerc-late-on-in-qatar-grand-prix",
-      "source_name": "Sky Sports",
-      "image_url": "https://e0.365dm.com/26/11/1920x1080/skysports-lewis-hamilton-charles-leclerc_7420132.jpg?20261129205313",
-      "published_at": 1795986000000
     }
   ]
 }
