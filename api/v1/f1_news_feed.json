@@ -1,9 +1,18 @@
 {
   "metadata": {
-    "last_updated": "2026-12-01T11:02:33.941410Z",
+    "last_updated": "2026-12-01T11:32:29.689076Z",
     "total_news": 22
   },
   "news": [
+    {
+      "id": "https://www.motorsport.com/f1/news/toto-wolff-has-not-a-lot-of-sympathy-for-cadillac-shareholders-flipping-the-entry/10879361/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "title": "Toto Wolff has “not a lot of sympathy” for Cadillac shareholders “flipping the entry”",
+      "snippet": "Fresh off watching Mercedes dominate the 2026 Qatar Grand Prix with a 1–2 finish, Toto Wolff turned his fire toward an off-track saga threatening to reopen Formula 1’s bitterest expansion debate: reports that Cadillac F1’s controlling investors are already exploring a sale.Asked after Sunday’s race at Losail whether talks of a share sale and Cadillac’s delayed in-house engine program ...Keep reading",
+      "link": "https://www.motorsport.com/f1/news/toto-wolff-has-not-a-lot-of-sympathy-for-cadillac-shareholders-flipping-the-entry/10879361/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "source_name": "Motorsport",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/27NooQX0/s6/toto-wolff-mercedes-a10879361-b705-2.jpg",
+      "published_at": 1796122803000
+    },
     {
       "id": "https://www.autosport.com/f1/news/what-would-you-like-to-ask-juan-pablo-montoya/10856274/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
       "title": "What would you like to ask Juan Pablo Montoya?",
@@ -41,13 +50,13 @@
       "published_at": 1796104800000
     },
     {
-      "id": "https://www.motorsport.com/f1/news/all-show-no-substance-toto-wolff-critical-of-mooted-cadillac-twg-sale/10879380/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "title": "\"All show, no substance\" - Toto Wolff critical of mooted Cadillac TWG sale",
-      "snippet": "Mercedes F1 CEO Toto Wolff says a quick sale of TWG Global's Cadillac shares, one year into its F1 tenure, is \"exactly what we didn't want\" when F1 accepted an 11th expansion team, calling the team \"all show, no substance\".Cadillac finally made its long-awaited F1 debut this year following a protracted entry process, in which Toto Wolff and others F1 stakeholders were sceptical of the ...Keep reading",
-      "link": "https://www.motorsport.com/f1/news/all-show-no-substance-toto-wolff-critical-of-mooted-cadillac-twg-sale/10879380/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "source_name": "Motorsport",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/YN7vjra6/s6/sergio-perez-cadillac-racing.jpg",
-      "published_at": 1796050775000
+      "id": "https://www.autosport.com/f1/news/all-show-no-substance-toto-wolff-critical-of-mooted-cadillac-twg-sale/10879469/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "title": "Wolff critical of \"all show, no substance\" mooted Cadillac TWG sale",
+      "snippet": "Mercedes F1 CEO Toto Wolff says a quick sale of TWG Global's Cadillac shares one year into its Formula 1 tenure is \"exactly what we didn't want\" when the grid was expanded, calling the team \"all show, no substance\".Cadillac finally made its long-awaited F1 debut this year following a protracted entry process, in which Toto Wolff and others stakeholders were sceptical of the prospective team's ...Keep reading",
+      "link": "https://www.autosport.com/f1/news/all-show-no-substance-toto-wolff-critical-of-mooted-cadillac-twg-sale/10879469/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "source_name": "Autosport",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/27NQzjm0/s6/toto-wolff-mercedes-2.jpg",
+      "published_at": 1796050590000
     },
     {
       "id": "https://www.skysports.com/f1/news/12433/13618327/qatar-grand-prix-was-mercedes-dominance-a-one-off-or-have-silver-arrows-reset-the-threshold-ahead-of-2027-season",
@@ -192,15 +201,6 @@
       "source_name": "Autosport",
       "image_url": "https://cdn-1.motorsport.com/images/amp/63QaVM42/s6/lewis-hamilton-ferrari-2.jpg",
       "published_at": 1795990378000
-    },
-    {
-      "id": "https://www.bbc.co.uk/sport/formula1/articles/cwe85zdmgzjeo?at_medium=RSS&at_campaign=rss",
-      "title": "Russell's bad luck continues as Ferrari suffer 'painful' end to season",
-      "snippet": "Fate, destiny - whatever you want to call it - intervened again for George Russell just when it looked like things might finally go this way at a grand prix.",
-      "link": "https://www.bbc.co.uk/sport/formula1/articles/cwe85zdmgzjeo?at_medium=RSS&at_campaign=rss",
-      "source_name": "BBC Sport",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2de4/live/6bb3e2a0-ec3c-11f1-be29-e31c0c0834eb.jpg",
-      "published_at": 1795988397000
     }
   ]
 }
