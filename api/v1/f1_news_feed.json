@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "last_updated": "2026-12-02T15:32:38.570453Z",
+    "last_updated": "2026-12-02T16:02:23.642033Z",
     "total_news": 22
   },
   "news": [
@@ -14,6 +14,15 @@
       "published_at": 1796223891000
     },
     {
+      "id": "https://www.skysports.com/f1/news/12433/13619172/mercedes-chief-toto-wolff-accuses-cadillac-owners-of-being-all-talk-no-substance-amid-f1-team-sale-rumours",
+      "title": "'All show, no substance' - Wolff hits out at Cadillac owners amid sale rumours",
+      "snippet": "Mercedes chief Toto Wolff has hit out at the owners of Formula 1 rivals Cadillac amid speculation the American-owned team's majority shareholder could sell its stake just a year on from joining the grid.",
+      "link": "https://www.skysports.com/f1/news/12433/13619172/mercedes-chief-toto-wolff-accuses-cadillac-owners-of-being-all-talk-no-substance-amid-f1-team-sale-rumours",
+      "source_name": "Sky Sports",
+      "image_url": "https://e1.365dm.com/26/12/1920x1080/skysports-toto-wolff-mercedes_7422444.jpg?20261202151905",
+      "published_at": 1796225400000
+    },
+    {
       "id": "https://www.autosport.com/f1/news/antonelli-and-verstappen-open-to-future-nurburgring-conquest/10879877/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
       "title": "Antonelli and Verstappen open to future conquest of Nurburgring 24 Hours together",
       "snippet": "Mercedes Formula 1 team boss Toto Wolff has given his blessing to Kimi Antonelli teaming up with Max Verstappen at next year's Nurburgring 24 Hours.Antonelli revealed he and Verstappen had been discussing plans to contest the endurance classic together, with the four-time world champion making his debut in May aboard a Mercedes GT3.The 2026 F1 champion also has some sportscar experience ...Keep reading",
@@ -21,15 +30,6 @@
       "source_name": "Autosport",
       "image_url": "https://cdn-1.motorsport.com/images/amp/YvKBwP76/s6/andrea-kimi-antonelli-mercedes-2.jpg",
       "published_at": 1796216521000
-    },
-    {
-      "id": "https://www.skysports.com/f1/live-blog/12433/12466779/f1-news-rumours-and-gossip-formula-1-latest-updates-on-teams-driver-transfer-market-and-contracts",
-      "title": "Alonso to miss Abu Dhabi GP media day",
-      "snippet": "",
-      "link": "https://www.skysports.com/f1/live-blog/12433/12466779/f1-news-rumours-and-gossip-formula-1-latest-updates-on-teams-driver-transfer-market-and-contracts",
-      "source_name": "Sky Sports",
-      "image_url": "https://e1.365dm.com/26/11/1920x1080/skysports-fernando-alonso-aston_7416946.jpg?20261126105830",
-      "published_at": 1796212800000
     },
     {
       "id": "https://www.motorsport.com/f1/news/nico-rosberg-reveals-how-toto-wolff-niki-lauda-reacted-to-his-shock-f1-exit/10879571/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
@@ -42,7 +42,7 @@
     },
     {
       "id": "https://www.skysports.com/f1/news/12433/13618731/how-red-bull-mclaren-are-in-abu-dhabi-gp-showdown-over-third-place-in-constructors-championship-in-f1-2026s-final-race",
-      "title": "Red Bull vs McLaren ‘showdown' worth millions and 2027 momentum",
+      "title": "Red Bull vs McLaren 'showdown' worth millions and 2027 momentum",
       "snippet": "Formula 1's two biggest prizes for the 2026 season may have been wrapped up already as the sport prepares for its season-ending round this weekend, but there are several other intriguing fights still to settle at the Abu Dhabi Grand Prix.",
       "link": "https://www.skysports.com/f1/news/12433/13618731/how-red-bull-mclaren-are-in-abu-dhabi-gp-showdown-over-third-place-in-constructors-championship-in-f1-2026s-final-race",
       "source_name": "Sky Sports",
