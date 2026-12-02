@@ -1,9 +1,18 @@
 {
   "metadata": {
-    "last_updated": "2026-12-02T12:02:32.447780Z",
+    "last_updated": "2026-12-02T12:32:37.706086Z",
     "total_news": 22
   },
   "news": [
+    {
+      "id": "https://www.skysports.com/f1/live-blog/12433/12466779/f1-news-rumours-and-gossip-formula-1-latest-updates-on-teams-driver-transfer-market-and-contracts",
+      "title": "Alonso to miss Abu Dhabi GP media day",
+      "snippet": "",
+      "link": "https://www.skysports.com/f1/live-blog/12433/12466779/f1-news-rumours-and-gossip-formula-1-latest-updates-on-teams-driver-transfer-market-and-contracts",
+      "source_name": "Sky Sports",
+      "image_url": "https://e1.365dm.com/26/11/1920x1080/skysports-fernando-alonso-aston_7416946.jpg?20261126105830",
+      "published_at": 1796212800000
+    },
     {
       "id": "https://www.motorsport.com/f1/news/the-one-thing-max-verstappen-and-red-bull-want-to-understand-about-mercedes-dominance/10879817/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
       "title": "The one thing Max Verstappen and Red Bull want to understand about Mercedes' dominance",
@@ -192,15 +201,6 @@
       "source_name": "BBC Sport",
       "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d8b0/live/da7ae610-deaa-11f1-8253-3f203a001288.jpg",
       "published_at": 1794550340000
-    },
-    {
-      "id": "https://www.motorsport.com/f1/news/winners-and-losers-from-f1s-lacklustre-qatar-grand-prix/10879223/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "title": "Winners and losers from F1's lacklustre Qatar Grand Prix",
-      "snippet": "One week after Las Vegas' overtaking bonanza, the contrast with Doha's Qatar Grand Prix could hardly be any bigger. The 2026 edition provided yet more evidence that the Lusail circuit, while great for bikes, is not a proper F1 grand prix venue. With a distinct lack of overtaking opportunities, the main excitement came from the amount of gravel and other debris that was strewn onto the racing ...Keep reading",
-      "link": "https://www.motorsport.com/f1/news/winners-and-losers-from-f1s-lacklustre-qatar-grand-prix/10879223/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "source_name": "Motorsport",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/2jEAeJq0/s6/andrea-kimi-antonelli-mercedes.jpg",
-      "published_at": 1795982167000
     }
   ]
 }
