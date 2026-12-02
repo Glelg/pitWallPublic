@@ -1,9 +1,18 @@
 {
   "metadata": {
-    "last_updated": "2026-12-02T13:02:35.156758Z",
+    "last_updated": "2026-12-02T13:32:26.573138Z",
     "total_news": 22
   },
   "news": [
+    {
+      "id": "https://www.autosport.com/f1/news/antonelli-and-verstappen-open-to-future-nurburgring-conquest/10879877/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "title": "Antonelli and Verstappen open to future conquest of Nurburgring 24 Hours together",
+      "snippet": "Mercedes Formula 1 team boss Toto Wolff has given his blessing to Kimi Antonelli teaming up with Max Verstappen at next year's Nurburgring 24 Hours.Antonelli revealed he and Verstappen had been discussing plans to contest the endurance classic together, with the four-time world champion making his debut in May aboard a Mercedes GT3.The 2026 F1 champion also has some sportscar experience ...Keep reading",
+      "link": "https://www.autosport.com/f1/news/antonelli-and-verstappen-open-to-future-nurburgring-conquest/10879877/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "source_name": "Autosport",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/YvKBwP76/s6/andrea-kimi-antonelli-mercedes-2.jpg",
+      "published_at": 1796216521000
+    },
     {
       "id": "https://www.motorsport.com/f1/news/will-kimi-antonelli-and-max-verstappen-form-an-f1-dream-team-on-the-nordschleife-why-not/10879798/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
       "title": "Will Kimi Antonelli and Max Verstappen form an F1 dream team on the Nordschleife? \"Why not\"",
@@ -192,15 +201,6 @@
       "source_name": "Sky Sports",
       "image_url": "https://e0.365dm.com/26/11/1920x1080/skysports-f1-lewis-hamilton_7420581.jpg?20261201095051",
       "published_at": 1796104800000
-    },
-    {
-      "id": "https://www.bbc.co.uk/sport/formula1/articles/cqkgr0elvl5zo?at_medium=RSS&at_campaign=rss",
-      "title": "Bottas' stay at Cadillac confirmed for 2027",
-      "snippet": "Valtteri Bottas is retained by Cadillac for the 2027 Formula 1 season.",
-      "link": "https://www.bbc.co.uk/sport/formula1/articles/cqkgr0elvl5zo?at_medium=RSS&at_campaign=rss",
-      "source_name": "BBC Sport",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/caa0/live/585f6320-e393-11f1-b4f3-9f0685d52a1f.jpg",
-      "published_at": 1795036712000
     }
   ]
 }
