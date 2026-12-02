@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "last_updated": "2026-12-02T17:01:15.922548Z",
+    "last_updated": "2026-12-02T17:12:17.837609Z",
     "total_news": 22
   },
   "news": [
@@ -14,13 +14,13 @@
       "published_at": 1796223891000
     },
     {
-      "id": "https://www.motorsport.com/f1/news/red-bull-to-use-abu-dhabi-gp-as-important-indicator-for-f1-2027-development/10879875/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "title": "Red Bull to use Abu Dhabi GP as key indicator for F1 2027 development",
+      "id": "https://www.autosport.com/f1/news/the-lessons-abu-dhabi-can-give-red-bull-as-it-assesses-f1-2027-development/10879946/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "title": "The lessons Abu Dhabi can give Red Bull as it assesses F1 2027 development",
       "snippet": "Red Bull boss Laurent Mekies reckons the Abu Dhabi Grand Prix will give his squad an “important” indicator for where to take car development in the 2027 Formula 1 campaign.The 2026 season finishes this weekend and it’s been rather positive for Red Bull, which is on course to finish third after recovering from a slow start with its Baku upgrade in September.Red Bull has won four ...Keep reading",
-      "link": "https://www.motorsport.com/f1/news/red-bull-to-use-abu-dhabi-gp-as-important-indicator-for-f1-2027-development/10879875/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "source_name": "Motorsport",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/2wlKaOpY/s6/max-verstappen-red-bull-racing.jpg",
-      "published_at": 1796230650000
+      "link": "https://www.autosport.com/f1/news/the-lessons-abu-dhabi-can-give-red-bull-as-it-assesses-f1-2027-development/10879946/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "source_name": "Autosport",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/2y7Q4qp6/s6/max-verstappen-red-bull-racing-2.jpg",
+      "published_at": 1796230803000
     },
     {
       "id": "https://www.motorsport.com/f1/news/five-things-to-look-out-for-at-f1s-abu-dhabi-gp/10879931/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
@@ -57,15 +57,6 @@
       "source_name": "Motorsport",
       "image_url": "https://cdn-1.motorsport.com/images/amp/2wlKJOKY/s6/nico-rosberg-mercedes.jpg",
       "published_at": 1796198741000
-    },
-    {
-      "id": "https://www.motorsport.com/f1/news/kimi-antonelli-can-match-lewis-hamiltons-mercedes-record-in-abu-dhabi/10879645/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "title": "How Kimi Antonelli can match Lewis Hamilton Mercedes F1 record in Abu Dhabi",
-      "snippet": "Kimi Antonelli already owns Formula 1’s youngest world championship crown and the constructors’ title trophy alongside Mercedes. On Sunday, 6 December, at Yas Marina Circuit, he has one final shot to tie the defining single-season benchmark of the Silver Arrows’ modern dynasty.By crushing the 2026 Qatar Grand Prix by 31.476 seconds over damaged team-mate George Russell, the 20-year-old ...Keep reading",
-      "link": "https://www.motorsport.com/f1/news/kimi-antonelli-can-match-lewis-hamiltons-mercedes-record-in-abu-dhabi/10879645/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "source_name": "Motorsport",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/YBVjgN7Y/s6/andrea-kimi-antonelli-mercedes-a10879645-b705-2.jpg",
-      "published_at": 1796168056000
     },
     {
       "id": "https://www.motorsport.com/f1/news/mclaren-apologises-to-lando-norris-for-qatar-start-issue-should-never-happen-twice/10879394/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
@@ -201,6 +192,15 @@
       "source_name": "Sky Sports",
       "image_url": "https://e0.365dm.com/26/11/1920x1080/skysports-f1-lewis-hamilton_7420581.jpg?20261201095051",
       "published_at": 1796104800000
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/formula1/articles/cqkgr0elvl5zo?at_medium=RSS&at_campaign=rss",
+      "title": "Bottas' stay at Cadillac confirmed for 2027",
+      "snippet": "Valtteri Bottas is retained by Cadillac for the 2027 Formula 1 season.",
+      "link": "https://www.bbc.co.uk/sport/formula1/articles/cqkgr0elvl5zo?at_medium=RSS&at_campaign=rss",
+      "source_name": "BBC Sport",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/caa0/live/585f6320-e393-11f1-b4f3-9f0685d52a1f.jpg",
+      "published_at": 1795036712000
     }
   ]
 }
