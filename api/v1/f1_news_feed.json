@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "last_updated": "2026-12-03T14:02:31.518458Z",
+    "last_updated": "2026-12-03T14:32:36.998744Z",
     "total_news": 22
   },
   "news": [
@@ -12,6 +12,24 @@
       "source_name": "Motorsport",
       "image_url": "https://cdn-1.motorsport.com/images/amp/YMXbREm2/s6/nico-rosberg-mercedes-a10879864-b705-2.jpg",
       "published_at": 1796293149000
+    },
+    {
+      "id": "https://www.motorsport.com/f1/news/george-russell-responds-to-controversial-fia-president-f1-qatar-gp-comment/10880169/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "title": "George Russell responds to FIA president's controversial Qatar GP comment",
+      "snippet": "George Russell has said Formula 1 drivers must be \"wary\" that they are always being filmed and recorded, as he declined to discuss the viral exchange between him, McLaren's Lando Norris and FIA president Mohammed Ben Sulayem in Qatar.After Russell took pole position at the Losail International Circuit on Saturday, Ben Sulayem was filmed asking the pair: \"Which is more dangerous, being here or ...Keep reading",
+      "link": "https://www.motorsport.com/f1/news/george-russell-responds-to-controversial-fia-president-f1-qatar-gp-comment/10880169/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "source_name": "Motorsport",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/YMXbr7G2/s6/george-russell-mercedes-a10880169-b705-2.jpg",
+      "published_at": 1796308256000
+    },
+    {
+      "id": "https://www.motorsport.com/f1/news/kimi-antonelli-eyes-2028-nurburgring-outing-with-max-verstappen-after-toto-wolffs-green-light/10880149/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "title": "Kimi Antonelli eyes 2028 Nürburgring outing with Max Verstappen after Toto Wolff's green light",
+      "snippet": "Following the example of Max Verstappen, who will add the Daytona 24 Hours to his programme in January after competing in the Nürburgring 24 Hours earlier this year, several Formula 1 drivers have expressed their ambition to broaden their horizons by competing in endurance racing as well.One of them is F1's newly crowned world champion Kimi Antonelli. The young Italian would love to line up ...Keep reading",
+      "link": "https://www.motorsport.com/f1/news/kimi-antonelli-eyes-2028-nurburgring-outing-with-max-verstappen-after-toto-wolffs-green-light/10880149/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "source_name": "Motorsport",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/0qgKknyY/s6/andrea-kimi-antonelli-mercedes.jpg",
+      "published_at": 1796306850000
     },
     {
       "id": "https://www.motorsport.com/f1/news/max-verstappen-names-the-main-challenge-of-racing-in-the-daytona-24-hours/10880099/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
@@ -183,24 +201,6 @@
       "source_name": "Motorsport",
       "image_url": "https://cdn-1.motorsport.com/images/amp/2Qe8m832/s6/f1-cars-lined-up-at-the-start-.jpg",
       "published_at": 1796227506000
-    },
-    {
-      "id": "https://www.autosport.com/f1/news/antonelli-and-verstappen-open-to-future-nurburgring-conquest/10879877/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "title": "Antonelli and Verstappen open to future conquest of Nurburgring 24 Hours together",
-      "snippet": "Mercedes Formula 1 team boss Toto Wolff has given his blessing to Kimi Antonelli teaming up with Max Verstappen at next year's Nurburgring 24 Hours.Antonelli revealed he and Verstappen had been discussing plans to contest the endurance classic together, with the four-time world champion making his debut in May aboard a Mercedes GT3.The 2026 F1 champion also has some sportscar experience ...Keep reading",
-      "link": "https://www.autosport.com/f1/news/antonelli-and-verstappen-open-to-future-nurburgring-conquest/10879877/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "source_name": "Autosport",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/YvKBwP76/s6/andrea-kimi-antonelli-mercedes-2.jpg",
-      "published_at": 1796216521000
-    },
-    {
-      "id": "https://www.motorsport.com/f1/news/will-kimi-antonelli-and-max-verstappen-form-an-f1-dream-team-on-the-nordschleife-why-not/10879798/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "title": "Will Kimi Antonelli and Max Verstappen form an F1 dream team on the Nordschleife? \"Why not\"",
-      "snippet": "Mercedes Formula 1 team boss Toto Wolff has given his blessing to Kimi Antonelli teaming up with Max Verstappen at next year's Nurburgring 24 Hours.Antonelli revealed he and Verstappen, with whom he entertains cordial relations, had been discussing plans to contest the endurance classic together, with Verstappen making his debut in the 2026 edition aboard a Mercedes GT3 car.Antonelli also ...Keep reading",
-      "link": "https://www.motorsport.com/f1/news/will-kimi-antonelli-and-max-verstappen-form-an-f1-dream-team-on-the-nordschleife-why-not/10879798/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "source_name": "Motorsport",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/0qgKk9yY/s6/andrea-kimi-antonelli-mercedes.jpg",
-      "published_at": 1796216243000
     }
   ]
 }
