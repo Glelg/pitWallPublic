@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "last_updated": "2026-12-03T08:32:19.645063Z",
+    "last_updated": "2026-12-03T09:02:27.809381Z",
     "total_news": 22
   },
   "news": [
@@ -95,31 +95,13 @@
       "published_at": 1796148507000
     },
     {
-      "id": "https://www.autosport.com/f1/news/antonelli-russell-qatar-gp-fight-gave-wolff-flashbacks-to-2016/10879725/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "title": "Antonelli-Russell fight at Qatar GP gave Wolff flashbacks to 2016",
-      "snippet": "Mercedes Formula 1 boss Toto Wolff stopped Kimi Antonelli attacking team-mate George Russell at the Qatar Grand Prix - as it reminded him of the infamous Lewis Hamilton and NIco Rosberg rivalry.The Silver Arrows were dominant in Sunday’s race with Russell starting from pole and Antonelli in second; both streaked at least seven seconds clear in the opening 11 laps at Lusail.That was ...Keep reading",
-      "link": "https://www.autosport.com/f1/news/antonelli-russell-qatar-gp-fight-gave-wolff-flashbacks-to-2016/10879725/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "source_name": "Autosport",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/6zoDaZj0/s6/andrea-kimi-antonelli-mercedes-3.jpg",
-      "published_at": 1796144438000
-    },
-    {
-      "id": "https://www.motorsport.com/f1/news/lewis-hamilton-suggests-qatar-f1-track-changes-either-that-or-we-dont-race-here/10879581/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "title": "Lewis Hamilton suggests Qatar F1 track changes: \"Either that or we don't race here\"",
-      "snippet": "A week after the extreme overtaking spectacle in Las Vegas and what Pierre Gasly described as a Tour de France stage with peloton racing, Formula 1 found itself at almost the opposite extreme in Qatar.While the grand prix along the Strip produced a record 352 overtakes, only 69 were recorded in Qatar.Which race was more natural and what F1 as a sport should strive for is a question ...Keep reading",
-      "link": "https://www.motorsport.com/f1/news/lewis-hamilton-suggests-qatar-f1-track-changes-either-that-or-we-dont-race-here/10879581/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "source_name": "Motorsport",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/YvKBazn6/s6/lewis-hamilton-ferrari.jpg",
-      "published_at": 1796143684000
-    },
-    {
-      "id": "https://www.skysports.com/f1/news/12822277/the-f1-show-podcast-sky-sports",
-      "title": "The F1 Show: Antonelli's Russell offer & have Ferrari set new ground rules?",
-      "snippet": "",
-      "link": "https://www.skysports.com/f1/news/12822277/the-f1-show-podcast-sky-sports",
-      "source_name": "Sky Sports",
-      "image_url": "https://e0.365dm.com/26/03/1920x1080/skysports-the-f1-show-formula-one_7179666.png?20260302111438",
-      "published_at": 1796142960000
+      "id": "https://www.bbc.co.uk/sport/formula1/articles/ckz74rr521xpo?at_medium=RSS&at_campaign=rss",
+      "title": "Russell beats champion Antonelli to Qatar pole",
+      "snippet": "George Russell leads Kimi Antonelli to a one-two as Mercedes dominated qualifying at the Qatar Grand Prix.",
+      "link": "https://www.bbc.co.uk/sport/formula1/articles/ckz74rr521xpo?at_medium=RSS&at_campaign=rss",
+      "source_name": "BBC Sport",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e154/live/a0c68de0-eb64-11f1-810a-596661ce907b.jpg",
+      "published_at": 1795893477000
     },
     {
       "id": "https://www.bbc.co.uk/sport/formula1/articles/c60735md0jrpo?at_medium=RSS&at_campaign=rss",
@@ -138,6 +120,24 @@
       "source_name": "Motorsport",
       "image_url": "https://cdn-1.motorsport.com/images/amp/2jEAeJq0/s6/andrea-kimi-antonelli-mercedes.jpg",
       "published_at": 1795982167000
+    },
+    {
+      "id": "https://www.motorsport.com/f1/news/lewis-hamilton-suggests-qatar-f1-track-changes-either-that-or-we-dont-race-here/10879581/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "title": "Lewis Hamilton suggests Qatar F1 track changes: \"Either that or we don't race here\"",
+      "snippet": "A week after the extreme overtaking spectacle in Las Vegas and what Pierre Gasly described as a Tour de France stage with peloton racing, Formula 1 found itself at almost the opposite extreme in Qatar.While the grand prix along the Strip produced a record 352 overtakes, only 69 were recorded in Qatar.Which race was more natural and what F1 as a sport should strive for is a question ...Keep reading",
+      "link": "https://www.motorsport.com/f1/news/lewis-hamilton-suggests-qatar-f1-track-changes-either-that-or-we-dont-race-here/10879581/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "source_name": "Motorsport",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/YvKBazn6/s6/lewis-hamilton-ferrari.jpg",
+      "published_at": 1796143684000
+    },
+    {
+      "id": "https://www.skysports.com/f1/news/12822277/the-f1-show-podcast-sky-sports",
+      "title": "The F1 Show: Antonelli's Russell offer & have Ferrari set new ground rules?",
+      "snippet": "",
+      "link": "https://www.skysports.com/f1/news/12822277/the-f1-show-podcast-sky-sports",
+      "source_name": "Sky Sports",
+      "image_url": "https://e0.365dm.com/26/03/1920x1080/skysports-the-f1-show-formula-one_7179666.png?20260302111438",
+      "published_at": 1796142960000
     },
     {
       "id": "https://www.motorsport.com/f1/news/f1-abu-dhabi-gp-2026-start-time-schedule-how-to-watch/10879708/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
