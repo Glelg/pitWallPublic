@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "last_updated": "2026-12-03T04:32:23.997654Z",
+    "last_updated": "2026-12-03T05:02:32.136807Z",
     "total_news": 22
   },
   "news": [
@@ -131,15 +131,6 @@
       "published_at": 1796133602000
     },
     {
-      "id": "https://www.motorsport.com/f1/news/oscar-piastri-power-units-arent-really-the-cause-of-my-struggles-in-2026/10879389/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "title": "Oscar Piastri: Power units “aren’t really the cause of my struggles” in 2026",
-      "snippet": "Oscar Piastri ended Sunday night at the Losail International Circuit with Driver of the Day honours and a second straight third-place trophy, and McLaren pulled level with Red Bull Racing on 456 points ahead of next weekend’s Abu Dhabi finale.Starting fourth, the 25-year-old capitalised on team-mate Lando Norris’s opening-lap clutch issue and held off Max Verstappen by 1.237 seconds to ...Keep reading",
-      "link": "https://www.motorsport.com/f1/news/oscar-piastri-power-units-arent-really-the-cause-of-my-struggles-in-2026/10879389/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "source_name": "Motorsport",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/0R7B33o2/s6/oscar-piastri-mclaren-a10879389-b706-2.jpg",
-      "published_at": 1796130002000
-    },
-    {
       "id": "https://www.bbc.co.uk/sport/formula1/articles/c60735md0jrpo?at_medium=RSS&at_campaign=rss",
       "title": "Whatever happened to the diamond that went missing in F1 crash?",
       "snippet": "Whatever happened to the diamond that went missing after the Formula 1 car it was attached to crashed?",
@@ -156,6 +147,15 @@
       "source_name": "Motorsport",
       "image_url": "https://cdn-1.motorsport.com/images/amp/2jEAeJq0/s6/andrea-kimi-antonelli-mercedes.jpg",
       "published_at": 1795982167000
+    },
+    {
+      "id": "https://www.motorsport.com/f1/news/oscar-piastri-power-units-arent-really-the-cause-of-my-struggles-in-2026/10879389/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "title": "Oscar Piastri: Power units “aren’t really the cause of my struggles” in 2026",
+      "snippet": "Oscar Piastri ended Sunday night at the Losail International Circuit with Driver of the Day honours and a second straight third-place trophy, and McLaren pulled level with Red Bull Racing on 456 points ahead of next weekend’s Abu Dhabi finale.Starting fourth, the 25-year-old capitalised on team-mate Lando Norris’s opening-lap clutch issue and held off Max Verstappen by 1.237 seconds to ...Keep reading",
+      "link": "https://www.motorsport.com/f1/news/oscar-piastri-power-units-arent-really-the-cause-of-my-struggles-in-2026/10879389/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "source_name": "Motorsport",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/0R7B33o2/s6/oscar-piastri-mclaren-a10879389-b706-2.jpg",
+      "published_at": 1796130002000
     },
     {
       "id": "https://www.motorsport.com/f1/news/red-bull-admits-we-owe-him-one-after-isack-hadjars-qatar-front-wing-failure/10879382/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
