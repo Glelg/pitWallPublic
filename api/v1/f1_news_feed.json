@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "last_updated": "2026-12-03T13:32:24.520628Z",
+    "last_updated": "2026-12-03T14:02:31.518458Z",
     "total_news": 22
   },
   "news": [
@@ -32,6 +32,15 @@
       "published_at": 1796303714000
     },
     {
+      "id": "https://www.skysports.com/f1/news/12433/13619452/max-verstappen-confirms-abu-dhabi-grand-prix-will-be-final-red-bull-race-for-engineer-gianpiero-lambiase-before-joining-mclaren",
+      "title": "'I'm going to miss him' - Verstappen confirms final race with long-time engineer",
+      "snippet": "Max Verstappen says he will miss his race engineer Gianpiero Lambiase as the pair work together for a final time at this weekend's Abu Dhabi Grand Prix.",
+      "link": "https://www.skysports.com/f1/news/12433/13619452/max-verstappen-confirms-abu-dhabi-grand-prix-will-be-final-red-bull-race-for-engineer-gianpiero-lambiase-before-joining-mclaren",
+      "source_name": "Sky Sports",
+      "image_url": "https://e2.365dm.com/26/10/1920x1080/skysports-f1-max-verstappen_7374433.jpg?20261203122730",
+      "published_at": 1796303700000
+    },
+    {
       "id": "https://www.motorsport.com/f1/news/alex-albon-hopes-for-future-daytona-24-hours-entry-as-he-reveals-2024-deal-fell-through/10880135/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
       "title": "Alex Albon hopes for future Daytona 24 Hours entry as he reveals 2024 deal fell through",
       "snippet": "Williams Formula 1 driver Alex Albon has revealed he was close to racing in the Daytona 24 Hours, and says he would still love to try endurance racing.Following the news that four-time F1 champion Max Verstappen will enter the endurance race in January, Albon was asked whether he had any desire to follow in the Dutchman's footsteps during the FIA press conference in Abu Dhabi.\"I was really ...Keep reading",
@@ -59,15 +68,6 @@
       "published_at": 1796302680000
     },
     {
-      "id": "https://www.motorsport.com/f1/news/max-verstappen-confirms-final-f1-race-with-gianpiero-lambiase-but-our-friendship-will-remain/10880104/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "title": "Max Verstappen confirms final F1 race with Gianpiero Lambiase: \"But our friendship will remain\"",
-      "snippet": "Although Red Bull is still in talks with McLaren over the exact date of the move and the associated period of gardening leave, Max Verstappen confirmed during Thursday's press conference that the Abu Dhabi Grand Prix will be his final Formula 1 race working with Gianpiero Lambiase as his race engineer.Lambiase had to miss the Qatar Grand Prix for personal reasons, but will return at the Yas ...Keep reading",
-      "link": "https://www.motorsport.com/f1/news/max-verstappen-confirms-final-f1-race-with-gianpiero-lambiase-but-our-friendship-will-remain/10880104/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "source_name": "Motorsport",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/254qaPJ0/s6/max-verstappen-red-bull-racing-3.jpg",
-      "published_at": 1796301387000
-    },
-    {
       "id": "https://www.motorsport.com/f1/news/alex-albon-shares-first-details-of-wedding-to-lily-muni-he/10880108/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
       "title": "Alex Albon shares first details of wedding to Lily Muni He",
       "snippet": "Williams Formula 1 driver Alex Albon has given the first details of his wedding to professional golfer Lily Muni He, saying it was a quiet ceremony with \"just the two of us\".Albon and the LPGA Tour player shared a joint Instagram post on Tuesday with the caption \"Lifetime contract signed\".Albon was congratulated at the start of Thursday's FIA press conference in Abu Dhabi and asked how it ...Keep reading",
@@ -86,6 +86,15 @@
       "published_at": 1796299120000
     },
     {
+      "id": "https://www.motorsport.com/f1/news/max-verstappen-reflects-on-four-titles-with-gianpiero-lambiase-ahead-of-abu-dhabi-farewell-race/10880095/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "title": "Max Verstappen reflects on Gianpiero Lambiase relationship ahead of Abu Dhabi farewell race",
+      "snippet": "Four-time Formula 1 champion Max Verstappen has admitted he will \"for sure\" miss his Red Bull race engineer Gianpiero Lambiase, as the pair prepare for their final race working together at the Abu Dhabi Grand Prix.Lambiase, affectionately known as GP, has engineered the Dutchman since he was promoted to Red Bull in 2016. In April, Red Bull confirmed he would leave the team in 2028 to join ...Keep reading",
+      "link": "https://www.motorsport.com/f1/news/max-verstappen-reflects-on-four-titles-with-gianpiero-lambiase-ahead-of-abu-dhabi-farewell-race/10880095/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "source_name": "Motorsport",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/Y99ebaPY/s6/gianpiero-lambiase-race-engine-a10880095-b707-2.jpg",
+      "published_at": 1796298965000
+    },
+    {
       "id": "https://www.motorsport.com/f1/news/lance-stroll-set-to-contest-f1-abu-dhabi-gp-despite-recent-injury/10880050/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
       "title": "Lance Stroll set to contest F1 Abu Dhabi GP despite recent injury",
       "snippet": "Aston Martin Formula 1 driver Lance Stroll has revealed he should be fit for this weekend’s Abu Dhabi Grand Prix after previously being an injury doubt.The 28-year-old’s participation in the 2026 season finale was up in the air as he retired from last Sunday’s Qatar Grand Prix due to back pain, completing just 25 of 57 laps.It is understood that the pain affected him throughout ...Keep reading",
@@ -102,15 +111,6 @@
       "source_name": "Motorsport",
       "image_url": "https://cdn-1.motorsport.com/images/amp/27NQzjm0/s6/toto-wolff-mercedes-a10879661-b705-2.jpg",
       "published_at": 1796296151000
-    },
-    {
-      "id": "https://www.motorsport.com/f1/news/max-verstappen-and-kelly-piquet-announce-second-child-together-ahead-of-f1-abu-dhabi-gp/10880048/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "title": "Max Verstappen and Kelly Piquet announce second child together ahead of F1 Abu Dhabi GP",
-      "snippet": "Four-time Formula 1 champion Max Verstappen and his partner Kelly Piquet have announced they are expecting their second child together.The couple shared the news in a joint Instagram post on Thursday, showing them on a beach with Piquet holding their daughter Lily. \"Same place, two years later, and another little one on the way,\" the caption read.The post picked up more than 670,000 likes ...Keep reading",
-      "link": "https://www.motorsport.com/f1/news/max-verstappen-and-kelly-piquet-announce-second-child-together-ahead-of-f1-abu-dhabi-gp/10880048/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "source_name": "Motorsport",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/0a9eXaG0/s6/max-verstappen-red-bull-racing-a10880048-b708-2.jpg",
-      "published_at": 1796295584000
     },
     {
       "id": "https://www.bbc.co.uk/sport/formula1/articles/c3x29n5dkr47o?at_medium=RSS&at_campaign=rss",
@@ -194,13 +194,13 @@
       "published_at": 1796216521000
     },
     {
-      "id": "https://www.motorsport.com/f1/news/the-one-thing-max-verstappen-and-red-bull-want-to-understand-about-mercedes-dominance/10879817/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "title": "The one thing Max Verstappen and Red Bull want to understand about Mercedes' dominance",
-      "snippet": "After four victories in the past six rounds, the Red Bull Formula 1 team had something of a reality check at the Qatar Grand Prix.Max Verstappen acknowledged as much during his Dutch media session in the paddock, but said that in a sense it was actually a good thing for Red Bull.According to him, it could be positive heading into 2027 because everyone within the team now realises that Red ...Keep reading",
-      "link": "https://www.motorsport.com/f1/news/the-one-thing-max-verstappen-and-red-bull-want-to-understand-about-mercedes-dominance/10879817/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "id": "https://www.motorsport.com/f1/news/will-kimi-antonelli-and-max-verstappen-form-an-f1-dream-team-on-the-nordschleife-why-not/10879798/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "title": "Will Kimi Antonelli and Max Verstappen form an F1 dream team on the Nordschleife? \"Why not\"",
+      "snippet": "Mercedes Formula 1 team boss Toto Wolff has given his blessing to Kimi Antonelli teaming up with Max Verstappen at next year's Nurburgring 24 Hours.Antonelli revealed he and Verstappen, with whom he entertains cordial relations, had been discussing plans to contest the endurance classic together, with Verstappen making his debut in the 2026 edition aboard a Mercedes GT3 car.Antonelli also ...Keep reading",
+      "link": "https://www.motorsport.com/f1/news/will-kimi-antonelli-and-max-verstappen-form-an-f1-dream-team-on-the-nordschleife-why-not/10879798/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
       "source_name": "Motorsport",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/6b8ZeJL2/s6/andrea-kimi-antonelli-mercedes.jpg",
-      "published_at": 1796208599000
+      "image_url": "https://cdn-1.motorsport.com/images/amp/0qgKk9yY/s6/andrea-kimi-antonelli-mercedes.jpg",
+      "published_at": 1796216243000
     }
   ]
 }
