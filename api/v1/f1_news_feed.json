@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "last_updated": "2026-12-03T13:02:36.552200Z",
+    "last_updated": "2026-12-03T13:32:24.520628Z",
     "total_news": 22
   },
   "news": [
@@ -14,13 +14,40 @@
       "published_at": 1796293149000
     },
     {
-      "id": "https://www.motorsport.com/f1/news/colton-herta-will-not-be-cadillac-reserve-driver-in-f1-2027/10880116/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "title": "Colton Herta will not be Cadillac reserve driver in F1 2027",
-      "snippet": "Cadillac has confirmed that Colton Herta will not be its reserve driver in the 2027 Formula 1 season with his plans still to be decided after turning down the role.The American became the series newcomer’s reserve driver in 2026 after ending a seven-year stint in IndyCar, as part of his plan to obtain an FIA superlicence to compete in F1.Although he earned the superlicence, helped by ...Keep reading",
-      "link": "https://www.motorsport.com/f1/news/colton-herta-will-not-be-cadillac-reserve-driver-in-f1-2027/10880116/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "id": "https://www.motorsport.com/f1/news/max-verstappen-names-the-main-challenge-of-racing-in-the-daytona-24-hours/10880099/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "title": "Max Verstappen names the main challenge of racing in the Daytona 24 Hours",
+      "snippet": "Max Verstappen has opened up on some of the challenges he expects to face in his Daytona 24 Hours debut in January, although feels the main one will be simply getting used to having a spotter perform callouts over the radio.Under the Verstappen Racing banner and in conjunction with Lone Star Racing, Verstappen will drive a Mercedes-AMG GT3 in the GTD category of the Daytona enduro, alongside ...Keep reading",
+      "link": "https://www.motorsport.com/f1/news/max-verstappen-names-the-main-challenge-of-racing-in-the-daytona-24-hours/10880099/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
       "source_name": "Motorsport",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/2dEowBDY/s6/colton-herta-cadillac-f1-team.jpg",
-      "published_at": 1796302755000
+      "image_url": "https://cdn-1.motorsport.com/images/amp/0mXRaPk6/s6/3-mercedes-amg-team-verstappen.jpg",
+      "published_at": 1796304431000
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/formula1/articles/cmj4rl8k8g8wo?at_medium=RSS&at_campaign=rss",
+      "title": "I can do better when racing Leclerc, says Hamilton",
+      "snippet": "Lewis Hamilton says he \"can do better\" in terms of avoiding on-track conflict with Ferrari team-mate Charles Leclerc.",
+      "link": "https://www.bbc.co.uk/sport/formula1/articles/cmj4rl8k8g8wo?at_medium=RSS&at_campaign=rss",
+      "source_name": "BBC Sport",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/29e3/live/abe23580-ef10-11f1-bd44-5519a705eaf5.jpg",
+      "published_at": 1796303714000
+    },
+    {
+      "id": "https://www.motorsport.com/f1/news/alex-albon-hopes-for-future-daytona-24-hours-entry-as-he-reveals-2024-deal-fell-through/10880135/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "title": "Alex Albon hopes for future Daytona 24 Hours entry as he reveals 2024 deal fell through",
+      "snippet": "Williams Formula 1 driver Alex Albon has revealed he was close to racing in the Daytona 24 Hours, and says he would still love to try endurance racing.Following the news that four-time F1 champion Max Verstappen will enter the endurance race in January, Albon was asked whether he had any desire to follow in the Dutchman's footsteps during the FIA press conference in Abu Dhabi.\"I was really ...Keep reading",
+      "link": "https://www.motorsport.com/f1/news/alex-albon-hopes-for-future-daytona-24-hours-entry-as-he-reveals-2024-deal-fell-through/10880135/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "source_name": "Motorsport",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/YN7vmQ46/s6/alexander-albon-williams-a10880135-b708-2.jpg",
+      "published_at": 1796303321000
+    },
+    {
+      "id": "https://www.autosport.com/f1/news/herta-will-not-be-cadillac-reserve-driver-in-f1-2027/10880122/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "title": "Herta will not be Cadillac reserve driver in F1 2027",
+      "snippet": "Cadillac has announced Colton Herta will not be its reserve driver in the 2027 Formula 1 season, with his plans still to be decided after turning down the role.The American became the series newcomer’s reserve driver in 2026 after ending a seven-year stint in IndyCar, as part of his plan to obtain an FIA superlicence to compete in F1.Although he has earned the superlicence, helped by ...Keep reading",
+      "link": "https://www.autosport.com/f1/news/herta-will-not-be-cadillac-reserve-driver-in-f1-2027/10880122/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "source_name": "Autosport",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/0LdelPj0/s6/colton-herta-cadillac-f1-team-2.jpg",
+      "published_at": 1796303017000
     },
     {
       "id": "https://www.skysports.com/f1/news/12433/13619451/lewis-hamilton-reveals-he-presented-plan-to-ferrari-over-racing-rules-with-charles-leclerc-after-italian-gp-clash",
@@ -41,24 +68,6 @@
       "published_at": 1796301387000
     },
     {
-      "id": "https://www.autosport.com/f1/news/max-verstappen-names-the-main-challenge-of-racing-in-the-daytona-24-hours/10880110/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "title": "Verstappen names the main challenge of racing in the Daytona 24 Hours",
-      "snippet": "Max Verstappen has opened up on some of the challenges he expects to face in his Daytona 24 Hours debut in January, although feels the main one will be simply getting used to having a spotter perform callouts over the radio.Under the Verstappen Racing banner and in conjunction with Lone Star Racing, Verstappen will drive a Mercedes-AMG GT3 in the GTD category of the Daytona enduro, alongside ...Keep reading",
-      "link": "https://www.autosport.com/f1/news/max-verstappen-names-the-main-challenge-of-racing-in-the-daytona-24-hours/10880110/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "source_name": "Autosport",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/0mXRaPk6/s6/3-mercedes-amg-team-verstappen.jpg",
-      "published_at": 1796301109000
-    },
-    {
-      "id": "https://www.bbc.co.uk/sport/formula1/articles/cmj4rl8k8g8wo?at_medium=RSS&at_campaign=rss",
-      "title": "I can do better when racing Leclerc, says Hamilton",
-      "snippet": "Lewis Hamilton says he \"can do better\" in terms of avoiding on-track conflict with Ferrari team-mate Charles Leclerc.",
-      "link": "https://www.bbc.co.uk/sport/formula1/articles/cmj4rl8k8g8wo?at_medium=RSS&at_campaign=rss",
-      "source_name": "BBC Sport",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/29e3/live/abe23580-ef10-11f1-bd44-5519a705eaf5.jpg",
-      "published_at": 1796300900000
-    },
-    {
       "id": "https://www.motorsport.com/f1/news/alex-albon-shares-first-details-of-wedding-to-lily-muni-he/10880108/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
       "title": "Alex Albon shares first details of wedding to Lily Muni He",
       "snippet": "Williams Formula 1 driver Alex Albon has given the first details of his wedding to professional golfer Lily Muni He, saying it was a quiet ceremony with \"just the two of us\".Albon and the LPGA Tour player shared a joint Instagram post on Tuesday with the caption \"Lifetime contract signed\".Albon was congratulated at the start of Thursday's FIA press conference in Abu Dhabi and asked how it ...Keep reading",
@@ -66,15 +75,6 @@
       "source_name": "Motorsport",
       "image_url": "https://cdn-1.motorsport.com/images/amp/YKE7g8b0/s6/alex-albon-williams-and-lily-m-a10880108-b708-2.jpg",
       "published_at": 1796300691000
-    },
-    {
-      "id": "https://www.motorsport.com/f1/news/max-verstappen-responds-to-dale-earnhardt-jrs-daytona-praise-i-just-want-to-have-fun/10880097/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "title": "Max Verstappen responds to Dale Earnhardt Jr's Daytona praise: \"I just want to have fun\"",
-      "snippet": "Max Verstappen has responded to Dale Earnhardt Jr's reaction to his entry into the Rolex 24 at Daytona after the NASCAR legend called his entry the biggest thing to happen to the race since his father competed in 2001.The four-time Formula 1 champion will make his Rolex 24 debut in January in a Mercedes-AMG GT3 in the GTD Pro class, alongside Jules Gounon and Daniel Juncadella.Earnhardt Jr ...Keep reading",
-      "link": "https://www.motorsport.com/f1/news/max-verstappen-responds-to-dale-earnhardt-jrs-daytona-praise-i-just-want-to-have-fun/10880097/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "source_name": "Motorsport",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/0LdeXB90/s6/max-verstappen-red-bull-racing-a10880097-b708-2.jpg",
-      "published_at": 1796299579000
     },
     {
       "id": "https://www.autosport.com/f1/news/cadillac-toto-wolff-speculation-on-potential-sale-is-unnecessary-noise/10880091/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
@@ -149,6 +149,15 @@
       "published_at": 1796289462000
     },
     {
+      "id": "https://www.motorsport.com/imsa/news/dale-earnhardt-jr-compares-verstappen-at-rolex-24-to-dale-sr-running-it-maybe-even-bigger-than-that/10879956/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "title": "Dale Earnhardt Jr. compares Verstappen at Rolex 24 to Dale Sr. running it: \"Maybe even bigger than that\"",
+      "snippet": "Max Verstappen will make his Rolex 24 at Daytona debut in January, driving a Mercedes-AMG GT3 entry alongside co-drivers Jules Gounon and Daniel Juncadella, competing in the GTD Pro class.It's set to be a huge moment for the world of sports car racing as the four-time Formula 1 World Champion takes on the biggest endurance race in North America.Dale Earnhardt Jr., a NASCAR Hall of Famer ...Keep reading",
+      "link": "https://www.motorsport.com/imsa/news/dale-earnhardt-jr-compares-verstappen-at-rolex-24-to-dale-sr-running-it-maybe-even-bigger-than-that/10879956/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "source_name": "Motorsport",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/27NobPR0/s6/gettyimages-78605405.jpg",
+      "published_at": 1796235916000
+    },
+    {
       "id": "https://www.bbc.co.uk/sport/formula1/articles/cv4gn9yjxwdro?at_medium=RSS&at_campaign=rss",
       "title": "Verstappen to make debut at Daytona 24-hour race",
       "snippet": "Four-time Formula 1 world champion Max Verstappen will try to win one of American motorsport's biggest events during the F1 off-season.",
@@ -185,22 +194,13 @@
       "published_at": 1796216521000
     },
     {
-      "id": "https://www.motorsport.com/f1/news/mclaren-apologises-to-lando-norris-for-qatar-start-issue-should-never-happen-twice/10879394/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "title": "McLaren apologises to Lando Norris for Qatar start issue: “Should never happen twice”",
-      "snippet": "McLaren left the Losail International Circuit celebrating a crucial nine-point swing in the constructors’ championship, yet team principal Andrea Stella made clear Sunday night’s haul could - and should - have been bigger.Lining up third as the lead challenger behind Mercedes’ dominant front row, 2025 world champion Lando Norris saw his podium bid unravel the instant the lights went out ...Keep reading",
-      "link": "https://www.motorsport.com/f1/news/mclaren-apologises-to-lando-norris-for-qatar-start-issue-should-never-happen-twice/10879394/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "id": "https://www.motorsport.com/f1/news/the-one-thing-max-verstappen-and-red-bull-want-to-understand-about-mercedes-dominance/10879817/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "title": "The one thing Max Verstappen and Red Bull want to understand about Mercedes' dominance",
+      "snippet": "After four victories in the past six rounds, the Red Bull Formula 1 team had something of a reality check at the Qatar Grand Prix.Max Verstappen acknowledged as much during his Dutch media session in the paddock, but said that in a sense it was actually a good thing for Red Bull.According to him, it could be positive heading into 2027 because everyone within the team now realises that Red ...Keep reading",
+      "link": "https://www.motorsport.com/f1/news/the-one-thing-max-verstappen-and-red-bull-want-to-understand-about-mercedes-dominance/10879817/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
       "source_name": "Motorsport",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/6VyKNAvY/s6/lando-norris-mclaren-a10879394-b706-2.jpg",
-      "published_at": 1796167451000
-    },
-    {
-      "id": "https://www.bbc.co.uk/sport/formula1/articles/ckz74rr521xpo?at_medium=RSS&at_campaign=rss",
-      "title": "Russell beats champion Antonelli to Qatar pole",
-      "snippet": "George Russell leads Kimi Antonelli to a one-two as Mercedes dominated qualifying at the Qatar Grand Prix.",
-      "link": "https://www.bbc.co.uk/sport/formula1/articles/ckz74rr521xpo?at_medium=RSS&at_campaign=rss",
-      "source_name": "BBC Sport",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e154/live/a0c68de0-eb64-11f1-810a-596661ce907b.jpg",
-      "published_at": 1795893477000
+      "image_url": "https://cdn-1.motorsport.com/images/amp/6b8ZeJL2/s6/andrea-kimi-antonelli-mercedes.jpg",
+      "published_at": 1796208599000
     }
   ]
 }
