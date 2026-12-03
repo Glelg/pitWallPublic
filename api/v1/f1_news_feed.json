@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "last_updated": "2026-12-03T10:32:29.852889Z",
+    "last_updated": "2026-12-03T11:02:38.818714Z",
     "total_news": 22
   },
   "news": [
@@ -12,6 +12,24 @@
       "source_name": "Motorsport",
       "image_url": "https://cdn-1.motorsport.com/images/amp/YMXbREm2/s6/nico-rosberg-mercedes-a10879864-b705-2.jpg",
       "published_at": 1796293149000
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/formula1/articles/c3x29n5dkr47o?at_medium=RSS&at_campaign=rss",
+      "title": "How to follow Abu Dhabi Grand Prix on the BBC",
+      "snippet": "All the key BBC coverage details for the Abu Dhabi Grand Prix, which takes place from 4 to 6 December.",
+      "link": "https://www.bbc.co.uk/sport/formula1/articles/c3x29n5dkr47o?at_medium=RSS&at_campaign=rss",
+      "source_name": "BBC Sport",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ebf5/live/ed47a9e0-ec33-11f1-8af5-9744093ca9e9.jpg",
+      "published_at": 1796295001000
+    },
+    {
+      "id": "https://www.motorsport.com/f1/news/toto-wolff-says-qatar-travel-risk-matched-france-as-he-backs-f1-and-fia-over-middle-east-finale/10879657/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "title": "Toto Wolff says Qatar travel risk matched France: \"Have to trust\" F1 and FIA",
+      "snippet": "After nearly nine months of calendar contingency plans and paddock debate, Formula 1 safely cleared the first half of its Middle East finale at the Losail International Circuit on Sunday night - with Mercedes celebrating a dominant 1–2 ahead of this weekend’s 6 December decider in Abu Dhabi.Asked afterwards how relieved he felt that the Gulf double-header went ahead - and what sticking to ...Keep reading",
+      "link": "https://www.motorsport.com/f1/news/toto-wolff-says-qatar-travel-risk-matched-france-as-he-backs-f1-and-fia-over-middle-east-finale/10879657/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "source_name": "Motorsport",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/0kZX99D6/s6/toto-wolff-mercedes-a10879657-b705-2.jpg",
+      "published_at": 1796294694000
     },
     {
       "id": "https://www.autosport.com/f1/news/mercedes-to-run-split-specification-f1-cars-in-abu-dhabi-gp-to-evaluate-sepang-upgrade/10880036/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
@@ -183,24 +201,6 @@
       "source_name": "Motorsport",
       "image_url": "https://cdn-1.motorsport.com/images/amp/2dEoejBY/s6/george-russell-mercedes-a10879406-b705-2.jpg",
       "published_at": 1796133602000
-    },
-    {
-      "id": "https://www.motorsport.com/f1/news/oscar-piastri-power-units-arent-really-the-cause-of-my-struggles-in-2026/10879389/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "title": "Oscar Piastri: Power units “aren’t really the cause of my struggles” in 2026",
-      "snippet": "Oscar Piastri ended Sunday night at the Losail International Circuit with Driver of the Day honours and a second straight third-place trophy, and McLaren pulled level with Red Bull Racing on 456 points ahead of next weekend’s Abu Dhabi finale.Starting fourth, the 25-year-old capitalised on team-mate Lando Norris’s opening-lap clutch issue and held off Max Verstappen by 1.237 seconds to ...Keep reading",
-      "link": "https://www.motorsport.com/f1/news/oscar-piastri-power-units-arent-really-the-cause-of-my-struggles-in-2026/10879389/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "source_name": "Motorsport",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/0R7B33o2/s6/oscar-piastri-mclaren-a10879389-b706-2.jpg",
-      "published_at": 1796130002000
-    },
-    {
-      "id": "https://www.motorsport.com/f1/news/red-bull-admits-we-owe-him-one-after-isack-hadjars-qatar-front-wing-failure/10879382/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "title": "Red Bull admits “we owe him one” after Isack Hadjar’s Qatar front wing failure",
-      "snippet": "Isack Hadjar outqualified Max Verstappen by 0.041 seconds at the Losail International Circuit on Saturday, only to watch another strong weekend unravel within minutes of lights out.Running fifth early in Sunday’s 2026 Qatar Grand Prix, the 22-year-old suffered immediate front-wing trouble after a Lap 1 off-track excursion - an incident that also sprayed gravel into Verstappen’s pursuing ...Keep reading",
-      "link": "https://www.motorsport.com/f1/news/red-bull-admits-we-owe-him-one-after-isack-hadjars-qatar-front-wing-failure/10879382/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "source_name": "Motorsport",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/Y9lNZV72/s6/isack-hadjar-red-bull-racing-a10879382-b707-2.jpg",
-      "published_at": 1796126403000
     }
   ]
 }
