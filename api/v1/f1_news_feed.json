@@ -1,9 +1,18 @@
 {
   "metadata": {
-    "last_updated": "2026-12-04T11:32:35.419114Z",
+    "last_updated": "2026-12-04T12:02:28.526257Z",
     "total_news": 22
   },
   "news": [
+    {
+      "id": "https://www.motorsport.com/f1/news/unveils-full-w17-livery-world-champions-2026-amg-purespeed-and-george-russell-bought-one-on-the-spot/10880322/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "title": "Mercedes unveils ultra-rare performance car - and George Russell bought one on the spot",
+      "snippet": "Mercedes-AMG had already clinched both 2026 Formula 1 world titles weeks ago, but the Silver Arrows saved their wildest victory lap for the Yas Marina pitstraight.Ahead of Sunday’s season-ending Abu Dhabi Grand Prix, the team unveiled a three-car special edition of the roofless Mercedes-AMG PureSpeed dressed head to toe in its 2026 W17 championship livery - and George Russell did not wait ...Keep reading",
+      "link": "https://www.motorsport.com/f1/news/unveils-full-w17-livery-world-champions-2026-amg-purespeed-and-george-russell-bought-one-on-the-spot/10880322/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "source_name": "Motorsport",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/2dEoeNpY/s6/george-russell-mercedes-a10880322-b708-5.jpg",
+      "published_at": 1796384141000
+    },
     {
       "id": "https://www.bbc.co.uk/sport/formula1/articles/cm3vgey1evpxo?at_medium=RSS&at_campaign=rss",
       "title": "Verstappen heads Ferraris in Abu Dhabi practice",
@@ -192,15 +201,6 @@
       "source_name": "Autosport",
       "image_url": "https://cdn-1.motorsport.com/images/amp/6b8ZAXr2/s6/valtteri-bottas-cadillac-racin-3.jpg",
       "published_at": 1796299120000
-    },
-    {
-      "id": "https://www.motorsport.com/f1/news/lance-stroll-set-to-contest-f1-abu-dhabi-gp-despite-recent-injury/10880050/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "title": "Lance Stroll set to contest F1 Abu Dhabi GP despite recent injury",
-      "snippet": "Aston Martin Formula 1 driver Lance Stroll has revealed he should be fit for this weekend’s Abu Dhabi Grand Prix after previously being an injury doubt.The 28-year-old’s participation in the 2026 season finale was up in the air as he retired from last Sunday’s Qatar Grand Prix due to back pain, completing just 25 of 57 laps.It is understood that the pain affected him throughout ...Keep reading",
-      "link": "https://www.motorsport.com/f1/news/lance-stroll-set-to-contest-f1-abu-dhabi-gp-despite-recent-injury/10880050/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "source_name": "Motorsport",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/2Qedx7a2/s6/lance-stroll-aston-martin-raci.jpg",
-      "published_at": 1796296194000
     }
   ]
 }
