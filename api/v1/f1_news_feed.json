@@ -1,9 +1,27 @@
 {
   "metadata": {
-    "last_updated": "2026-12-04T15:02:25.310940Z",
+    "last_updated": "2026-12-04T15:32:35.355514Z",
     "total_news": 22
   },
   "news": [
+    {
+      "id": "https://www.bbc.co.uk/sport/formula1/articles/cm3vgey1evpxo?at_medium=RSS&at_campaign=rss",
+      "title": "Norris heads Verstappen in Abu Dhabi practice",
+      "snippet": "McLaren's Lando Norris is fastest from Red Bull's Max Verstappen in Friday practice at the Abu Dhabi Grand Prix.",
+      "link": "https://www.bbc.co.uk/sport/formula1/articles/cm3vgey1evpxo?at_medium=RSS&at_campaign=rss",
+      "source_name": "BBC Sport",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1928/live/a85f0020-efea-11f1-94e8-f5fc2bd6120d.jpg",
+      "published_at": 1796397592000
+    },
+    {
+      "id": "https://www.motorsport.com/f1/news/fred-vasseur-lewis-hamiltons-ferrari-influence-matters-but-hes-not-chief-of-strategy/10880465/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "title": "Fred Vasseur: Lewis Hamilton's Ferrari influence matters but \"he's not chief of strategy\"",
+      "snippet": "Ferrari team principal Fred Vasseur has played down Lewis Hamilton's claims about his influence at the Maranello outfit, insisting the seven-time world champion is \"not the chief designer\".After the Qatar Grand Prix, Hamilton said Ferrari had put the front suspension he asked for on the car, and that Charles Leclerc had followed him onto the brakes he requested.Then, in Thursday's FIA ...Keep reading",
+      "link": "https://www.motorsport.com/f1/news/fred-vasseur-lewis-hamiltons-ferrari-influence-matters-but-hes-not-chief-of-strategy/10880465/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "source_name": "Motorsport",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/YBVjgPnY/s6/frederic-vasseur-ferrari-a10880465-b704-2.jpg",
+      "published_at": 1796397495000
+    },
     {
       "id": "https://www.bbc.co.uk/sport/formula1/articles/c3x29n5dkr47o?at_medium=RSS&at_campaign=rss",
       "title": "How to follow Abu Dhabi Grand Prix on the BBC",
@@ -12,24 +30,6 @@
       "source_name": "BBC Sport",
       "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d7d5/live/1c2aa670-eff1-11f1-94e8-f5fc2bd6120d.jpg",
       "published_at": 1796395770000
-    },
-    {
-      "id": "https://www.motorsport.com/f1/news/why-ferrari-may-not-implement-lewis-hamiltons-rules-of-engagement-plan/10880439/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "title": "Why Ferrari may not implement Lewis Hamilton's \"rules of engagement\" plan",
-      "snippet": "In last weekend's Formula 1 Qatar Grand Prix, Ferrari openly ordered its drivers to stop racing one another and hold position.It was a highly unusual intervention from the pitwall, triggered for the purpose of securing second place in the constructors' championship, which is worth millions of dollars to Ferrari.Important as the bottom line is, neither driver was happy – either with their ...Keep reading",
-      "link": "https://www.motorsport.com/f1/news/why-ferrari-may-not-implement-lewis-hamiltons-rules-of-engagement-plan/10880439/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "source_name": "Motorsport",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/2GdwZJzY/s6/frederic-vasseur-ferrari.jpg",
-      "published_at": 1796395566000
-    },
-    {
-      "id": "https://www.motorsport.com/f1/news/f1-abu-dhabi-gp-fp2-report/10880417/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "title": "F1 Abu Dhabi GP: Lando Norris leads Max Verstappen in FP2",
-      "snippet": "McLaren Formula 1 driver Lando Norris was fastest from Max Verstappen in Free Practice 2 at the Abu Dhabi Grand Prix.The two teams fighting for third in the constructors’ championship – McLaren and Red Bull – are leading the way so far.After an opening session that had been anything but representative – something that also largely applies to the third practice session at Yas Marina ...Keep reading",
-      "link": "https://www.motorsport.com/f1/news/f1-abu-dhabi-gp-fp2-report/10880417/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "source_name": "Motorsport",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/YK159v10/s6/lando-norris-mclaren.jpg",
-      "published_at": 1796393482000
     },
     {
       "id": "https://www.bbc.co.uk/sport/formula1/articles/ckg3y15zje8o?at_medium=RSS&at_campaign=rss",
