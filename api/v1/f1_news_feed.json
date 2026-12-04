@@ -1,9 +1,27 @@
 {
   "metadata": {
-    "last_updated": "2026-12-04T14:32:28.904685Z",
+    "last_updated": "2026-12-04T15:02:25.310940Z",
     "total_news": 22
   },
   "news": [
+    {
+      "id": "https://www.bbc.co.uk/sport/formula1/articles/c3x29n5dkr47o?at_medium=RSS&at_campaign=rss",
+      "title": "How to follow Abu Dhabi Grand Prix on the BBC",
+      "snippet": "All the key BBC coverage details for the Abu Dhabi Grand Prix, which takes place from 4 to 6 December.",
+      "link": "https://www.bbc.co.uk/sport/formula1/articles/c3x29n5dkr47o?at_medium=RSS&at_campaign=rss",
+      "source_name": "BBC Sport",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d7d5/live/1c2aa670-eff1-11f1-94e8-f5fc2bd6120d.jpg",
+      "published_at": 1796395770000
+    },
+    {
+      "id": "https://www.motorsport.com/f1/news/why-ferrari-may-not-implement-lewis-hamiltons-rules-of-engagement-plan/10880439/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "title": "Why Ferrari may not implement Lewis Hamilton's \"rules of engagement\" plan",
+      "snippet": "In last weekend's Formula 1 Qatar Grand Prix, Ferrari openly ordered its drivers to stop racing one another and hold position.It was a highly unusual intervention from the pitwall, triggered for the purpose of securing second place in the constructors' championship, which is worth millions of dollars to Ferrari.Important as the bottom line is, neither driver was happy – either with their ...Keep reading",
+      "link": "https://www.motorsport.com/f1/news/why-ferrari-may-not-implement-lewis-hamiltons-rules-of-engagement-plan/10880439/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "source_name": "Motorsport",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/2GdwZJzY/s6/frederic-vasseur-ferrari.jpg",
+      "published_at": 1796395566000
+    },
     {
       "id": "https://www.motorsport.com/f1/news/f1-abu-dhabi-gp-fp2-report/10880417/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
       "title": "F1 Abu Dhabi GP: Lando Norris leads Max Verstappen in FP2",
@@ -122,15 +140,6 @@
       "published_at": 1796312907000
     },
     {
-      "id": "https://www.motorsport.com/f1/news/charles-leclerc-keeps-his-ferrari-discussions-inside-after-lewis-hamilton-reveals-intra-team-plan/10880189/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "title": "Charles Leclerc keeps his Ferrari discussions \"inside\" after Lewis Hamilton reveals intra-team plan",
-      "snippet": "Ferrari Formula 1 driver Charles Leclerc says he is \"happy\" for his own requests to Ferrari to stay private, after his team-mate Lewis Hamilton revealed he had handed the Maranello outfit a plan on how to handle intra-team battles.The seven-time champion said in Thursday's FIA press conference ahead of the Abu Dhabi Grand Prix that he \"presented a plan\" to Ferrari after the Italian Grand Prix ...Keep reading",
-      "link": "https://www.motorsport.com/f1/news/charles-leclerc-keeps-his-ferrari-discussions-inside-after-lewis-hamilton-reveals-intra-team-plan/10880189/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "source_name": "Motorsport",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/2Qedx9O2/s6/charles-leclerc-ferrari-lewis-a10880189-b704-2.jpg",
-      "published_at": 1796311001000
-    },
-    {
       "id": "https://www.motorsport.com/f1/news/george-russell-bottom-of-the-cycle-after-incredibly-bruising-f1-2026/10880183/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
       "title": "George Russell 'bottom of the cycle' after incredibly bruising F1 2026",
       "snippet": "George Russell has opened up about his incredibly disappointing 2026 Formula 1 campaign that left him ‘bottom of the cycle’ after losing the title to team-mate Kimi Antonelli.The Briton headed into this year as the championship favourite given his Mercedes team was expected to master the new regulations, but Antonelli was the one to instead profit from such.He became F1’s youngest ...Keep reading",
@@ -192,15 +201,6 @@
       "source_name": "Autosport",
       "image_url": "https://cdn-1.motorsport.com/images/amp/0LdelPj0/s6/colton-herta-cadillac-f1-team-2.jpg",
       "published_at": 1796303017000
-    },
-    {
-      "id": "https://www.skysports.com/watch/video/13619585/lewis-hamilton-issues-powerful-plea-following-recent-visit-to-rafah-border-crossing",
-      "title": "Hamilton issues powerful plea following recent visit to Rafah border crossing",
-      "snippet": "Lewis Hamilton issued a powerful plea to the world following his recent visit to the Rafah border crossing in Egypt.",
-      "link": "https://www.skysports.com/watch/video/13619585/lewis-hamilton-issues-powerful-plea-following-recent-visit-to-rafah-border-crossing",
-      "source_name": "Sky Sports",
-      "image_url": "https://e1.365dm.com/26/12/1920x1080/skysports-hamilton-f1_7423407.jpg?20261203140204",
-      "published_at": 1796301960000
     }
   ]
 }
