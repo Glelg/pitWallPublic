@@ -1,9 +1,18 @@
 {
   "metadata": {
-    "last_updated": "2026-12-04T22:02:36.997398Z",
+    "last_updated": "2026-12-04T22:32:31.781155Z",
     "total_news": 22
   },
   "news": [
+    {
+      "id": "https://www.motorsport.com/f1/news/toto-wolff-stefano-domenicali-needs-to-pay-for-missing-f1-team-bosses-dinner/10880446/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "title": "Toto Wolff jokes Stefano Domenicali “needs to pay” for missing F1 team bosses’ dinner",
+      "snippet": "Formula 1’s drivers already had their traditional end-of-season dinner in Abu Dhabi on Thursday night, leaving the paddock’s team principals wondering when they get their turn - and making it clear who should reach for his wallet.During Friday’s FIA Team Representatives press conference at Yas Marina, alongside Ferrari’s Fred Vasseur and Aston Martin’s Pedro de la Rosa, Mercedes team ...Keep reading",
+      "link": "https://www.motorsport.com/f1/news/toto-wolff-stefano-domenicali-needs-to-pay-for-missing-f1-team-bosses-dinner/10880446/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "source_name": "Motorsport",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/0arEdzP2/s6/toto-wolff-mercedes-a10880446-b705-2.jpg",
+      "published_at": 1796421770000
+    },
     {
       "id": "https://www.motorsport.com/f1/news/half-a-second-off-mercedes-puzzled-by-lack-of-pace-in-abu-dhabi-after-qatar-dominance/10880537/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
       "title": "\"Half a second off\" – Mercedes puzzled by lack of pace in Abu Dhabi after Qatar dominance",
@@ -192,15 +201,6 @@
       "source_name": "Motorsport",
       "image_url": "https://cdn-1.motorsport.com/images/amp/0qgKknyY/s6/andrea-kimi-antonelli-mercedes.jpg",
       "published_at": 1796306850000
-    },
-    {
-      "id": "https://www.motorsport.com/f1/news/max-verstappen-names-the-main-challenge-of-racing-in-the-daytona-24-hours/10880099/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "title": "Max Verstappen names the main challenge of racing in the Daytona 24 Hours",
-      "snippet": "Max Verstappen has opened up on some of the challenges he expects to face in his Daytona 24 Hours debut in January, although feels the main one will be simply getting used to having a spotter perform callouts over the radio.Under the Verstappen Racing banner and in conjunction with Lone Star Racing, Verstappen will drive a Mercedes-AMG GT3 in the GTD category of the Daytona enduro, alongside ...Keep reading",
-      "link": "https://www.motorsport.com/f1/news/max-verstappen-names-the-main-challenge-of-racing-in-the-daytona-24-hours/10880099/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "source_name": "Motorsport",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/0mXRaPk6/s6/3-mercedes-amg-team-verstappen.jpg",
-      "published_at": 1796304431000
     }
   ]
 }
