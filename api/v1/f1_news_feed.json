@@ -1,9 +1,18 @@
 {
   "metadata": {
-    "last_updated": "2026-12-04T16:02:36.516782Z",
+    "last_updated": "2026-12-04T16:32:28.755118Z",
     "total_news": 22
   },
   "news": [
+    {
+      "id": "https://www.autosport.com/f1/news/we-need-to-find-something-extra-red-bull-surprised-by-mclarens-pace-in-abu-dhabi/10880504/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "title": "Red Bull surprised by McLaren's pace in Abu Dhabi GP practice",
+      "snippet": "Of the four top teams in Formula 1, only two still have something to fight for during the final weekend in Abu Dhabi.Red Bull and McLaren are battling for third place in the constructors’ championship, with the winner set to receive more than $10million in additional prize money, while the loser will benefit from more wind tunnel and CFD time.Both teams have made a strong start to the ...Keep reading",
+      "link": "https://www.autosport.com/f1/news/we-need-to-find-something-extra-red-bull-surprised-by-mclarens-pace-in-abu-dhabi/10880504/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "source_name": "Autosport",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/Y9lNOr82/s6/isack-hadjar-red-bull-racing-2.jpg",
+      "published_at": 1796400984000
+    },
     {
       "id": "https://www.motorsport.com/f1/news/toto-wolff-softens-cadillac-criticism-but-maintains-concern-over-ownership-stability/10880482/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
       "title": "Toto Wolff softens Cadillac criticism but maintains concern over ownership stability",
@@ -23,15 +32,6 @@
       "published_at": 1796398200000
     },
     {
-      "id": "https://www.bbc.co.uk/sport/formula1/articles/cm3vgey1evpxo?at_medium=RSS&at_campaign=rss",
-      "title": "Norris heads Verstappen in Abu Dhabi practice",
-      "snippet": "McLaren's Lando Norris is fastest from Red Bull's Max Verstappen in Friday practice at the Abu Dhabi Grand Prix.",
-      "link": "https://www.bbc.co.uk/sport/formula1/articles/cm3vgey1evpxo?at_medium=RSS&at_campaign=rss",
-      "source_name": "BBC Sport",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1928/live/a85f0020-efea-11f1-94e8-f5fc2bd6120d.jpg",
-      "published_at": 1796397592000
-    },
-    {
       "id": "https://www.bbc.co.uk/sport/formula1/articles/c3x29n5dkr47o?at_medium=RSS&at_campaign=rss",
       "title": "How to follow Abu Dhabi Grand Prix on the BBC",
       "snippet": "All the key BBC coverage details for the Abu Dhabi Grand Prix, which takes place from 4 to 6 December.",
@@ -41,6 +41,15 @@
       "published_at": 1796395770000
     },
     {
+      "id": "https://www.motorsport.com/f1/news/f1-abu-dhabi-gp-fp2-report/10880417/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "title": "F1 Abu Dhabi GP: Lando Norris leads Max Verstappen in FP2",
+      "snippet": "McLaren Formula 1 driver Lando Norris was fastest from Max Verstappen in Free Practice 2 at the Abu Dhabi Grand Prix.The two teams fighting for third in the constructors’ championship – McLaren and Red Bull – are leading the way so far.After an opening session that had been anything but representative – something that also largely applies to the third practice session at Yas Marina ...Keep reading",
+      "link": "https://www.motorsport.com/f1/news/f1-abu-dhabi-gp-fp2-report/10880417/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "source_name": "Motorsport",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/YK159v10/s6/lando-norris-mclaren.jpg",
+      "published_at": 1796393482000
+    },
+    {
       "id": "https://www.bbc.co.uk/sport/formula1/articles/ckg3y15zje8o?at_medium=RSS&at_campaign=rss",
       "title": "Andrew Benson Q&A: Send us your questions",
       "snippet": "Our F1 correspondent Andrew Benson is doing a weekly Q&A this season, so get your questions in now.",
@@ -48,6 +57,15 @@
       "source_name": "BBC Sport",
       "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0892/live/e16baa60-f8ea-11ef-9e61-71ee71f26eb1.png",
       "published_at": 1796393457000
+    },
+    {
+      "id": "https://www.skysports.com/f1/news/12433/13619832/george-russell-fears-mercedes-not-in-abu-dhabi-gp-pole-fight-with-mclaren-red-bull-and-left-looking-for-answers-after-practice",
+      "title": "Mercedes mystified by lack of pace after upgrades experiment",
+      "snippet": "George Russell suspects Mercedes may not be in the fight for pole position at the Abu Dhabi Grand Prix just a week on from their dominant showing in Qatar.",
+      "link": "https://www.skysports.com/f1/news/12433/13619832/george-russell-fears-mercedes-not-in-abu-dhabi-gp-pole-fight-with-mclaren-red-bull-and-left-looking-for-answers-after-practice",
+      "source_name": "Sky Sports",
+      "image_url": "https://e0.365dm.com/26/12/1920x1080/skysports-george-russell-mercedes_7424352.jpg?20261204155819",
+      "published_at": 1796392800000
     },
     {
       "id": "https://www.motorsport.com/f1/news/drivers-are-all-traumatised-kids-toto-wolffs-theory-on-managing-f1-drivers/10880407/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
@@ -183,24 +201,6 @@
       "source_name": "Motorsport",
       "image_url": "https://cdn-1.motorsport.com/images/amp/0qgKknyY/s6/andrea-kimi-antonelli-mercedes.jpg",
       "published_at": 1796306850000
-    },
-    {
-      "id": "https://www.motorsport.com/f1/news/max-verstappen-names-the-main-challenge-of-racing-in-the-daytona-24-hours/10880099/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "title": "Max Verstappen names the main challenge of racing in the Daytona 24 Hours",
-      "snippet": "Max Verstappen has opened up on some of the challenges he expects to face in his Daytona 24 Hours debut in January, although feels the main one will be simply getting used to having a spotter perform callouts over the radio.Under the Verstappen Racing banner and in conjunction with Lone Star Racing, Verstappen will drive a Mercedes-AMG GT3 in the GTD category of the Daytona enduro, alongside ...Keep reading",
-      "link": "https://www.motorsport.com/f1/news/max-verstappen-names-the-main-challenge-of-racing-in-the-daytona-24-hours/10880099/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "source_name": "Motorsport",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/0mXRaPk6/s6/3-mercedes-amg-team-verstappen.jpg",
-      "published_at": 1796304431000
-    },
-    {
-      "id": "https://www.skysports.com/f1/news/12433/13619452/max-verstappen-confirms-abu-dhabi-grand-prix-will-be-final-red-bull-race-for-engineer-gianpiero-lambiase-before-joining-mclaren",
-      "title": "'I'm going to miss him' - Verstappen confirms final race with long-time engineer",
-      "snippet": "Max Verstappen says he will miss his race engineer Gianpiero Lambiase as the pair work together for a final time at this weekend's Abu Dhabi Grand Prix.",
-      "link": "https://www.skysports.com/f1/news/12433/13619452/max-verstappen-confirms-abu-dhabi-grand-prix-will-be-final-red-bull-race-for-engineer-gianpiero-lambiase-before-joining-mclaren",
-      "source_name": "Sky Sports",
-      "image_url": "https://e2.365dm.com/26/10/1920x1080/skysports-f1-max-verstappen_7374433.jpg?20261203122730",
-      "published_at": 1796303700000
     }
   ]
 }
