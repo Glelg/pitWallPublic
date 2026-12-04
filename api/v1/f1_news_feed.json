@@ -1,9 +1,27 @@
 {
   "metadata": {
-    "last_updated": "2026-12-04T15:32:35.355514Z",
+    "last_updated": "2026-12-04T16:02:36.516782Z",
     "total_news": 22
   },
   "news": [
+    {
+      "id": "https://www.motorsport.com/f1/news/toto-wolff-softens-cadillac-criticism-but-maintains-concern-over-ownership-stability/10880482/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "title": "Toto Wolff softens Cadillac criticism but maintains concern over ownership stability",
+      "snippet": "Mercedes Formula 1 CEO and team principal Toto Wolff has admitted he may have been \"a bit harsh\" in his criticism of Cadillac's ownership, but says F1 was promised long-term stability when it let the American team in.After the Qatar Grand Prix last weekend, Wolff criticised reports that Cadillac's majority owner, TWG Global, is considering selling at least part of its stake in the team.\"I ...Keep reading",
+      "link": "https://www.motorsport.com/f1/news/toto-wolff-softens-cadillac-criticism-but-maintains-concern-over-ownership-stability/10880482/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "source_name": "Motorsport",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/0kZX99D6/s6/toto-wolff-mercedes-a10880482-b705-2.jpg",
+      "published_at": 1796399202000
+    },
+    {
+      "id": "https://www.skysports.com/f1/news/12433/13619833/lewis-hamilton-ferrari-boss-fred-vasseur-says-he-will-not-copy-and-paste-seven-time-world-champions-suggestions-for-team-into-action",
+      "title": "Vasseur will not 'copy and paste' Hamilton's Ferrari suggestions into action",
+      "snippet": "Ferrari boss Frederic Vasseur says he will not \"copy and paste\" Lewis Hamilton's suggestions for the running of the team into action.",
+      "link": "https://www.skysports.com/f1/news/12433/13619833/lewis-hamilton-ferrari-boss-fred-vasseur-says-he-will-not-copy-and-paste-seven-time-world-champions-suggestions-for-team-into-action",
+      "source_name": "Sky Sports",
+      "image_url": "https://e1.365dm.com/26/12/1920x1080/skysports-fred-vasseur-lewis_7424316.jpg?20261204152024",
+      "published_at": 1796398200000
+    },
     {
       "id": "https://www.bbc.co.uk/sport/formula1/articles/cm3vgey1evpxo?at_medium=RSS&at_campaign=rss",
       "title": "Norris heads Verstappen in Abu Dhabi practice",
@@ -12,15 +30,6 @@
       "source_name": "BBC Sport",
       "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1928/live/a85f0020-efea-11f1-94e8-f5fc2bd6120d.jpg",
       "published_at": 1796397592000
-    },
-    {
-      "id": "https://www.motorsport.com/f1/news/fred-vasseur-lewis-hamiltons-ferrari-influence-matters-but-hes-not-chief-of-strategy/10880465/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "title": "Fred Vasseur: Lewis Hamilton's Ferrari influence matters but \"he's not chief of strategy\"",
-      "snippet": "Ferrari team principal Fred Vasseur has played down Lewis Hamilton's claims about his influence at the Maranello outfit, insisting the seven-time world champion is \"not the chief designer\".After the Qatar Grand Prix, Hamilton said Ferrari had put the front suspension he asked for on the car, and that Charles Leclerc had followed him onto the brakes he requested.Then, in Thursday's FIA ...Keep reading",
-      "link": "https://www.motorsport.com/f1/news/fred-vasseur-lewis-hamiltons-ferrari-influence-matters-but-hes-not-chief-of-strategy/10880465/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "source_name": "Motorsport",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/YBVjgPnY/s6/frederic-vasseur-ferrari-a10880465-b704-2.jpg",
-      "published_at": 1796397495000
     },
     {
       "id": "https://www.bbc.co.uk/sport/formula1/articles/c3x29n5dkr47o?at_medium=RSS&at_campaign=rss",
@@ -140,6 +149,15 @@
       "published_at": 1796312907000
     },
     {
+      "id": "https://www.motorsport.com/f1/news/charles-leclerc-keeps-his-ferrari-discussions-inside-after-lewis-hamilton-reveals-intra-team-plan/10880189/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "title": "Charles Leclerc keeps his Ferrari discussions \"inside\" after Lewis Hamilton reveals intra-team plan",
+      "snippet": "Ferrari Formula 1 driver Charles Leclerc says he is \"happy\" for his own requests to Ferrari to stay private, after his team-mate Lewis Hamilton revealed he had handed the Maranello outfit a plan on how to handle intra-team battles.The seven-time champion said in Thursday's FIA press conference ahead of the Abu Dhabi Grand Prix that he \"presented a plan\" to Ferrari after the Italian Grand Prix ...Keep reading",
+      "link": "https://www.motorsport.com/f1/news/charles-leclerc-keeps-his-ferrari-discussions-inside-after-lewis-hamilton-reveals-intra-team-plan/10880189/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "source_name": "Motorsport",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/2Qedx9O2/s6/charles-leclerc-ferrari-lewis-a10880189-b704-2.jpg",
+      "published_at": 1796311001000
+    },
+    {
       "id": "https://www.motorsport.com/f1/news/george-russell-bottom-of-the-cycle-after-incredibly-bruising-f1-2026/10880183/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
       "title": "George Russell 'bottom of the cycle' after incredibly bruising F1 2026",
       "snippet": "George Russell has opened up about his incredibly disappointing 2026 Formula 1 campaign that left him ‘bottom of the cycle’ after losing the title to team-mate Kimi Antonelli.The Briton headed into this year as the championship favourite given his Mercedes team was expected to master the new regulations, but Antonelli was the one to instead profit from such.He became F1’s youngest ...Keep reading",
@@ -183,24 +201,6 @@
       "source_name": "Sky Sports",
       "image_url": "https://e2.365dm.com/26/10/1920x1080/skysports-f1-max-verstappen_7374433.jpg?20261203122730",
       "published_at": 1796303700000
-    },
-    {
-      "id": "https://www.motorsport.com/f1/news/alex-albon-hopes-for-future-daytona-24-hours-entry-as-he-reveals-2024-deal-fell-through/10880135/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "title": "Alex Albon hopes for future Daytona 24 Hours entry as he reveals 2024 deal fell through",
-      "snippet": "Williams Formula 1 driver Alex Albon has revealed he was close to racing in the Daytona 24 Hours, and says he would still love to try endurance racing.Following the news that four-time F1 champion Max Verstappen will enter the endurance race in January, Albon was asked whether he had any desire to follow in the Dutchman's footsteps during the FIA press conference in Abu Dhabi.\"I was really ...Keep reading",
-      "link": "https://www.motorsport.com/f1/news/alex-albon-hopes-for-future-daytona-24-hours-entry-as-he-reveals-2024-deal-fell-through/10880135/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "source_name": "Motorsport",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/YN7vmQ46/s6/alexander-albon-williams-a10880135-b708-2.jpg",
-      "published_at": 1796303321000
-    },
-    {
-      "id": "https://www.autosport.com/f1/news/herta-will-not-be-cadillac-reserve-driver-in-f1-2027/10880122/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "title": "Herta will not be Cadillac reserve driver in F1 2027",
-      "snippet": "Cadillac has announced Colton Herta will not be its reserve driver in the 2027 Formula 1 season, with his plans still to be decided after turning down the role.The American became the series newcomer’s reserve driver in 2026 after ending a seven-year stint in IndyCar, as part of his plan to obtain an FIA superlicence to compete in F1.Although he has earned the superlicence, helped by ...Keep reading",
-      "link": "https://www.autosport.com/f1/news/herta-will-not-be-cadillac-reserve-driver-in-f1-2027/10880122/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "source_name": "Autosport",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/0LdelPj0/s6/colton-herta-cadillac-f1-team-2.jpg",
-      "published_at": 1796303017000
     }
   ]
 }
