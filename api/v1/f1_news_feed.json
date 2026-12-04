@@ -1,17 +1,26 @@
 {
   "metadata": {
-    "last_updated": "2026-12-04T16:32:28.755118Z",
+    "last_updated": "2026-12-04T17:02:37.382638Z",
     "total_news": 22
   },
   "news": [
     {
-      "id": "https://www.autosport.com/f1/news/we-need-to-find-something-extra-red-bull-surprised-by-mclarens-pace-in-abu-dhabi/10880504/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "title": "Red Bull surprised by McLaren's pace in Abu Dhabi GP practice",
-      "snippet": "Of the four top teams in Formula 1, only two still have something to fight for during the final weekend in Abu Dhabi.Red Bull and McLaren are battling for third place in the constructors’ championship, with the winner set to receive more than $10million in additional prize money, while the loser will benefit from more wind tunnel and CFD time.Both teams have made a strong start to the ...Keep reading",
-      "link": "https://www.autosport.com/f1/news/we-need-to-find-something-extra-red-bull-surprised-by-mclarens-pace-in-abu-dhabi/10880504/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "id": "https://www.autosport.com/f1/news/pit-limiter-mishap-caused-lance-strolls-hairy-moment-with-oscar-piastri/10880518/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "title": "How Stroll activating pit limiter caused “hairy moment” with Piastri in Abu Dhabi GP practice",
+      "snippet": "In an otherwise uneventful Formula 1 second practice session at the Abu Dhabi Grand Prix, Lance Stroll provided quite a scare on Friday afternoon.The Canadian complained over the team radio about an issue with his throttle pedal and the Honda power unit, before Oscar Piastri only narrowly managed to avoid him after Turn 2.Piastri wanted to pass the extremely slow-moving Aston Martin on ...Keep reading",
+      "link": "https://www.autosport.com/f1/news/pit-limiter-mishap-caused-lance-strolls-hairy-moment-with-oscar-piastri/10880518/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
       "source_name": "Autosport",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/Y9lNOr82/s6/isack-hadjar-red-bull-racing-2.jpg",
-      "published_at": 1796400984000
+      "image_url": "https://cdn-1.motorsport.com/images/amp/0Zq8NqN6/s6/lance-stroll-aston-martin-raci-2.jpg",
+      "published_at": 1796402796000
+    },
+    {
+      "id": "https://www.motorsport.com/f1/news/we-need-to-find-something-extra-red-bull-surprised-by-mclarens-pace-in-abu-dhabi/10880488/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "title": "\"We need to find something extra\" – Red Bull surprised by McLaren's pace in Abu Dhabi",
+      "snippet": "Of the four top teams in Formula 1, only two still have something to fight for during the final weekend in Abu Dhabi.Red Bull and McLaren are battling for third place in the constructors’ championship, with the winner set to receive more than $10million in additional prize money, while the loser will benefit from more wind tunnel and CFD time.Both teams have made a strong start to the ...Keep reading",
+      "link": "https://www.motorsport.com/f1/news/we-need-to-find-something-extra-red-bull-surprised-by-mclarens-pace-in-abu-dhabi/10880488/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "source_name": "Motorsport",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/6zoDZA70/s6/max-verstappen-red-bull-racing.jpg",
+      "published_at": 1796400762000
     },
     {
       "id": "https://www.motorsport.com/f1/news/toto-wolff-softens-cadillac-criticism-but-maintains-concern-over-ownership-stability/10880482/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
@@ -192,15 +201,6 @@
       "source_name": "Motorsport",
       "image_url": "https://cdn-1.motorsport.com/images/amp/YMXbr7G2/s6/george-russell-mercedes-a10880169-b705-2.jpg",
       "published_at": 1796308256000
-    },
-    {
-      "id": "https://www.motorsport.com/f1/news/kimi-antonelli-eyes-2028-nurburgring-outing-with-max-verstappen-after-toto-wolffs-green-light/10880149/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "title": "Kimi Antonelli eyes 2028 Nürburgring outing with Max Verstappen after Toto Wolff's green light",
-      "snippet": "Following the example of Max Verstappen, who will add the Daytona 24 Hours to his programme in January after competing in the Nürburgring 24 Hours earlier this year, several Formula 1 drivers have expressed their ambition to broaden their horizons by competing in endurance racing as well.One of them is F1's newly crowned world champion Kimi Antonelli. The young Italian would love to line up ...Keep reading",
-      "link": "https://www.motorsport.com/f1/news/kimi-antonelli-eyes-2028-nurburgring-outing-with-max-verstappen-after-toto-wolffs-green-light/10880149/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "source_name": "Motorsport",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/0qgKknyY/s6/andrea-kimi-antonelli-mercedes.jpg",
-      "published_at": 1796306850000
     }
   ]
 }
