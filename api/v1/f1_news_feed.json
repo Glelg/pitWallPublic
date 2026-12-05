@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "last_updated": "2026-12-05T15:32:28.823355Z",
+    "last_updated": "2026-12-05T16:02:32.209291Z",
     "total_news": 22
   },
   "news": [
@@ -11,7 +11,7 @@
       "link": "https://www.bbc.co.uk/sport/formula1/articles/cqzjrg23mkm9o?at_medium=RSS&at_campaign=rss",
       "source_name": "BBC Sport",
       "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6ceb/live/e75a06e0-f0c0-11f1-9105-71ad8febac3b.jpg",
-      "published_at": 1796484403000
+      "published_at": 1796485998000
     },
     {
       "id": "https://www.motorsport.com/f1/news/2026-f1-abu-dhabi-grand-prix-starting-grid/10880724/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
@@ -21,6 +21,15 @@
       "source_name": "Motorsport",
       "image_url": "https://cdn-1.motorsport.com/images/amp/YBVjdpnY/s6/isack-hadjar-red-bull-racing.jpg",
       "published_at": 1796484417000
+    },
+    {
+      "id": "https://www.skysports.com/watch/video/13620335/abu-dhabi-grand-prix-qualifying-highlights",
+      "title": "Abu Dhabi Grand Prix - Qualifying Highlights",
+      "snippet": "Highlights from qualifying for the 2026 Abu Dhabi Grand Prix.",
+      "link": "https://www.skysports.com/watch/video/13620335/abu-dhabi-grand-prix-qualifying-highlights",
+      "source_name": "Sky Sports",
+      "image_url": "https://e1.365dm.com/26/12/1920x1080/skysports-hadjar-f1_7425107.jpg?20261205152117",
+      "published_at": 1796484240000
     },
     {
       "id": "https://www.motorsport.com/f1/news/inside-lewis-hamiltons-sold-out-19500-suite-at-the-f1-abu-dhabi-gp/10880695/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
@@ -192,15 +201,6 @@
       "source_name": "Motorsport",
       "image_url": "https://cdn-1.motorsport.com/images/amp/68VWP142/s6/lewis-hamilton-ferrari-toto-wo.jpg",
       "published_at": 1796389237000
-    },
-    {
-      "id": "https://www.motorsport.com/f1/news/max-verstappen-honours-late-uncle-with-touching-tribute-at-f1-abu-dhabi-gp/10880343/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "title": "Max Verstappen honours late uncle with touching tribute at F1 Abu Dhabi GP",
-      "snippet": "Red Bull Formula 1 driver Max Verstappen is carrying a touching tribute to his late uncle on his helmet at this weekend's Abu Dhabi Grand Prix.Verstappen's uncle Johan died this week. His father Jos shared a photo of him on Instagram on Friday morning, along with the caption: \"So unfair. Rest in peace Johan.\"Verstappen's sister Victoria also paid tribute on Instagram, sharing a photo of ...Keep reading",
-      "link": "https://www.motorsport.com/f1/news/max-verstappen-honours-late-uncle-with-touching-tribute-at-f1-abu-dhabi-gp/10880343/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "source_name": "Motorsport",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/68VwpqD2/s6/max-verstappen-red-bull-racing-a10880343-b707-2.jpg",
-      "published_at": 1796380226000
     }
   ]
 }
