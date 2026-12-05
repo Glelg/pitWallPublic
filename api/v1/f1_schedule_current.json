@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "last_updated": "2026-12-05T12:02:30.009774Z",
+    "last_updated": "2026-12-05T12:32:21.234763Z",
     "year": 2026,
     "total_meetings": 27
   },
@@ -2139,7 +2139,7 @@
           "session_type": "Practice",
           "date_start": "2026-12-05T10:30:00+00:00",
           "weather": {
-            "temp": 27.0,
+            "temp": 26.9,
             "weather_code": 3
           }
         },
