@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "last_updated": "2026-12-05T17:02:40.214257Z",
+    "last_updated": "2026-12-05T17:32:28.317380Z",
     "total_news": 22
   },
   "news": [
@@ -21,6 +21,24 @@
       "source_name": "Sky Sports",
       "image_url": "https://e0.365dm.com/26/12/1920x1080/skysports-lewis-hamilton-isack-hadjar_7425279.jpg?20261205164056",
       "published_at": 1796486400000
+    },
+    {
+      "id": "https://www.motorsport.com/f1/news/gabriel-bortoleto-furious-after-audi-mechanical-in-abu-dhabi-gp-qualifying-as-tension-in-haas-battl/10880802/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "title": "Gabriel Bortoleto furious after Audi mechanical failure in Abu Dhabi GP qualifying as tension in Haas battle intensifies",
+      "snippet": "Gabriel Bortoleto has explained his frustration at his early exit during Abu Dhabi Grand Prix qualifying due to a mechanical failure with his Audi Formula 1 car.The Brazilian was on his first timed lap in Q2 at the Yas Marina circuit when he was ordered to stop his car on track due to a suspected hydraulics leak, forcing him out of qualifying on the spot.Audi is investigating the issue ...Keep reading",
+      "link": "https://www.motorsport.com/f1/news/gabriel-bortoleto-furious-after-audi-mechanical-in-abu-dhabi-gp-qualifying-as-tension-in-haas-battl/10880802/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "source_name": "Motorsport",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/27NoX9X0/s6/gabriel-bortoleto-audi-f1-team.jpg",
+      "published_at": 1796490695000
+    },
+    {
+      "id": "https://www.motorsport.com/f1/news/lewis-hamilton-ferrari-simulations-miles-off-every-f1-weekend/10880792/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "title": "Lewis Hamilton: Ferrari's simulations are \"miles off\" every F1 weekend",
+      "snippet": "Ferrari has little left to fight for during the final weekend of this Formula 1 season, with second place in the constructors’ championship already secured.However, the Scuderia largely looked like the fourth-fastest team during free practice at Yas Marina Circuit.While McLaren, Red Bull and Mercedes all showed flashes of pace, Ferrari never really looked like a serious contender for ...Keep reading",
+      "link": "https://www.motorsport.com/f1/news/lewis-hamilton-ferrari-simulations-miles-off-every-f1-weekend/10880792/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "source_name": "Motorsport",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/25dL5Dk0/s6/lewis-hamilton-ferrari-2.jpg",
+      "published_at": 1796490188000
     },
     {
       "id": "https://www.motorsport.com/f1/news/charles-leclerc-i-dont-have-much-optimism-that-something-will-make-me-smile-tomorrow/10880763/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
@@ -77,13 +95,13 @@
       "published_at": 1796484417000
     },
     {
-      "id": "https://www.skysports.com/watch/video/13620335/abu-dhabi-grand-prix-qualifying-highlights",
-      "title": "Abu Dhabi Grand Prix - Qualifying Highlights",
-      "snippet": "Highlights from qualifying for the 2026 Abu Dhabi Grand Prix.",
-      "link": "https://www.skysports.com/watch/video/13620335/abu-dhabi-grand-prix-qualifying-highlights",
+      "id": "https://www.skysports.com/f1/live-blog/12433/13620185/f1-abu-dhabi-gp-qualifying-and-final-practice-updates-results-stream-and-highlights-from-final-formula-1-round-of-2026-at-yas-marina-circuit",
+      "title": "Ireland's Dunne bids to clinch F2 championship on Sunday",
+      "snippet": "",
+      "link": "https://www.skysports.com/f1/live-blog/12433/13620185/f1-abu-dhabi-gp-qualifying-and-final-practice-updates-results-stream-and-highlights-from-final-formula-1-round-of-2026-at-yas-marina-circuit",
       "source_name": "Sky Sports",
-      "image_url": "https://e1.365dm.com/26/12/1920x1080/skysports-hadjar-f1_7425107.jpg?20261205152117",
-      "published_at": 1796484240000
+      "image_url": "https://e0.365dm.com/26/12/1920x1080/skysports-alex-dunne-f2-alpine_7425386.jpg?20261205172057",
+      "published_at": 1796476200000
     },
     {
       "id": "https://www.motorsport.com/f1/news/f1-abu-dhabi-gp-fp3-report/10880637/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
@@ -140,15 +158,6 @@
       "published_at": 1796458408000
     },
     {
-      "id": "https://www.skysports.com/watch/video/13620081/audi-flying-lap-abu-dhabi",
-      "title": "Audi Flying Lap: Abu Dhabi",
-      "snippet": "Powered by Audi: Karun Chandhok takes us round the sensational Abu Dhabi track in a high-performance Audi, combining real laps with advanced sim data to break down racing lines, braking points and elite-level performance.",
-      "link": "https://www.skysports.com/watch/video/13620081/audi-flying-lap-abu-dhabi",
-      "source_name": "Sky Sports",
-      "image_url": "https://e0.365dm.com/26/12/1920x1080/skysports-audi-f1_7424754.png?20261205092146",
-      "published_at": 1796457600000
-    },
-    {
       "id": "https://www.motorsport.com/f1/news/bradley-lord-flags-mercedes-urgent-abu-dhabi-mystery-after-qatar-rout-half-a-second-off/10880478/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
       "title": "Bradley Lord flags Mercedes Abu Dhabi mystery after Qatar success",
       "snippet": "Six days after dominating under the Losail floodlights, Mercedes ran straight into a wall at Yas Marina.In Friday evening’s second practice for the 2026 Abu Dhabi Grand Prix, Lando Norris set the benchmark at 1m25.178s for McLaren, edging Red Bull’s Max Verstappen by 0.141 seconds. Best of the newly crowned World Champions was George Russell in third - 0.592s off Norris - while champion ...Keep reading",
@@ -192,15 +201,6 @@
       "source_name": "Motorsport",
       "image_url": "https://cdn-1.motorsport.com/images/amp/6zoDZA70/s6/max-verstappen-red-bull-racing.jpg",
       "published_at": 1796400762000
-    },
-    {
-      "id": "https://www.motorsport.com/f1/news/toto-wolff-softens-cadillac-criticism-but-maintains-concern-over-ownership-stability/10880482/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "title": "Toto Wolff softens Cadillac criticism but maintains concern over ownership stability",
-      "snippet": "Mercedes Formula 1 CEO and team principal Toto Wolff has admitted he may have been \"a bit harsh\" in his criticism of Cadillac's ownership, but says F1 was promised long-term stability when it let the American team in.After the Qatar Grand Prix last weekend, Wolff criticised reports that Cadillac's majority owner, TWG Global, is considering selling at least part of its stake in the team.\"I ...Keep reading",
-      "link": "https://www.motorsport.com/f1/news/toto-wolff-softens-cadillac-criticism-but-maintains-concern-over-ownership-stability/10880482/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "source_name": "Motorsport",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/0kZX99D6/s6/toto-wolff-mercedes-a10880482-b705-2.jpg",
-      "published_at": 1796399202000
     }
   ]
 }
