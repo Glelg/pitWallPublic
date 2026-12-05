@@ -1,9 +1,18 @@
 {
   "metadata": {
-    "last_updated": "2026-12-05T08:02:34.832110Z",
+    "last_updated": "2026-12-05T08:32:31.100128Z",
     "total_news": 22
   },
   "news": [
+    {
+      "id": "https://www.autosport.com/f1/news/pirelli-to-boost-f1-strategy-with-softest-c6-compound-for-2027/10880586/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "title": "Pirelli to boost F1 strategy with softest C6 compound for 2027",
+      "snippet": "Formula 1 tyre manufacturer Pirelli has announced it full range of tyre compounds for 2027 as it aims to improve the show by increasing the number of pitstops.Following an elaborate testing and development program, Pirelli has decided to bring back a sixth dry-weather compound, expanding its range from the C1 to C6.That allows it to better mix and match compounds for individual circuits ...Keep reading",
+      "link": "https://www.autosport.com/f1/news/pirelli-to-boost-f1-strategy-with-softest-c6-compound-for-2027/10880586/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "source_name": "Autosport",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/25d3NeM0/s6/ferrari-pirelli-test.jpg",
+      "published_at": 1796458408000
+    },
     {
       "id": "https://www.motorsport.com/f1/news/bradley-lord-flags-mercedes-urgent-abu-dhabi-mystery-after-qatar-rout-half-a-second-off/10880478/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
       "title": "Bradley Lord flags Mercedes Abu Dhabi mystery after Qatar success",
@@ -192,15 +201,6 @@
       "source_name": "BBC Sport",
       "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d8b0/live/da7ae610-deaa-11f1-8253-3f203a001288.jpg",
       "published_at": 1794550340000
-    },
-    {
-      "id": "https://www.motorsport.com/imsa/news/max-verstappen-confirms-daytona-24-hours-entry-with-surprise-mercedes-team/10879908/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "title": "Official: Max Verstappen to race in Daytona 24 Hours with surprise Mercedes team",
-      "snippet": "It had been on the cards for some time, but is now official: Max Verstappen will compete in the Daytona 24 Hours on the weekend of 28-31 January 2027.The four-time Formula 1 world champion had already hinted at this in the Las Vegas paddock when Motorsport.com asked him about a visit to Daytona ahead of that grand prix.Verstappen indicated that he was exploring the possibility of adding ...Keep reading",
-      "link": "https://www.motorsport.com/imsa/news/max-verstappen-confirms-daytona-24-hours-entry-with-surprise-mercedes-team/10879908/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "source_name": "Motorsport",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/YBVjgvWY/s6/max-verstappen-verstappen-raci.jpg",
-      "published_at": 1796223891000
     }
   ]
 }
