@@ -1,26 +1,44 @@
 {
   "metadata": {
-    "last_updated": "2026-12-05T16:32:31.794286Z",
+    "last_updated": "2026-12-05T17:02:40.214257Z",
     "total_news": 22
   },
   "news": [
     {
-      "id": "https://www.autosport.com/f1/news/hamilton-on-hadjars-abu-dhabi-gp-pole-red-bull-no-longer-destroying-young-drivers-without-marko-/10880765/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "title": "Hamilton on Hadjar's Abu Dhabi GP pole: Red Bull no longer 'destroying' young drivers without Marko",
-      "snippet": "Lewis Hamilton said he was delighted to see Isack Hadjar claim his maiden Formula 1 pole with Red Bull – but not without landing a dig at its former driver advisor Helmut Marko, saying there have been \"positive changes\" since \"they got rid of the old guy\".Marko left the team last winter after a long spell of advising late Red Bull CEO Dietrich Mateschitz and taking charge of the team's ...Keep reading",
-      "link": "https://www.autosport.com/f1/news/hamilton-on-hadjars-abu-dhabi-gp-pole-red-bull-no-longer-destroying-young-drivers-without-marko-/10880765/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "source_name": "Autosport",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/0LdeRlN0/s6/lewis-hamilton-ferrari-isack-h.jpg",
-      "published_at": 1796487751000
+      "id": "https://www.motorsport.com/f1/news/lewis-hamilton-really-elated-for-isack-hadjar-after-first-pole-i-remember-watching-him-in-formula-2/10880747/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "title": "Lewis Hamilton shares touching message to Isack Hadjar after maiden F1 pole in Abu Dhabi",
+      "snippet": "Lewis Hamilton walked away from Saturday’s Abu Dhabi Grand Prix qualifying frustrated by his grid slot, yet genuinely thrilled by the name atop the timing screen.While Red Bull’s Isack Hadjar swept Q1, Q2, and Q3 to secure his maiden Formula 1 pole in 1m23.956s, Hamilton led Ferrari’s charge in sixth (1m24.225s) - 0.269 seconds off pole, just 0.003s behind Oscar Piastri, and 0.165s clear ...Keep reading",
+      "link": "https://www.motorsport.com/f1/news/lewis-hamilton-really-elated-for-isack-hadjar-after-first-pole-i-remember-watching-him-in-formula-2/10880747/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "source_name": "Motorsport",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/0rVPa4O0/s6/lewis-hamilton-ferrari-a10880747-b704-2.jpg",
+      "published_at": 1796488384000
     },
     {
-      "id": "https://www.skysports.com/watch/video/13620371/abu-dhabi-gp-isack-hadjar-analyses-his-maiden-pole-lap-in-abu-dhabi",
-      "title": "'I was in tune with the car' - Hadjar analyses maiden pole lap on SkyPad",
-      "snippet": "Isack Hadjar was at the SkyPad to analyse his maiden pole at the Abu Dhabi GP.",
-      "link": "https://www.skysports.com/watch/video/13620371/abu-dhabi-gp-isack-hadjar-analyses-his-maiden-pole-lap-in-abu-dhabi",
+      "id": "https://www.skysports.com/f1/news/12433/13620180/lewis-hamilton-hails-isack-hadjar-over-red-bull-drivers-maiden-f1-pole-position-at-abu-dhabi-grand-prix",
+      "title": "Hamilton 'elated' for new polesitter Hadjar",
+      "snippet": "Lewis Hamilton said he was \"elated\" for Isack Hadjar after the Red Bull driver claimed his maiden F1 pole position at the Abu Dhabi Grand Prix.",
+      "link": "https://www.skysports.com/f1/news/12433/13620180/lewis-hamilton-hails-isack-hadjar-over-red-bull-drivers-maiden-f1-pole-position-at-abu-dhabi-grand-prix",
       "source_name": "Sky Sports",
-      "image_url": "https://e2.365dm.com/26/12/1920x1080/skysports-hadjar-f1_7425249.jpg?20261205162820",
-      "published_at": 1796487480000
+      "image_url": "https://e0.365dm.com/26/12/1920x1080/skysports-lewis-hamilton-isack-hadjar_7425279.jpg?20261205164056",
+      "published_at": 1796486400000
+    },
+    {
+      "id": "https://www.motorsport.com/f1/news/charles-leclerc-i-dont-have-much-optimism-that-something-will-make-me-smile-tomorrow/10880763/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "title": "Charles Leclerc admits little will make him \"smile\" at Abu Dhabi Grand Prix",
+      "snippet": "Charles Leclerc is heading into Formula 1’s 2026 season finale with his expectations firmly on the floor.While Red Bull’s Isack Hadjar stunned Yas Marina to claim his maiden pole in 1m23.956s, Leclerc could only manage eighth on Saturday (1m24.390s) - 0.434 seconds off the front and 0.165s adrift of Ferrari team-mate Lewis Hamilton in sixth. The result followed an equally muted FP3, where ...Keep reading",
+      "link": "https://www.motorsport.com/f1/news/charles-leclerc-i-dont-have-much-optimism-that-something-will-make-me-smile-tomorrow/10880763/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "source_name": "Motorsport",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/0rVPJoy0/s6/charles-leclerc-ferrari-a10880763-b704-2.jpg",
+      "published_at": 1796489104000
+    },
+    {
+      "id": "https://www.motorsport.com/f1/news/george-russell-nervous-for-wedding-speech-at-alex-albons-upcoming-thailand-celebrations/10880711/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "title": "George Russell \"nervous\" for wedding speech at Alex Albon's upcoming Thailand celebrations",
+      "snippet": "Mercedes Formula 1 driver George Russell has revealed that he has a speech to write this winter for Williams's Alex Albon's wedding.Russell revealed in a video posted by F1 during the Abu Dhabi Grand Prix weekend that he will be travelling to Thailand for Albon's wedding, and that he expects to be giving a speech.\"I'm going to Thailand to see Alex getting married,\" Russell said. \"Yeah ...Keep reading",
+      "link": "https://www.motorsport.com/f1/news/george-russell-nervous-for-wedding-speech-at-alex-albons-upcoming-thailand-celebrations/10880711/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "source_name": "Motorsport",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/2y7Qrkp6/s6/george-russell-mercedes-alexan-a10880711-b708-2.jpg",
+      "published_at": 1796488202000
     },
     {
       "id": "https://www.motorsport.com/f1/news/again-it-didnt-work-out-on-my-side-max-verstappen-puzzled-by-persistent-balance-issues/10880759/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
@@ -39,6 +57,15 @@
       "source_name": "BBC Sport",
       "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/70e9/live/11532ad0-f0c6-11f1-9105-71ad8febac3b.jpg",
       "published_at": 1796487968000
+    },
+    {
+      "id": "https://www.bbc.co.uk/sounds/play/p0prpf13?at_medium=RSS&at_campaign=rss",
+      "title": "F1: Chequered Flag",
+      "snippet": "Isack Hadjar claims his maiden F1 pole as Verstappen and McLaren struggle in Abu Dhabi",
+      "link": "https://www.bbc.co.uk/sounds/play/p0prpf13?at_medium=RSS&at_campaign=rss",
+      "source_name": "BBC Sport",
+      "image_url": "https://ichef.bbci.co.uk/images/ic/240x135/p0n5q1dv.jpg",
+      "published_at": 1796487420000
     },
     {
       "id": "https://www.motorsport.com/f1/news/2026-f1-abu-dhabi-grand-prix-starting-grid/10880724/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
@@ -158,6 +185,15 @@
       "published_at": 1796402796000
     },
     {
+      "id": "https://www.motorsport.com/f1/news/we-need-to-find-something-extra-red-bull-surprised-by-mclarens-pace-in-abu-dhabi/10880488/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "title": "\"We need to find something extra\" – Red Bull surprised by McLaren's pace in Abu Dhabi",
+      "snippet": "Of the four top teams in Formula 1, only two still have something to fight for during the final weekend in Abu Dhabi.Red Bull and McLaren are battling for third place in the constructors’ championship, with the winner set to receive more than $10million in additional prize money, while the loser will benefit from more wind tunnel and CFD time.Both teams have made a strong start to the ...Keep reading",
+      "link": "https://www.motorsport.com/f1/news/we-need-to-find-something-extra-red-bull-surprised-by-mclarens-pace-in-abu-dhabi/10880488/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "source_name": "Motorsport",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/6zoDZA70/s6/max-verstappen-red-bull-racing.jpg",
+      "published_at": 1796400762000
+    },
+    {
       "id": "https://www.motorsport.com/f1/news/toto-wolff-softens-cadillac-criticism-but-maintains-concern-over-ownership-stability/10880482/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
       "title": "Toto Wolff softens Cadillac criticism but maintains concern over ownership stability",
       "snippet": "Mercedes Formula 1 CEO and team principal Toto Wolff has admitted he may have been \"a bit harsh\" in his criticism of Cadillac's ownership, but says F1 was promised long-term stability when it let the American team in.After the Qatar Grand Prix last weekend, Wolff criticised reports that Cadillac's majority owner, TWG Global, is considering selling at least part of its stake in the team.\"I ...Keep reading",
@@ -165,42 +201,6 @@
       "source_name": "Motorsport",
       "image_url": "https://cdn-1.motorsport.com/images/amp/0kZX99D6/s6/toto-wolff-mercedes-a10880482-b705-2.jpg",
       "published_at": 1796399202000
-    },
-    {
-      "id": "https://www.skysports.com/f1/news/12433/13619833/lewis-hamilton-ferrari-boss-fred-vasseur-says-he-will-not-copy-and-paste-seven-time-world-champions-suggestions-for-team-into-action",
-      "title": "Vasseur will not 'copy and paste' Hamilton's Ferrari suggestions into action",
-      "snippet": "Ferrari boss Frederic Vasseur says he will not \"copy and paste\" Lewis Hamilton's suggestions for the running of the team into action.",
-      "link": "https://www.skysports.com/f1/news/12433/13619833/lewis-hamilton-ferrari-boss-fred-vasseur-says-he-will-not-copy-and-paste-seven-time-world-champions-suggestions-for-team-into-action",
-      "source_name": "Sky Sports",
-      "image_url": "https://e1.365dm.com/26/12/1920x1080/skysports-fred-vasseur-lewis_7424316.jpg?20261204152024",
-      "published_at": 1796398200000
-    },
-    {
-      "id": "https://www.bbc.co.uk/sport/formula1/articles/ckg3y15zje8o?at_medium=RSS&at_campaign=rss",
-      "title": "Andrew Benson Q&A: Send us your questions",
-      "snippet": "Our F1 correspondent Andrew Benson is doing a weekly Q&A this season, so get your questions in now.",
-      "link": "https://www.bbc.co.uk/sport/formula1/articles/ckg3y15zje8o?at_medium=RSS&at_campaign=rss",
-      "source_name": "BBC Sport",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0892/live/e16baa60-f8ea-11ef-9e61-71ee71f26eb1.png",
-      "published_at": 1796393457000
-    },
-    {
-      "id": "https://www.skysports.com/f1/news/12433/13619832/george-russell-fears-mercedes-not-in-abu-dhabi-gp-pole-fight-with-mclaren-red-bull-and-left-looking-for-answers-after-practice",
-      "title": "Mercedes mystified by lack of pace after upgrades experiment",
-      "snippet": "George Russell suspects Mercedes may not be in the fight for pole position at the Abu Dhabi Grand Prix just a week on from their dominant showing in Qatar.",
-      "link": "https://www.skysports.com/f1/news/12433/13619832/george-russell-fears-mercedes-not-in-abu-dhabi-gp-pole-fight-with-mclaren-red-bull-and-left-looking-for-answers-after-practice",
-      "source_name": "Sky Sports",
-      "image_url": "https://e1.365dm.com/26/12/1920x1080/skysports-george-russell-mercedes_7424435.jpg?20261204174945",
-      "published_at": 1796392800000
-    },
-    {
-      "id": "https://www.motorsport.com/f1/news/drivers-are-all-traumatised-kids-toto-wolffs-theory-on-managing-f1-drivers/10880407/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "title": "‘Drivers are traumatised kids’ – Toto Wolff’s theory on managing F1 racers",
-      "snippet": "An awful lot has been said and written in recent weeks – too much, according to Charles Leclerc – about the internal tensions at the Ferrari Formula 1 team.Team principal Frederic Vasseur has repeatedly stressed that individual ambitions must never come at the expense of the team's interests, a point he also emphasised during his conversation with Leclerc and Lewis Hamilton in Sao ...Keep reading",
-      "link": "https://www.motorsport.com/f1/news/drivers-are-all-traumatised-kids-toto-wolffs-theory-on-managing-f1-drivers/10880407/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "source_name": "Motorsport",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/68VWP142/s6/lewis-hamilton-ferrari-toto-wo.jpg",
-      "published_at": 1796389237000
     }
   ]
 }
