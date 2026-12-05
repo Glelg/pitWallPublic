@@ -2137,7 +2137,11 @@
           "session_key": 11431,
           "session_name": "Practice 3",
           "session_type": "Practice",
-          "date_start": "2026-12-05T10:30:00+00:00"
+          "date_start": "2026-12-05T10:30:00+00:00",
+          "weather": {
+            "temp": 27.0,
+            "weather_code": 3
+          }
         },
         {
           "session_key": 11432,
