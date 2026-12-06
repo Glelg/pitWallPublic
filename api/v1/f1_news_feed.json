@@ -1,9 +1,18 @@
 {
   "metadata": {
-    "last_updated": "2026-12-06T20:02:42.905386Z",
+    "last_updated": "2026-12-06T20:32:42.076207Z",
     "total_news": 22
   },
   "news": [
+    {
+      "id": "https://www.motorsport.com/f1/news/mclaren-considering-right-of-review-request-after-disappointing-lando-norris-penalty/10881133/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "title": "McLaren considering right of review request after \"disappointing\" Lando Norris penalty",
+      "snippet": "Despite Max Verstappen’s impressive victory in Abu Dhabi, McLaren appeared to have done just enough to secure third place in the Formula 1 constructors’ championship.Lando Norris’ fourth place, together with Oscar Piastri’s third consecutive podium, was enough to keep McLaren one point ahead of Red Bull, but the outgoing world champion was demoted one position after the race. Norris ...Keep reading",
+      "link": "https://www.motorsport.com/f1/news/mclaren-considering-right-of-review-request-after-disappointing-lando-norris-penalty/10881133/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "source_name": "Motorsport",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/01QNybD0/s6/lando-norris-mclaren.jpg",
+      "published_at": 1796588599000
+    },
     {
       "id": "https://www.motorsport.com/f1/news/winners-and-losers-from-f1s-absorbing-abu-dhabi-season-finale/10881123/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
       "title": "Winners and losers from F1's absorbing Abu Dhabi GP season finale",
@@ -14,15 +23,6 @@
       "published_at": 1796583886000
     },
     {
-      "id": "https://www.autosport.com/f1/news/mclaren-loses-third-place-in-f1-constructors-championship-after-norris-penalty/10881109/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "title": "McLaren loses third place in F1 constructors' championship after Norris penalty",
-      "snippet": "Lando Norris has been handed a five-second penalty following the Formula 1 Abu Dhabi Grand Prix, which has lost McLaren third place in the world constructors' championship to Red Bull.The outgoing world champion cut the chicane that forms Turns 6 and 7 and decided not to give the position back immediately on the penultimate lap of the race, when George Russell positioned his Mercedes W17 ...Keep reading",
-      "link": "https://www.autosport.com/f1/news/mclaren-loses-third-place-in-f1-constructors-championship-after-norris-penalty/10881109/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "source_name": "Autosport",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/01QNybD0/s6/lando-norris-mclaren-2.jpg",
-      "published_at": 1796579519000
-    },
-    {
       "id": "https://www.motorsport.com/f1/news/from-good-to-terrible-and-an-embarrassing-end-isack-hadjar-bemoans-red-bull-issue/10881080/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
       "title": "\"From good to terrible\" and an \"embarrassing\" end – Isack Hadjar collapses from pole due to Red Bull issue",
       "snippet": "The Formula 1 Abu Dhabi Grand Prix did not turn out like anything Isack Hadjar had envisaged. The Frenchman capped a highly successful debut season at Red Bull with his first pole position on Saturday, but was unable to convert it into victory a day later.Hadjar lost the lead to Kimi Antonelli at the start and was passed by Max Verstappen not much later on the approach to Turn 12, which would ...Keep reading",
@@ -30,6 +30,15 @@
       "source_name": "Motorsport",
       "image_url": "https://cdn-1.motorsport.com/images/amp/YMXbjyn2/s6/isack-hadjar-red-bull-racing.jpg",
       "published_at": 1796576194000
+    },
+    {
+      "id": "https://www.motorsport.com/f1/news/leclerc-relieved-to-end-2026-cleanly-with-hamilton-otherwise-it-would-have-been-a-pain-to-go-into-t/10881078/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "title": "Charles Leclerc relieved to end 2026 cleanly with Lewis Hamilton: \"Would have been a pain\"",
+      "snippet": "After an autumn defined by frayed tempers and carbon fibre clashes, Ferrari closed out 2026 on far calmer terms.Lewis Hamilton and Charles Leclerc crossed the line sixth and seventh at Sunday’s Abu Dhabi Grand Prix - separated by 1.248 seconds and 15.802s adrift of race winner Max Verstappen - swapping positions cleanly without a hint of the fireworks that overshadowed their recent ...Keep reading",
+      "link": "https://www.motorsport.com/f1/news/leclerc-relieved-to-end-2026-cleanly-with-hamilton-otherwise-it-would-have-been-a-pain-to-go-into-t/10881078/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "source_name": "Motorsport",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/0R7BOyO2/s6/charles-leclerc-ferrari-a10881078-b704-2.jpg",
+      "published_at": 1796588132000
     },
     {
       "id": "https://www.bbc.co.uk/sport/formula1/articles/cm0qj9d40377o?at_medium=RSS&at_campaign=rss",
@@ -87,7 +96,7 @@
     },
     {
       "id": "https://www.skysports.com/f1/news/12433/13620686/max-verstappen-reveals-final-lap-tears-after-dedicating-abu-dhabi-gp-victory-to-late-uncle-and-family",
-      "title": "Verstappen reveals final lap tears having promised family win after uncle's death",
+      "title": "Verstappen reveals final-lap tears having promised family win after uncle's death",
       "snippet": "Max Verstappen says he was unable to hold back tears during the final lap of his Abu Dhabi Grand Prix victory, having \"promised\" his family he would win the race for them following his uncle's death.",
       "link": "https://www.skysports.com/f1/news/12433/13620686/max-verstappen-reveals-final-lap-tears-after-dedicating-abu-dhabi-gp-victory-to-late-uncle-and-family",
       "source_name": "Sky Sports",
@@ -111,6 +120,15 @@
       "source_name": "Motorsport",
       "image_url": "https://cdn-1.motorsport.com/images/amp/Y9lNO172/s6/oscar-piastri-mclaren-a10881029-b706-2.jpg",
       "published_at": 1796572334000
+    },
+    {
+      "id": "https://www.autosport.com/f1/news/norris-investigation-threatens-mclarens-third-place-in-f1-constructors-championship/10881017/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "title": "Norris investigation threatens McLaren's third place in F1 constructors' championship",
+      "snippet": "Despite Max Verstappen’s victory, McLaren provisionally holds third place in the Formula 1 constructors’ championship. That is thanks to a last-lap move by Lando Norris, who managed to repass George Russell to secure fourth place in the Abu Dhabi Grand Prix.Together with Oscar Piastri’s second place, it was enough to keep McLaren one point ahead of Red Bull, but immediately after the ...Keep reading",
+      "link": "https://www.autosport.com/f1/news/norris-investigation-threatens-mclarens-third-place-in-f1-constructors-championship/10881017/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "source_name": "Autosport",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/0arEJDy2/s6/lando-norris-mclaren-2.jpg",
+      "published_at": 1796569659000
     },
     {
       "id": "https://www.motorsport.com/f1/news/five-quick-takeaways-from-abu-dhabi-gp/10880964/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
@@ -183,24 +201,6 @@
       "source_name": "Motorsport",
       "image_url": "https://cdn-1.motorsport.com/images/amp/0rVPJOq0/s6/isack-hadjar-red-bull-racing-2.jpg",
       "published_at": 1796546576000
-    },
-    {
-      "id": "https://www.autosport.com/f1/news/will-verstappen-help-hadjar-to-his-maiden-f1-win-beating-mclaren-is-the-main-target/10880878/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "title": "Will Verstappen help Hadjar to his maiden F1 win? 'Beating McLaren is the main target'",
-      "snippet": "For the first time since the 2023 Miami Grand Prix, a Red Bull driver other than Max Verstappen is on pole position. Back then, the four-time Formula 1 world champion had to come through from ninth on the grid, but passed Perez for the lead on lap 48 and went on to win.Fighting through the field in Abu Dhabi, however, is no easy task. The last 11 editions of the race at Yas Marina Circuit ...Keep reading",
-      "link": "https://www.autosport.com/f1/news/will-verstappen-help-hadjar-to-his-maiden-f1-win-beating-mclaren-is-the-main-target/10880878/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "source_name": "Autosport",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/YE9E8VpY/s6/isack-hadjar-red-bull-racing-2.jpg",
-      "published_at": 1796545161000
-    },
-    {
-      "id": "https://www.skysports.com/watch/video/13620371/abu-dhabi-gp-isack-hadjar-analyses-his-maiden-pole-lap-in-abu-dhabi",
-      "title": "'I was in tune with the car' - Hadjar analyses maiden pole lap on SkyPad",
-      "snippet": "Isack Hadjar was at the SkyPad to analyse his maiden pole at the Abu Dhabi GP.",
-      "link": "https://www.skysports.com/watch/video/13620371/abu-dhabi-gp-isack-hadjar-analyses-his-maiden-pole-lap-in-abu-dhabi",
-      "source_name": "Sky Sports",
-      "image_url": "https://e2.365dm.com/26/12/1920x1080/skysports-hadjar-f1_7425249.jpg?20261205162820",
-      "published_at": 1796487480000
     }
   ]
 }
