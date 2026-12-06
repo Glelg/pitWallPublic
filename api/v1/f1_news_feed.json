@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "last_updated": "2026-12-06T19:32:26.670350Z",
+    "last_updated": "2026-12-06T20:02:42.905386Z",
     "total_news": 22
   },
   "news": [
@@ -33,12 +33,21 @@
     },
     {
       "id": "https://www.bbc.co.uk/sport/formula1/articles/cm0qj9d40377o?at_medium=RSS&at_campaign=rss",
-      "title": "Emotions overwhelm Verstappen as he makes major statement",
+      "title": "Emotions overwhelm Verstappen as he makes major statement with one of his great drives",
       "snippet": "This was Kimi Antonelli's year in F1 but it ended with Max Verstappen reminding everyone of his status as the pre-eminent driver of his generation.",
       "link": "https://www.bbc.co.uk/sport/formula1/articles/cm0qj9d40377o?at_medium=RSS&at_campaign=rss",
       "source_name": "BBC Sport",
       "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ec5e/live/11c718e0-f1a3-11f1-b840-d5fc1d3f36fd.jpg",
       "published_at": 1796585262000
+    },
+    {
+      "id": "https://www.bbc.co.uk/sounds/play/p0prtt8b?at_medium=RSS&at_campaign=rss",
+      "title": "F1: Chequered Flag",
+      "snippet": "Verstappen wins the season finale as a Norris penalty costs McLaren in the standings.",
+      "link": "https://www.bbc.co.uk/sounds/play/p0prtt8b?at_medium=RSS&at_campaign=rss",
+      "source_name": "BBC Sport",
+      "image_url": "https://ichef.bbci.co.uk/images/ic/240x135/p0n5q1dv.jpg",
+      "published_at": 1796584980000
     },
     {
       "id": "https://www.bbc.co.uk/sport/formula1/articles/cwzr5054zd7xo?at_medium=RSS&at_campaign=rss",
@@ -192,15 +201,6 @@
       "source_name": "Sky Sports",
       "image_url": "https://e2.365dm.com/26/12/1920x1080/skysports-hadjar-f1_7425249.jpg?20261205162820",
       "published_at": 1796487480000
-    },
-    {
-      "id": "https://www.skysports.com/f1/news/12433/13620180/lewis-hamilton-hails-isack-hadjar-over-red-bull-drivers-maiden-f1-pole-position-at-abu-dhabi-grand-prix",
-      "title": "Hamilton 'elated' for new polesitter Hadjar",
-      "snippet": "Lewis Hamilton said he was \"elated\" for Isack Hadjar after the Red Bull driver claimed his maiden F1 pole position at the Abu Dhabi Grand Prix.",
-      "link": "https://www.skysports.com/f1/news/12433/13620180/lewis-hamilton-hails-isack-hadjar-over-red-bull-drivers-maiden-f1-pole-position-at-abu-dhabi-grand-prix",
-      "source_name": "Sky Sports",
-      "image_url": "https://e0.365dm.com/26/12/1920x1080/skysports-lewis-hamilton-isack-hadjar_7425279.jpg?20261205164056",
-      "published_at": 1796486400000
     }
   ]
 }
