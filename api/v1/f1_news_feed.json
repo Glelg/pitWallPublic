@@ -1,18 +1,9 @@
 {
   "metadata": {
-    "last_updated": "2026-12-06T13:03:22.973827Z",
+    "last_updated": "2026-12-06T13:33:12.992507Z",
     "total_news": 22
   },
   "news": [
-    {
-      "id": "https://www.skysports.com/f1/live-blog/12433/13620187/f1-abu-dhabi-gp-live-race-updates-results-stream-and-highlights-from-final-round-of-2026-formula-1-season-at-yas-marina-circuit",
-      "title": "Abu Dhabi GP: Hadjar on pole from Antonelli as he targets maiden F1 win LIVE!",
-      "snippet": "",
-      "link": "https://www.skysports.com/f1/live-blog/12433/13620187/f1-abu-dhabi-gp-live-race-updates-results-stream-and-highlights-from-final-round-of-2026-formula-1-season-at-yas-marina-circuit",
-      "source_name": "Sky Sports",
-      "image_url": "https://e1.365dm.com/26/12/1920x1080/skysports-isack-hadjar-f1_7425897.jpg?20261206110336",
-      "published_at": 1796556300000
-    },
     {
       "id": "https://www.skysports.com/f1/news/12433/13620690/irish-driver-alex-dunne-wins-formula-2-championship-after-rival-nikola-tsolov-crashes-out-of-season-finale-in-abu-dhabi",
       "title": "Ireland's Dunne wins F2 title as Tsolov crashes out at start",
@@ -21,6 +12,15 @@
       "source_name": "Sky Sports",
       "image_url": "https://e2.365dm.com/26/12/1920x1080/skysports-alex-dunne-f2-champion_7425889.jpg?20261206104337",
       "published_at": 1796553000000
+    },
+    {
+      "id": "https://www.skysports.com/f1/live-blog/12433/13620187/f1-abu-dhabi-gp-live-race-updates-results-stream-and-highlights-from-final-round-of-2026-formula-1-season-at-yas-marina-circuit",
+      "title": "Abu Dhabi GP: Russell leads as Verstappen, Antonelli try attacking strategy LIVE!",
+      "snippet": "",
+      "link": "https://www.skysports.com/f1/live-blog/12433/13620187/f1-abu-dhabi-gp-live-race-updates-results-stream-and-highlights-from-final-round-of-2026-formula-1-season-at-yas-marina-circuit",
+      "source_name": "Sky Sports",
+      "image_url": "https://e0.365dm.com/26/12/1920x1080/skysports-f1-abu-dhabi-gp-kimi-antonelli_7426028.jpg?20261206131657",
+      "published_at": 1796556300000
     },
     {
       "id": "https://www.motorsport.com/f1/news/mclaren-details-gianpiero-lambiases-future-f1-role-and-agreement-with-red-bull/10880922/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
@@ -66,6 +66,33 @@
       "source_name": "Motorsport",
       "image_url": "https://cdn-1.motorsport.com/images/amp/0rVPJOq0/s6/isack-hadjar-red-bull-racing-2.jpg",
       "published_at": 1796546576000
+    },
+    {
+      "id": "https://www.autosport.com/f1/news/will-verstappen-help-hadjar-to-his-maiden-f1-win-beating-mclaren-is-the-main-target/10880878/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "title": "Will Verstappen help Hadjar to his maiden F1 win? 'Beating McLaren is the main target'",
+      "snippet": "For the first time since the 2023 Miami Grand Prix, a Red Bull driver other than Max Verstappen is on pole position. Back then, the four-time Formula 1 world champion had to come through from ninth on the grid, but passed Perez for the lead on lap 48 and went on to win.Fighting through the field in Abu Dhabi, however, is no easy task. The last 11 editions of the race at Yas Marina Circuit ...Keep reading",
+      "link": "https://www.autosport.com/f1/news/will-verstappen-help-hadjar-to-his-maiden-f1-win-beating-mclaren-is-the-main-target/10880878/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "source_name": "Autosport",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/YE9E8VpY/s6/isack-hadjar-red-bull-racing-2.jpg",
+      "published_at": 1796545161000
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/formula1/articles/c6vg2jdj55q4o?at_medium=RSS&at_campaign=rss",
+      "title": "Hamilton 'ecstatic' for Hadjar after stellar Abu Dhabi pole",
+      "snippet": "Lewis Hamilton says he is \"ecstatic\" to see Isack Hadjar take his first pole position in F1 at the season-closing Abu Dhabi Grand Prix.",
+      "link": "https://www.bbc.co.uk/sport/formula1/articles/c6vg2jdj55q4o?at_medium=RSS&at_campaign=rss",
+      "source_name": "BBC Sport",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fd37/live/84eb4460-f0d4-11f1-9e7a-2f3e6e7f1688.jpg",
+      "published_at": 1796494152000
+    },
+    {
+      "id": "https://www.skysports.com/watch/video/13620371/abu-dhabi-gp-isack-hadjar-analyses-his-maiden-pole-lap-in-abu-dhabi",
+      "title": "'I was in tune with the car' - Hadjar analyses maiden pole lap on SkyPad",
+      "snippet": "Isack Hadjar was at the SkyPad to analyse his maiden pole at the Abu Dhabi GP.",
+      "link": "https://www.skysports.com/watch/video/13620371/abu-dhabi-gp-isack-hadjar-analyses-his-maiden-pole-lap-in-abu-dhabi",
+      "source_name": "Sky Sports",
+      "image_url": "https://e2.365dm.com/26/12/1920x1080/skysports-hadjar-f1_7425249.jpg?20261205162820",
+      "published_at": 1796487480000
     },
     {
       "id": "https://www.skysports.com/f1/news/12433/13620180/lewis-hamilton-hails-isack-hadjar-over-red-bull-drivers-maiden-f1-pole-position-at-abu-dhabi-grand-prix",
@@ -167,15 +194,6 @@
       "published_at": 1796476200000
     },
     {
-      "id": "https://www.motorsport.com/f1/news/f1-abu-dhabi-gp-fp3-report/10880637/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "title": "F1 Abu Dhabi GP: Lando Norris leads spinning George Russell in FP3",
-      "snippet": "Lando Norris has laid down a marker ahead of Formula 1 qualifying at Abu Dhabi's Yas Marina Circuit.The McLaren driver lapped more than a tenth and a half faster than George Russell in Free Practice 3, while Max Verstappen struggled primarily with understeer in fourth place.After Friday's practice sessions in which McLaren and Red Bull had led the way, teams had one more hour to work on ...Keep reading",
-      "link": "https://www.motorsport.com/f1/news/f1-abu-dhabi-gp-fp3-report/10880637/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "source_name": "Motorsport",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/YXyK74j6/s6/lando-norris-mclaren-2.jpg",
-      "published_at": 1796470919000
-    },
-    {
       "id": "https://www.skysports.com/f1/news/12433/13620178/abu-dhabi-gp-lando-norris-stays-fastest-in-final-practice-but-mercedes-back-in-mix-despite-george-russell-spin",
       "title": "Norris fastest again for McLaren from Russell with Verstappen frustrated",
       "snippet": "Lando Norris gave McLaren a further boost on a weekend they are attempting to beat Red Bull to third place in the Constructors' Championship by setting the pace in third practice ahead of the final qualifying session of the season at the Abu Dhabi Grand Prix.",
@@ -183,24 +201,6 @@
       "source_name": "Sky Sports",
       "image_url": "https://e1.365dm.com/26/12/1920x1080/skysports-lando-norris-mclaren_7424815.jpg?20261205113220",
       "published_at": 1796470200000
-    },
-    {
-      "id": "https://www.skysports.com/watch/video/13620210/abu-dhabi-gp-george-russell-takes-big-spin-in-final-practice",
-      "title": "Russell nearly hits Cadillac with big spin",
-      "snippet": "George Russell takes a big spin during final practice at the Abu Dhabi GP.",
-      "link": "https://www.skysports.com/watch/video/13620210/abu-dhabi-gp-george-russell-takes-big-spin-in-final-practice",
-      "source_name": "Sky Sports",
-      "image_url": "https://e1.365dm.com/26/12/1920x1080/skysports-abu-dhabi-f1_7424807.jpg?20261205111226",
-      "published_at": 1796468820000
-    },
-    {
-      "id": "https://www.motorsport.com/f1/news/elon-musk-hits-back-at-lewis-hamiltons-criticism-of-the-worlds-richest-people/10880607/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "title": "Elon Musk hits back at Lewis Hamilton's criticism of the world's richest people",
-      "snippet": "Tech multi-billionaire Elon Musk has branded Lewis Hamilton \"the hypocrite\" after the seven-time Formula 1 champion criticised the gap between the world's richest people and children going hungry.Hamilton made the comments in Thursday's drivers' press conference ahead of the season-ending Abu Dhabi Grand Prix, after being asked about his recent visit to the Rafah border crossing between Egypt ...Keep reading",
-      "link": "https://www.motorsport.com/f1/news/elon-musk-hits-back-at-lewis-hamiltons-criticism-of-the-worlds-richest-people/10880607/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "source_name": "Motorsport",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/2wlKajpY/s6/lewis-hamilton-ferrari-a10880607-b708-2.jpg",
-      "published_at": 1796463104000
     }
   ]
 }
