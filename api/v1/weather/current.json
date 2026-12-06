@@ -1,27 +1,7 @@
 {
   "meeting_key": 1302,
-  "updated_at": "2026-12-05T23:33:22Z",
+  "updated_at": "2026-12-06T00:03:27Z",
   "sessions": {
-    "11431": {
-      "temp": 26.9,
-      "rain_chance": 0,
-      "weather_code": 3
-    },
-    "2026-12-05T10:00": {
-      "temp": 26.9,
-      "rain_chance": 0,
-      "weather_code": 3
-    },
-    "11432": {
-      "temp": 24.1,
-      "rain_chance": 0,
-      "weather_code": 2
-    },
-    "2026-12-05T14:00": {
-      "temp": 24.1,
-      "rain_chance": 0,
-      "weather_code": 2
-    },
     "11436": {
       "temp": 25.7,
       "rain_chance": 0,
