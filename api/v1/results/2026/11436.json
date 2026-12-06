@@ -8,7 +8,7 @@
     "meeting_name": "Abu Dhabi Grand Prix",
     "circuit_name": "Yas Marina Circuit",
     "stewards_status": "FINAL",
-    "last_updated": "2026-12-06T18:33:15.428686Z"
+    "last_updated": "2026-12-06T19:04:04.648422Z"
   },
   "results": [
     {
@@ -64,23 +64,6 @@
     },
     {
       "position": 4,
-      "driver_number": 1,
-      "full_name": "Lando NORRIS",
-      "driver_acronym": "NOR",
-      "team_name": "McLaren",
-      "country_code": "",
-      "grid_position": 7,
-      "grid_penalty": null,
-      "is_pit_lane_start": false,
-      "time_or_retired": "87:45.425",
-      "gap_to_leader": "+8.790s",
-      "laps_completed": 58,
-      "points": 12.0,
-      "is_fastest_lap": false,
-      "status": "FINISHED"
-    },
-    {
-      "position": 5,
       "driver_number": 63,
       "full_name": "George RUSSELL",
       "driver_acronym": "RUS",
@@ -91,6 +74,23 @@
       "is_pit_lane_start": false,
       "time_or_retired": "87:46.168",
       "gap_to_leader": "+9.533s",
+      "laps_completed": 58,
+      "points": 12.0,
+      "is_fastest_lap": false,
+      "status": "FINISHED"
+    },
+    {
+      "position": 5,
+      "driver_number": 1,
+      "full_name": "Lando NORRIS",
+      "driver_acronym": "NOR",
+      "team_name": "McLaren",
+      "country_code": "",
+      "grid_position": 7,
+      "grid_penalty": null,
+      "is_pit_lane_start": false,
+      "time_or_retired": "87:50.425",
+      "gap_to_leader": "+13.790s",
       "laps_completed": 58,
       "points": 10.0,
       "is_fastest_lap": false,
