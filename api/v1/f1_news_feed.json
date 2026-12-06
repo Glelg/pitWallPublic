@@ -1,9 +1,18 @@
 {
   "metadata": {
-    "last_updated": "2026-12-06T17:32:27.292870Z",
+    "last_updated": "2026-12-06T18:02:28.721611Z",
     "total_news": 22
   },
   "news": [
+    {
+      "id": "https://www.autosport.com/f1/news/mclaren-loses-third-place-in-f1-constructors-championship-after-norris-penalty/10881109/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "title": "McLaren loses third place in F1 constructors' championship after Norris penalty",
+      "snippet": "Lando Norris has been handed a five-second penalty following the Formula 1 Abu Dhabi Grand Prix, which has lost McLaren third place in the world constructors' championship to Red Bull.The outgoing world champion cut the chicane that forms Turns 6 and 7 and decided not to give the position back immediately on the penultimate lap of the race, when George Russell positioned his Mercedes W17 ...Keep reading",
+      "link": "https://www.autosport.com/f1/news/mclaren-loses-third-place-in-f1-constructors-championship-after-norris-penalty/10881109/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "source_name": "Autosport",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/01QNybD0/s6/lando-norris-mclaren-2.jpg",
+      "published_at": 1796579519000
+    },
     {
       "id": "https://www.motorsport.com/f1/news/from-good-to-terrible-and-an-embarrassing-end-isack-hadjar-bemoans-red-bull-issue/10881080/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
       "title": "\"From good to terrible\" and an \"embarrassing\" end – Isack Hadjar collapses from pole due to Red Bull issue",
@@ -21,6 +30,24 @@
       "source_name": "Sky Sports",
       "image_url": "https://e2.365dm.com/26/12/1920x1080/skysports-alex-dunne-f2-champion_7425889.jpg?20261206104337",
       "published_at": 1796553000000
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/formula1/articles/cwzr5054zd7xo?at_medium=RSS&at_campaign=rss",
+      "title": "Emotional Verstappen passes Piastri for thrilling win",
+      "snippet": "Red Bull's Max Verstappen drives one of his great races to win a gripping Abu Dhabi Grand Prix, passing four cars in the closing stages.",
+      "link": "https://www.bbc.co.uk/sport/formula1/articles/cwzr5054zd7xo?at_medium=RSS&at_campaign=rss",
+      "source_name": "BBC Sport",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e7f0/live/0f5a0190-f184-11f1-b8ec-f71800d56289.jpg",
+      "published_at": 1796579470000
+    },
+    {
+      "id": "https://www.skysports.com/f1/news/12433/13620688/lewis-hamilton-says-abu-dhabi-grand-prix-was-a-stark-reminder-of-big-ferrari-deficit-to-overcome-before-2027-formula-1-season",
+      "title": "Hamilton: Abu Dhabi a 'stark reminder' of 'big' Ferrari deficit",
+      "snippet": "Lewis Hamilton says the season-ending Abu Dhabi Grand Prix was a \"stark reminder\" to Ferrari about the \"big deficit\" they need to close over the winter.",
+      "link": "https://www.skysports.com/f1/news/12433/13620688/lewis-hamilton-says-abu-dhabi-grand-prix-was-a-stark-reminder-of-big-ferrari-deficit-to-overcome-before-2027-formula-1-season",
+      "source_name": "Sky Sports",
+      "image_url": "https://e2.365dm.com/26/12/1920x1080/skysports-f1-lewis-hamilton_7426397.jpg?20261206172220",
+      "published_at": 1796578200000
     },
     {
       "id": "https://www.bbc.co.uk/sport/formula1/articles/c6174zjyn15jo?at_medium=RSS&at_campaign=rss",
@@ -41,15 +68,6 @@
       "published_at": 1796575200000
     },
     {
-      "id": "https://www.motorsport.com/f1/news/kim-kardashian-gets-behind-wheel-of-lewis-hamiltons-ferrari-ahead-of-abu-dhabi-gp/10880983/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "title": "Kim Kardashian gets behind wheel of Lewis Hamilton's Ferrari ahead of Abu Dhabi GP",
-      "snippet": "Reality television star and Lewis Hamilton's partner Kim Kardashian had the privilege of sitting in the seven-time Formula 1 champion's Ferrari ahead of the season-ending Abu Dhabi Grand Prix.Kardashian, who brought three of her four children with her to support Hamilton, was seen climbing into the cockpit of the SF-26 before the race with her partner giving her a helping hand in and out of ...Keep reading",
-      "link": "https://www.motorsport.com/f1/news/kim-kardashian-gets-behind-wheel-of-lewis-hamiltons-ferrari-ahead-of-abu-dhabi-gp/10880983/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "source_name": "Motorsport",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/YMX3L1L2/s6/kim-kardashian-at-the-podium-c-a10880983-b708-2.jpg",
-      "published_at": 1796574604000
-    },
-    {
       "id": "https://www.motorsport.com/f1/news/sergio-perez-praised-by-f1-fans-for-checking-on-struggling-george-russell-after-abu-dhabi-gp/10881067/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
       "title": "Sergio Perez praised by F1 fans for checking on struggling George Russell after Abu Dhabi GP",
       "snippet": "Sergio Perez has been praised by Formula 1 fans after onboard footage appeared to show him checking on a dizzy George Russell in parc ferme following the Abu Dhabi Grand Prix.When the pair were briefly shown together at the post-race weigh-in, Perez had a serious look on his face, and many viewers assumed the two had fallen out during the race.A clip shared on Reddit's r/formula1 forum ...Keep reading",
@@ -57,15 +75,6 @@
       "source_name": "Motorsport",
       "image_url": "https://cdn-1.motorsport.com/images/amp/YBVjddJY/s6/george-russell-mercedes-a10881067-b705-2.jpg",
       "published_at": 1796574097000
-    },
-    {
-      "id": "https://www.autosport.com/f1/news/max-verstappen-reflects-on-emotional-abu-dhabi-win-i-thought-gp-was-being-sarcastic/10881054/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "title": "Verstappen reflects on emotional Abu Dhabi GP win: \"I thought GP was being sarcastic!\"",
-      "snippet": "Max Verstappen has won the Formula 1 Abu Dhabi Grand Prix for the sixth time, although this year’s victory ranks particularly highly for him.The Dutchman fought his way back to the front in the closing stages and managed to pass Oscar Piastri on the penultimate lap to take the win.The emotions came pouring out afterwards in a way that is rarely seen from Verstappen.He was already ...Keep reading",
-      "link": "https://www.autosport.com/f1/news/max-verstappen-reflects-on-emotional-abu-dhabi-win-i-thought-gp-was-being-sarcastic/10881054/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "source_name": "Autosport",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/68Vw1PQ2/s6/max-verstappen-red-bull-racing.jpg",
-      "published_at": 1796573372000
     },
     {
       "id": "https://www.motorsport.com/f1/news/no-regrets-over-piastri-call-stella-says-mclaren-nailed-pit-timing-despite-near-miss/10881029/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
@@ -77,13 +86,13 @@
       "published_at": 1796572334000
     },
     {
-      "id": "https://www.autosport.com/f1/news/norris-investigation-threatens-mclarens-third-place-in-f1-constructors-championship/10881017/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "title": "Norris investigation threatens McLaren's third place in F1 constructors' championship",
-      "snippet": "Despite Max Verstappen’s victory, McLaren provisionally holds third place in the Formula 1 constructors’ championship. That is thanks to a last-lap move by Lando Norris, who managed to repass George Russell to secure fourth place in the Abu Dhabi Grand Prix.Together with Oscar Piastri’s second place, it was enough to keep McLaren one point ahead of Red Bull, but immediately after the ...Keep reading",
-      "link": "https://www.autosport.com/f1/news/norris-investigation-threatens-mclarens-third-place-in-f1-constructors-championship/10881017/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "source_name": "Autosport",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/0arEJDy2/s6/lando-norris-mclaren-2.jpg",
-      "published_at": 1796569659000
+      "id": "https://www.skysports.com/f1/news/12433/13620685/abu-dhabi-gp-max-verstappen-wins-thrilling-2026-formula-1-season-finale-from-oscar-piastri-and-kimi-antonelli",
+      "title": "Verstappen wins thrilling F1 season-finale in Abu Dhabi",
+      "snippet": "Max Verstappen won a thrilling season-ending Abu Dhabi Grand Prix after a penultimate lap overtake on Oscar Piastri.",
+      "link": "https://www.skysports.com/f1/news/12433/13620685/abu-dhabi-gp-max-verstappen-wins-thrilling-2026-formula-1-season-finale-from-oscar-piastri-and-kimi-antonelli",
+      "source_name": "Sky Sports",
+      "image_url": "https://e2.365dm.com/26/12/1920x1080/skysports-f1-max-verstappen_7426158.jpg?20261206145434",
+      "published_at": 1796569200000
     },
     {
       "id": "https://www.motorsport.com/f1/news/five-quick-takeaways-from-abu-dhabi-gp/10880964/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
@@ -113,6 +122,15 @@
       "published_at": 1796566154000
     },
     {
+      "id": "https://www.motorsport.com/f1/news/lewis-hamilton-reads-out-his-spotify-wrapped-but-ferrari-keeps-his-top-artist-secret/10880978/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "title": "Lewis Hamilton reads out his Spotify Wrapped – but Ferrari keeps his top artist secret",
+      "snippet": "Lewis Hamilton has shared his 2026 Spotify Wrapped in a Ferrari social media video, though the team cut away before he could name his two most-played artists.Scuderia Ferrari posted the clip on Instagram on Thursday, ahead of the Abu Dhabi Grand Prix, with the caption \"Top artist is top secret business though\". By Friday evening it had passed 302,000 likes.Filmed in the team's hospitality ...Keep reading",
+      "link": "https://www.motorsport.com/f1/news/lewis-hamilton-reads-out-his-spotify-wrapped-but-ferrari-keeps-his-top-artist-secret/10880978/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "source_name": "Motorsport",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/0rVPJJW0/s6/lewis-hamilton-ferrari-a10880978-b708-2.jpg",
+      "published_at": 1796564978000
+    },
+    {
       "id": "https://www.motorsport.com/f1/news/mclaren-details-gianpiero-lambiases-future-f1-role-and-agreement-with-red-bull/10880922/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
       "title": "McLaren details Gianpiero Lambiase's future F1 role and agreement with Red Bull",
       "snippet": "The Abu Dhabi Grand Prix marks the end of an era – one of the most successful driver-race engineer partnerships in Formula 1 over the past few decades.Max Verstappen has already said that he will miss Lambiase, but added that the friendship means even more to him than all their success on track, and that this friendship will remain.Read Also:Formula 1Max Verstappen confirms ...Keep reading",
@@ -120,15 +138,6 @@
       "source_name": "Motorsport",
       "image_url": "https://cdn-1.motorsport.com/images/amp/6gplLMm0/s6/oracle-red-bull-racing-team-ra.jpg",
       "published_at": 1796555639000
-    },
-    {
-      "id": "https://www.motorsport.com/f1/news/how-mercedes-abu-dhabi-puzzle-could-affect-its-2027-f1-season/10880896/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "title": "How Mercedes' Abu Dhabi puzzle could affect its 2027 F1 season",
-      "snippet": "In Abu Dhabi this weekend the only Formula 1 championship battles left are for the minor placings, and the winner of the drivers' and constructors' trophies is well into planning its next campaign.But this makes Mercedes' form all the more intriguing, as it sacrificed performance running for testing earlier in the weekend and both its drivers were beaten to pole by Red Bull's Isack Hadjar ...Keep reading",
-      "link": "https://www.motorsport.com/f1/news/how-mercedes-abu-dhabi-puzzle-could-affect-its-2027-f1-season/10880896/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "source_name": "Motorsport",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/0JXRyvpY/s6/george-russell-mercedes-2.jpg",
-      "published_at": 1796552930000
     },
     {
       "id": "https://www.autosport.com/f1/news/abu-dhabi-gp-lands-10-year-contract-extension-with-f1-until-2040/10880913/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
@@ -192,15 +201,6 @@
       "source_name": "Motorsport",
       "image_url": "https://cdn-1.motorsport.com/images/amp/2y7QEVe6/s6/si202612040437-a10880707-b708-2.jpg",
       "published_at": 1796495702000
-    },
-    {
-      "id": "https://www.motorsport.com/f1/news/up-to-500000-a-week-the-superyachts-with-the-best-seats-at-f1s-abu-dhabi-finale/10880703/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "title": "Up to €500,000 a week: The superyachts with the best seats at F1's Abu Dhabi finale",
-      "snippet": "Much like the glamorous Monaco Grand Prix, the Abu Dhabi Grand Prix offers some very lucky and affluent fans the opportunity to watch the race from on board a yacht.Six private charter yachts have taken up berths for this weekend's Formula 1 season finale at the Yas Marina Circuit.The prices below are each yacht's listed weekly charter rate for the October to April winter season, before ...Keep reading",
-      "link": "https://www.motorsport.com/f1/news/up-to-500000-a-week-the-superyachts-with-the-best-seats-at-f1s-abu-dhabi-finale/10880703/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "source_name": "Motorsport",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/0kZXJdV6/s6/lando-norris-mclaren-a10880703-b708-2.jpg",
-      "published_at": 1796493604000
     }
   ]
 }
