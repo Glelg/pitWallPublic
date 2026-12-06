@@ -1,9 +1,18 @@
 {
   "metadata": {
-    "last_updated": "2026-12-06T10:32:20.527793Z",
+    "last_updated": "2026-12-06T11:02:36.314405Z",
     "total_news": 22
   },
   "news": [
+    {
+      "id": "https://www.autosport.com/f1/news/mclaren-details-gianpiero-lambiases-future-f1-role-and-agreement-with-red-bull/10880940/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "title": "McLaren details Lambiase's future F1 role and agreement with Red Bull",
+      "snippet": "The Abu Dhabi Grand Prix marks the end of an era – one of the most successful driver-race engineer partnerships in Formula 1 over the past few decades.Max Verstappen has already said that he will miss Lambiase, but added that the friendship means even more to him than all their success on track, and that this friendship will remain.When Lambiase’s move was announced, it was ...Keep reading",
+      "link": "https://www.autosport.com/f1/news/mclaren-details-gianpiero-lambiases-future-f1-role-and-agreement-with-red-bull/10880940/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "source_name": "Autosport",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/27NQlQR0/s6/gianpiero-lambiase-red-bull-ra-2.jpg",
+      "published_at": 1796554400000
+    },
     {
       "id": "https://www.motorsport.com/f1/news/how-mercedes-abu-dhabi-puzzle-could-affect-its-2027-f1-season/10880896/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
       "title": "How Mercedes' Abu Dhabi puzzle could affect its 2027 F1 season",
@@ -192,15 +201,6 @@
       "source_name": "Sky Sports",
       "image_url": "https://e1.365dm.com/26/12/1920x1080/skysports-lando-norris-mclaren_7424815.jpg?20261205113220",
       "published_at": 1796470200000
-    },
-    {
-      "id": "https://www.skysports.com/watch/video/13620210/abu-dhabi-gp-george-russell-takes-big-spin-in-final-practice",
-      "title": "Russell nearly hits Cadillac with big spin",
-      "snippet": "George Russell takes a big spin during final practice at the Abu Dhabi GP.",
-      "link": "https://www.skysports.com/watch/video/13620210/abu-dhabi-gp-george-russell-takes-big-spin-in-final-practice",
-      "source_name": "Sky Sports",
-      "image_url": "https://e1.365dm.com/26/12/1920x1080/skysports-abu-dhabi-f1_7424807.jpg?20261205111226",
-      "published_at": 1796468820000
     }
   ]
 }
