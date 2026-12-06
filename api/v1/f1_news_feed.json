@@ -1,9 +1,18 @@
 {
   "metadata": {
-    "last_updated": "2026-12-06T19:02:31.131884Z",
+    "last_updated": "2026-12-06T19:32:26.670350Z",
     "total_news": 22
   },
   "news": [
+    {
+      "id": "https://www.motorsport.com/f1/news/winners-and-losers-from-f1s-absorbing-abu-dhabi-season-finale/10881123/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "title": "Winners and losers from F1's absorbing Abu Dhabi GP season finale",
+      "snippet": "While Formula 1 2026's biggest prizes had already been handed out, the Abu Dhabi Grand Prix finale delivered perhaps Yas Marina's finest edition yet to send off a gruelling 23-race campaign with one last bang.The Yas Marina circuit is not known for its scintillating action or deep strategic opportunities, but the recipe was just right for the final race of 2026 thanks to the validity of both ...Keep reading",
+      "link": "https://www.motorsport.com/f1/news/winners-and-losers-from-f1s-absorbing-abu-dhabi-season-finale/10881123/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "source_name": "Motorsport",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/2wlK8n8Y/s6/max-verstappen-red-bull-racing-2.jpg",
+      "published_at": 1796583886000
+    },
     {
       "id": "https://www.autosport.com/f1/news/mclaren-loses-third-place-in-f1-constructors-championship-after-norris-penalty/10881109/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
       "title": "McLaren loses third place in F1 constructors' championship after Norris penalty",
@@ -21,6 +30,15 @@
       "source_name": "Motorsport",
       "image_url": "https://cdn-1.motorsport.com/images/amp/YMXbjyn2/s6/isack-hadjar-red-bull-racing.jpg",
       "published_at": 1796576194000
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/formula1/articles/cm0qj9d40377o?at_medium=RSS&at_campaign=rss",
+      "title": "Emotions overwhelm Verstappen as he makes major statement",
+      "snippet": "This was Kimi Antonelli's year in F1 but it ended with Max Verstappen reminding everyone of his status as the pre-eminent driver of his generation.",
+      "link": "https://www.bbc.co.uk/sport/formula1/articles/cm0qj9d40377o?at_medium=RSS&at_campaign=rss",
+      "source_name": "BBC Sport",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ec5e/live/11c718e0-f1a3-11f1-b840-d5fc1d3f36fd.jpg",
+      "published_at": 1796585262000
     },
     {
       "id": "https://www.bbc.co.uk/sport/formula1/articles/cwzr5054zd7xo?at_medium=RSS&at_campaign=rss",
@@ -84,15 +102,6 @@
       "source_name": "Motorsport",
       "image_url": "https://cdn-1.motorsport.com/images/amp/Y9lNO172/s6/oscar-piastri-mclaren-a10881029-b706-2.jpg",
       "published_at": 1796572334000
-    },
-    {
-      "id": "https://www.skysports.com/f1/news/12433/13620685/abu-dhabi-gp-max-verstappen-wins-thrilling-2026-formula-1-season-finale-from-oscar-piastri-and-kimi-antonelli",
-      "title": "Verstappen wins thrilling F1 season-finale in Abu Dhabi",
-      "snippet": "Max Verstappen won a thrilling season-ending Abu Dhabi Grand Prix after a penultimate lap overtake on Oscar Piastri.",
-      "link": "https://www.skysports.com/f1/news/12433/13620685/abu-dhabi-gp-max-verstappen-wins-thrilling-2026-formula-1-season-finale-from-oscar-piastri-and-kimi-antonelli",
-      "source_name": "Sky Sports",
-      "image_url": "https://e2.365dm.com/26/12/1920x1080/skysports-f1-max-verstappen_7426158.jpg?20261206145434",
-      "published_at": 1796569200000
     },
     {
       "id": "https://www.motorsport.com/f1/news/five-quick-takeaways-from-abu-dhabi-gp/10880964/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
@@ -192,15 +201,6 @@
       "source_name": "Sky Sports",
       "image_url": "https://e0.365dm.com/26/12/1920x1080/skysports-lewis-hamilton-isack-hadjar_7425279.jpg?20261205164056",
       "published_at": 1796486400000
-    },
-    {
-      "id": "https://www.motorsport.com/f1/news/mad-mike-reveals-rotary-powered-f1-drift-car-livery-to-liam-lawsons-approval/10880707/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "title": "Mad Mike reveals rotary-powered F1 drift car livery to Liam Lawson's approval",
-      "snippet": "New Zealand drifter 'Mad Mike' Whiddett has revealed the livery of his long-awaited rotary-powered Formula 1 drift car, and Racing Bulls driver Liam Lawson has given it his seal of approval.The car, named FORM1DABUL, is built around a 1986 March 87P chassis. The March 87P started life as a Formula 3000 design and became the first car Leyton House raced in F1, in 1987.Whiddett has spent the ...Keep reading",
-      "link": "https://www.motorsport.com/f1/news/mad-mike-reveals-rotary-powered-f1-drift-car-livery-to-liam-lawsons-approval/10880707/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "source_name": "Motorsport",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/2y7QEVe6/s6/si202612040437-a10880707-b708-2.jpg",
-      "published_at": 1796495702000
     }
   ]
 }
