@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "last_updated": "2026-12-06T13:33:12.992507Z",
+    "last_updated": "2026-12-06T14:03:22.399139Z",
     "total_news": 22
   },
   "news": [
@@ -14,12 +14,21 @@
       "published_at": 1796553000000
     },
     {
+      "id": "https://www.motorsport.com/f1/news/lewis-hamilton-reads-out-his-spotify-wrapped-but-ferrari-keeps-his-top-artist-secret/10880978/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "title": "Lewis Hamilton reads out his Spotify Wrapped – but Ferrari keeps his top artist secret",
+      "snippet": "Lewis Hamilton has shared his 2026 Spotify Wrapped in a Ferrari social media video, though the team cut away before he could name his two most-played artists.Scuderia Ferrari posted the clip on Instagram on Thursday, ahead of the Abu Dhabi Grand Prix, with the caption \"Top artist is top secret business though\". By Friday evening it had passed 302,000 likes.Filmed in the team's hospitality ...Keep reading",
+      "link": "https://www.motorsport.com/f1/news/lewis-hamilton-reads-out-his-spotify-wrapped-but-ferrari-keeps-his-top-artist-secret/10880978/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "source_name": "Motorsport",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/0rVPJJW0/s6/lewis-hamilton-ferrari-a10880978-b708-2.jpg",
+      "published_at": 1796564978000
+    },
+    {
       "id": "https://www.skysports.com/f1/live-blog/12433/13620187/f1-abu-dhabi-gp-live-race-updates-results-stream-and-highlights-from-final-round-of-2026-formula-1-season-at-yas-marina-circuit",
-      "title": "Abu Dhabi GP: Russell leads as Verstappen, Antonelli try attacking strategy LIVE!",
+      "title": "Abu Dhabi GP: Norris leading thrilling season-finale LIVE!",
       "snippet": "",
       "link": "https://www.skysports.com/f1/live-blog/12433/13620187/f1-abu-dhabi-gp-live-race-updates-results-stream-and-highlights-from-final-round-of-2026-formula-1-season-at-yas-marina-circuit",
       "source_name": "Sky Sports",
-      "image_url": "https://e0.365dm.com/26/12/1920x1080/skysports-f1-abu-dhabi-gp-kimi-antonelli_7426028.jpg?20261206131657",
+      "image_url": "https://e0.365dm.com/26/12/1920x1080/skysports-f1-oscar-piastri_7426067.jpg?20261206135403",
       "published_at": 1796556300000
     },
     {
@@ -30,15 +39,6 @@
       "source_name": "Motorsport",
       "image_url": "https://cdn-1.motorsport.com/images/amp/6gplLMm0/s6/oracle-red-bull-racing-team-ra.jpg",
       "published_at": 1796555639000
-    },
-    {
-      "id": "https://www.motorsport.com/f1/news/how-mercedes-abu-dhabi-puzzle-could-affect-its-2027-f1-season/10880896/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "title": "How Mercedes' Abu Dhabi puzzle could affect its 2027 F1 season",
-      "snippet": "In Abu Dhabi this weekend the only Formula 1 championship battles left are for the minor placings, and the winner of the drivers' and constructors' trophies is well into planning its next campaign.But this makes Mercedes' form all the more intriguing, as it sacrificed performance running for testing earlier in the weekend and both its drivers were beaten to pole by Red Bull's Isack Hadjar ...Keep reading",
-      "link": "https://www.motorsport.com/f1/news/how-mercedes-abu-dhabi-puzzle-could-affect-its-2027-f1-season/10880896/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "source_name": "Motorsport",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/0JXRyvpY/s6/george-russell-mercedes-2.jpg",
-      "published_at": 1796552930000
     },
     {
       "id": "https://www.autosport.com/f1/news/abu-dhabi-gp-lands-10-year-contract-extension-with-f1-until-2040/10880913/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
@@ -113,15 +113,6 @@
       "published_at": 1796495702000
     },
     {
-      "id": "https://www.motorsport.com/f1/news/up-to-500000-a-week-the-superyachts-with-the-best-seats-at-f1s-abu-dhabi-finale/10880703/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "title": "Up to €500,000 a week: The superyachts with the best seats at F1's Abu Dhabi finale",
-      "snippet": "Much like the glamorous Monaco Grand Prix, the Abu Dhabi Grand Prix offers some very lucky and affluent fans the opportunity to watch the race from on board a yacht.Six private charter yachts have taken up berths for this weekend's Formula 1 season finale at the Yas Marina Circuit.The prices below are each yacht's listed weekly charter rate for the October to April winter season, before ...Keep reading",
-      "link": "https://www.motorsport.com/f1/news/up-to-500000-a-week-the-superyachts-with-the-best-seats-at-f1s-abu-dhabi-finale/10880703/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "source_name": "Motorsport",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/0kZXJdV6/s6/lando-norris-mclaren-a10880703-b708-2.jpg",
-      "published_at": 1796493604000
-    },
-    {
       "id": "https://www.autosport.com/f1/news/mclaren-explains-pace-swing-after-abu-dhabi-gp-qualifying-deficit/10880826/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
       "title": "McLaren explains pace swing after Abu Dhabi GP qualifying deficit",
       "snippet": "McLaren's Abu Dhabi Grand Prix pole credentials may have been flattered by its practice pace, as the team finds itself with a fight on its hands to overturn Red Bull in their battle for third in Formula 1's constructors' championship.Lando Norris had gone fastest in Friday's second practice session and did likewise in FP3, but McLaren didn't find the expected progression through qualifying and ...Keep reading",
@@ -129,15 +120,6 @@
       "source_name": "Autosport",
       "image_url": "https://cdn-1.motorsport.com/images/amp/2dEoJN3Y/s6/oscar-piastri-mclaren-2.jpg",
       "published_at": 1796493563000
-    },
-    {
-      "id": "https://www.motorsport.com/f1/news/lewis-hamilton-ferrari-simulations-miles-off-every-f1-weekend/10880792/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "title": "Lewis Hamilton: Ferrari's simulations are \"miles off\" every F1 weekend",
-      "snippet": "Ferrari has little left to fight for during the final weekend of this Formula 1 season, with second place in the constructors’ championship already secured.However, the Scuderia largely looked like the fourth-fastest team during free practice at Yas Marina Circuit.While McLaren, Red Bull and Mercedes all showed flashes of pace, Ferrari never really looked like a serious contender for ...Keep reading",
-      "link": "https://www.motorsport.com/f1/news/lewis-hamilton-ferrari-simulations-miles-off-every-f1-weekend/10880792/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "source_name": "Motorsport",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/25dL5Dk0/s6/lewis-hamilton-ferrari-2.jpg",
-      "published_at": 1796490188000
     },
     {
       "id": "https://www.motorsport.com/f1/news/charles-leclerc-i-dont-have-much-optimism-that-something-will-make-me-smile-tomorrow/10880763/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
@@ -201,6 +183,24 @@
       "source_name": "Sky Sports",
       "image_url": "https://e1.365dm.com/26/12/1920x1080/skysports-lando-norris-mclaren_7424815.jpg?20261205113220",
       "published_at": 1796470200000
+    },
+    {
+      "id": "https://www.skysports.com/watch/video/13620210/abu-dhabi-gp-george-russell-takes-big-spin-in-final-practice",
+      "title": "Russell nearly hits Cadillac with big spin",
+      "snippet": "George Russell takes a big spin during final practice at the Abu Dhabi GP.",
+      "link": "https://www.skysports.com/watch/video/13620210/abu-dhabi-gp-george-russell-takes-big-spin-in-final-practice",
+      "source_name": "Sky Sports",
+      "image_url": "https://e1.365dm.com/26/12/1920x1080/skysports-abu-dhabi-f1_7424807.jpg?20261205111226",
+      "published_at": 1796468820000
+    },
+    {
+      "id": "https://www.motorsport.com/f1/news/elon-musk-hits-back-at-lewis-hamiltons-criticism-of-the-worlds-richest-people/10880607/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "title": "Elon Musk hits back at Lewis Hamilton's criticism of the world's richest people",
+      "snippet": "Tech multi-billionaire Elon Musk has branded Lewis Hamilton \"the hypocrite\" after the seven-time Formula 1 champion criticised the gap between the world's richest people and children going hungry.Hamilton made the comments in Thursday's drivers' press conference ahead of the season-ending Abu Dhabi Grand Prix, after being asked about his recent visit to the Rafah border crossing between Egypt ...Keep reading",
+      "link": "https://www.motorsport.com/f1/news/elon-musk-hits-back-at-lewis-hamiltons-criticism-of-the-worlds-richest-people/10880607/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "source_name": "Motorsport",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/2wlKajpY/s6/lewis-hamilton-ferrari-a10880607-b708-2.jpg",
+      "published_at": 1796463104000
     }
   ]
 }
