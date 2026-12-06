@@ -1,9 +1,18 @@
 {
   "metadata": {
-    "last_updated": "2026-12-06T08:02:28.871827Z",
+    "last_updated": "2026-12-06T08:32:32.989729Z",
     "total_news": 22
   },
   "news": [
+    {
+      "id": "https://www.motorsport.com/f1/news/will-max-verstappen-help-isack-hadjar-to-his-first-f1-win-beating-mclaren-is-the-main-target/10880846/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "title": "Will Max Verstappen help Isack Hadjar to his first F1 victory?",
+      "snippet": "For the first time since the 2023 Miami Grand Prix, a Red Bull driver other than Max Verstappen is on pole position. Back then, the four-time Formula 1 world champion had to come through from ninth on the grid, but passed Perez for the lead on lap 48 and went on to win.Fighting through the field in Abu Dhabi, however, is no easy task. The last 11 editions of the race at Yas Marina Circuit ...Keep reading",
+      "link": "https://www.motorsport.com/f1/news/will-max-verstappen-help-isack-hadjar-to-his-first-f1-win-beating-mclaren-is-the-main-target/10880846/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "source_name": "Motorsport",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/63QaRMg2/s6/isack-hadjar-red-bull-racing.jpg",
+      "published_at": 1796545166000
+    },
     {
       "id": "https://www.bbc.co.uk/sport/formula1/articles/c6vg2jdj55q4o?at_medium=RSS&at_campaign=rss",
       "title": "Hamilton 'ecstatic' for Hadjar after stellar Abu Dhabi pole",
@@ -192,15 +201,6 @@
       "source_name": "Sky Sports",
       "image_url": "https://e0.365dm.com/26/12/1920x1080/skysports-audi-f1_7424754.png?20261205092146",
       "published_at": 1796457600000
-    },
-    {
-      "id": "https://www.motorsport.com/f1/news/bradley-lord-flags-mercedes-urgent-abu-dhabi-mystery-after-qatar-rout-half-a-second-off/10880478/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "title": "Bradley Lord flags Mercedes Abu Dhabi mystery after Qatar success",
-      "snippet": "Six days after dominating under the Losail floodlights, Mercedes ran straight into a wall at Yas Marina.In Friday evening’s second practice for the 2026 Abu Dhabi Grand Prix, Lando Norris set the benchmark at 1m25.178s for McLaren, edging Red Bull’s Max Verstappen by 0.141 seconds. Best of the newly crowned World Champions was George Russell in third - 0.592s off Norris - while champion ...Keep reading",
-      "link": "https://www.motorsport.com/f1/news/bradley-lord-flags-mercedes-urgent-abu-dhabi-mystery-after-qatar-rout-half-a-second-off/10880478/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "source_name": "Motorsport",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/0rVPaaO0/s6/andrea-kimi-antonelli-mercedes-a10880478-b705-2.jpg",
-      "published_at": 1796424796000
     }
   ]
 }
