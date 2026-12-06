@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "last_updated": "2026-12-06T14:33:20.246042Z",
+    "last_updated": "2026-12-06T15:03:25.792864Z",
     "total_news": 22
   },
   "news": [
@@ -12,6 +12,33 @@
       "source_name": "Sky Sports",
       "image_url": "https://e2.365dm.com/26/12/1920x1080/skysports-alex-dunne-f2-champion_7425889.jpg?20261206104337",
       "published_at": 1796553000000
+    },
+    {
+      "id": "https://www.skysports.com/f1/news/12433/13620685/abu-dhabi-gp-max-verstappen-wins-thrilling-2026-formula-1-season-finale-from-oscar-piastri-and-kimi-antonelli",
+      "title": "Verstappen wins thrilling F1 season-finale in Abu Dhabi",
+      "snippet": "Max Verstappen won a thrilling season-ending Abu Dhabi Grand Prix after a penultimate lap overtake on Oscar Piastri.",
+      "link": "https://www.skysports.com/f1/news/12433/13620685/abu-dhabi-gp-max-verstappen-wins-thrilling-2026-formula-1-season-finale-from-oscar-piastri-and-kimi-antonelli",
+      "source_name": "Sky Sports",
+      "image_url": "https://e2.365dm.com/26/12/1920x1080/skysports-f1-max-verstappen_7426158.jpg?20261206145434",
+      "published_at": 1796569200000
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/formula1/articles/cwzr5054zd7xo?at_medium=RSS&at_campaign=rss",
+      "title": "Emotional Verstappen passes Piastri for thrilling win",
+      "snippet": "Red Bull's Max Verstappen drives one of his great races to win a gripping Abu Dhabi Grand Prix, passing four cars in the closing stages.",
+      "link": "https://www.bbc.co.uk/sport/formula1/articles/cwzr5054zd7xo?at_medium=RSS&at_campaign=rss",
+      "source_name": "BBC Sport",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e7f0/live/0f5a0190-f184-11f1-b8ec-f71800d56289.jpg",
+      "published_at": 1796568931000
+    },
+    {
+      "id": "https://www.motorsport.com/f1/news/five-quick-takeaways-from-abu-dhabi-gp/10880964/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "title": "Five quick takeaways from spectacular Abu Dhabi GP",
+      "snippet": "Max Verstappen sends a message to his rivals ahead of F1 2027Max Verstappen has been in unbelievable form over the second half of the 2026 Formula 1 season – and put in his best performance of the lot in the Abu Dhabi finale.A superb strategic attack by McLaren appeared to give it the upper hand against Verstappen and Red Bull, while the Dutch driver complained of a car that was ...Keep reading",
+      "link": "https://www.motorsport.com/f1/news/five-quick-takeaways-from-abu-dhabi-gp/10880964/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "source_name": "Motorsport",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/YBVjdb8Y/s6/valtteri-bottas-cadillac-racin.jpg",
+      "published_at": 1796568541000
     },
     {
       "id": "https://www.motorsport.com/f1/news/oliver-bearman-asked-to-sign-12million-richard-mille-on-a-yacht-at-abu-dhabi-gp/10880981/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
@@ -30,15 +57,6 @@
       "source_name": "Motorsport",
       "image_url": "https://cdn-1.motorsport.com/images/amp/0rVPJJW0/s6/lewis-hamilton-ferrari-a10880978-b708-2.jpg",
       "published_at": 1796564978000
-    },
-    {
-      "id": "https://www.skysports.com/f1/live-blog/12433/13620187/f1-abu-dhabi-gp-live-race-updates-results-stream-and-highlights-from-final-round-of-2026-formula-1-season-at-yas-marina-circuit",
-      "title": "Abu Dhabi GP: Verstappen wins thrilling season-finale LIVE!",
-      "snippet": "",
-      "link": "https://www.skysports.com/f1/live-blog/12433/13620187/f1-abu-dhabi-gp-live-race-updates-results-stream-and-highlights-from-final-round-of-2026-formula-1-season-at-yas-marina-circuit",
-      "source_name": "Sky Sports",
-      "image_url": "https://e0.365dm.com/26/12/1920x1080/skysports-f1-max-verstappen_7426125.jpg?20261206143026",
-      "published_at": 1796556300000
     },
     {
       "id": "https://www.motorsport.com/f1/news/mclaren-details-gianpiero-lambiases-future-f1-role-and-agreement-with-red-bull/10880922/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
@@ -183,24 +201,6 @@
       "source_name": "Sky Sports",
       "image_url": "https://e0.365dm.com/26/12/1920x1080/skysports-alex-dunne-f2-alpine_7425386.jpg?20261205172057",
       "published_at": 1796476200000
-    },
-    {
-      "id": "https://www.motorsport.com/f1/news/f1-abu-dhabi-gp-fp3-report/10880637/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "title": "F1 Abu Dhabi GP: Lando Norris leads spinning George Russell in FP3",
-      "snippet": "Lando Norris has laid down a marker ahead of Formula 1 qualifying at Abu Dhabi's Yas Marina Circuit.The McLaren driver lapped more than a tenth and a half faster than George Russell in Free Practice 3, while Max Verstappen struggled primarily with understeer in fourth place.After Friday's practice sessions in which McLaren and Red Bull had led the way, teams had one more hour to work on ...Keep reading",
-      "link": "https://www.motorsport.com/f1/news/f1-abu-dhabi-gp-fp3-report/10880637/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "source_name": "Motorsport",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/YXyK74j6/s6/lando-norris-mclaren-2.jpg",
-      "published_at": 1796470919000
-    },
-    {
-      "id": "https://www.skysports.com/f1/news/12433/13620178/abu-dhabi-gp-lando-norris-stays-fastest-in-final-practice-but-mercedes-back-in-mix-despite-george-russell-spin",
-      "title": "Norris fastest again for McLaren from Russell with Verstappen frustrated",
-      "snippet": "Lando Norris gave McLaren a further boost on a weekend they are attempting to beat Red Bull to third place in the Constructors' Championship by setting the pace in third practice ahead of the final qualifying session of the season at the Abu Dhabi Grand Prix.",
-      "link": "https://www.skysports.com/f1/news/12433/13620178/abu-dhabi-gp-lando-norris-stays-fastest-in-final-practice-but-mercedes-back-in-mix-despite-george-russell-spin",
-      "source_name": "Sky Sports",
-      "image_url": "https://e1.365dm.com/26/12/1920x1080/skysports-lando-norris-mclaren_7424815.jpg?20261205113220",
-      "published_at": 1796470200000
     }
   ]
 }
