@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "last_updated": "2026-12-07T13:01:18.956601Z",
+    "last_updated": "2026-12-07T13:30:54.583947Z",
     "session_key": 11436,
     "year": 2026
   },
@@ -37,8 +37,8 @@
       "full_name": "George RUSSELL",
       "name_acronym": "RUS",
       "team_name": "Mercedes",
-      "points": 292.0,
-      "last_points_gained": 10.0,
+      "points": 294.0,
+      "last_points_gained": 12.0,
       "position_change": 0,
       "country_code": "gb",
       "is_inactive": false,
@@ -50,8 +50,8 @@
       "full_name": "Lando NORRIS",
       "name_acronym": "NOR",
       "team_name": "McLaren",
-      "points": 286.0,
-      "last_points_gained": 12.0,
+      "points": 284.0,
+      "last_points_gained": 10.0,
       "position_change": 1,
       "country_code": "gb",
       "is_inactive": false,
@@ -335,8 +335,8 @@
     {
       "position": 1,
       "team_name": "Mercedes",
-      "points": 734.0,
-      "last_points_gained": 25.0,
+      "points": 736.0,
+      "last_points_gained": 27.0,
       "position_change": 0
     },
     {
@@ -348,17 +348,17 @@
     },
     {
       "position": 3,
-      "team_name": "McLaren",
-      "points": 486.0,
-      "last_points_gained": 30.0,
-      "position_change": 1
-    },
-    {
-      "position": 4,
       "team_name": "Red Bull Racing",
       "points": 485.0,
       "last_points_gained": 29.0,
-      "position_change": -1
+      "position_change": 0
+    },
+    {
+      "position": 4,
+      "team_name": "McLaren",
+      "points": 484.0,
+      "last_points_gained": 28.0,
+      "position_change": 0
     },
     {
       "position": 5,
