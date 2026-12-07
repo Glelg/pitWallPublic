@@ -1,9 +1,27 @@
 {
   "metadata": {
-    "last_updated": "2026-12-07T12:02:35.566155Z",
+    "last_updated": "2026-12-07T12:32:41.323647Z",
     "total_news": 22
   },
   "news": [
+    {
+      "id": "https://www.motorsport.com/f1/news/zak-brown-releases-statement-after-late-lando-norris-penalty-cost-mclaren-p3-in-championship/10881279/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "title": "Zak Brown releases statement after late Lando Norris penalty cost McLaren P3 in championship",
+      "snippet": "McLaren Racing CEO Zak Brown has released a statement following Lando Norris's Abu Dhabi Grand Prix penalty, which dropped the Woking outfit to fourth in the Formula 1 constructors' championship.Norris crossed the line fourth after a late scrap with Mercedes' George Russell, but left the track at Turn 6 while defending. The stewards accepted that he had done so to avoid a collision, and noted ...Keep reading",
+      "link": "https://www.motorsport.com/f1/news/zak-brown-releases-statement-after-late-lando-norris-penalty-cost-mclaren-p3-in-championship/10881279/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "source_name": "Motorsport",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/6x7LrQ8Y/s6/zak-brown-mclaren-a10881279-b706-2.jpg",
+      "published_at": 1796646334000
+    },
+    {
+      "id": "https://www.motorsport.com/f1/news/max-verstappen-im-not-touching-this-car-ever-again-maybe-only-to-clean-it/10881211/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "title": "Max Verstappen: \"I'm not touching this car ever again, maybe only to clean it\"",
+      "snippet": "The Abu Dhabi Grand Prix brought an eventful Formula 1 season to a close. It was a season that began in Bahrain, where several drivers were highly critical of the new technical regulations and Max Verstappen even described the engine formula as \"Formula E on steroids\".Following the 'refinements' introduced by the FIA ahead of the Miami Grand Prix, the racing at least appears to have become ...Keep reading",
+      "link": "https://www.motorsport.com/f1/news/max-verstappen-im-not-touching-this-car-ever-again-maybe-only-to-clean-it/10881211/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "source_name": "Motorsport",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/YBVjdjBY/s6/max-verstappen-red-bull-racing.jpg",
+      "published_at": 1796646120000
+    },
     {
       "id": "https://www.bbc.co.uk/sport/formula1/articles/cwvg23rdemr1o?at_medium=RSS&at_campaign=rss",
       "title": "Ex-team principal Krack to leave Aston Martin",
@@ -75,15 +93,6 @@
       "source_name": "Sky Sports",
       "image_url": "https://e2.365dm.com/26/12/1920x1080/skysports-motorsport-f1_7426298.jpg?20261206160810",
       "published_at": 1796623200000
-    },
-    {
-      "id": "https://www.autosport.com/f1/news/mclaren-considering-right-of-review-request-after-disappointing-lando-norris-penalty/10881140/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "title": "McLaren considering right of review request after Norris penalty",
-      "snippet": "Despite Max Verstappen’s impressive victory in Abu Dhabi, McLaren appeared to have done just enough to secure third place in the Formula 1 constructors’ championship.Lando Norris’ fourth place, together with Oscar Piastri’s third consecutive podium, was enough to keep McLaren one point ahead of Red Bull, but the outgoing world champion was demoted one position after the race. Norris ...Keep reading",
-      "link": "https://www.autosport.com/f1/news/mclaren-considering-right-of-review-request-after-disappointing-lando-norris-penalty/10881140/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "source_name": "Autosport",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/68Vw1AB2/s6/lando-norris-mclaren-2.jpg",
-      "published_at": 1796589404000
     },
     {
       "id": "https://www.motorsport.com/f1/news/winners-and-losers-from-f1s-absorbing-abu-dhabi-season-finale/10881123/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
@@ -192,15 +201,6 @@
       "source_name": "Motorsport",
       "image_url": "https://cdn-1.motorsport.com/images/amp/Y9lNO172/s6/oscar-piastri-mclaren-a10881029-b706-2.jpg",
       "published_at": 1796572334000
-    },
-    {
-      "id": "https://www.autosport.com/f1/news/norris-investigation-threatens-mclarens-third-place-in-f1-constructors-championship/10881017/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "title": "Norris investigation threatens McLaren's third place in F1 constructors' championship",
-      "snippet": "Despite Max Verstappen’s victory, McLaren provisionally holds third place in the Formula 1 constructors’ championship. That is thanks to a last-lap move by Lando Norris, who managed to repass George Russell to secure fourth place in the Abu Dhabi Grand Prix.Together with Oscar Piastri’s second place, it was enough to keep McLaren one point ahead of Red Bull, but immediately after the ...Keep reading",
-      "link": "https://www.autosport.com/f1/news/norris-investigation-threatens-mclarens-third-place-in-f1-constructors-championship/10881017/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "source_name": "Autosport",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/0arEJDy2/s6/lando-norris-mclaren-2.jpg",
-      "published_at": 1796569659000
     }
   ]
 }
