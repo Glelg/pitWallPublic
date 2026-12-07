@@ -1,9 +1,27 @@
 {
   "metadata": {
-    "last_updated": "2026-12-07T11:02:26.342544Z",
+    "last_updated": "2026-12-07T11:32:36.768375Z",
     "total_news": 22
   },
   "news": [
+    {
+      "id": "https://www.bbc.co.uk/sport/formula1/videos/cwjd78rl39dro?at_medium=RSS&at_campaign=rss",
+      "title": "Ferrari need 'reset' following 'anonymous' end to season",
+      "snippet": "Chequered Flag's Rosanna Tennant, Harry Benjamin and Alice Powell feel following an \"anonymous\" second half of the F1 season that Ferrari need a \"reset\" if they are to achieve greater things in 2027.",
+      "link": "https://www.bbc.co.uk/sport/formula1/videos/cwjd78rl39dro?at_medium=RSS&at_campaign=rss",
+      "source_name": "BBC Sport",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8a2f/live/72d0fe80-f22f-11f1-a094-5fdc692f3e33.jpg",
+      "published_at": 1796642021000
+    },
+    {
+      "id": "https://www.motorsport.com/f1/news/why-carlos-sainz-cant-believe-rivals-are-skipping-abu-dhabi-f1-tyre-test/10881183/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "title": "Why Carlos Sainz can't believe rivals are skipping Abu Dhabi F1 tyre test",
+      "snippet": "Williams driver Carlos Sainz say he was surprised to learn to so many of Williams' midfield rivals are sitting out Tuesday's Pirelli tyre test in Abu Dhabi.As is customary, F1's 11 teams are running two cars on Tuesday at the Yas Marina Circuit. Alongside a young driver test, teams will also run one car intended for regular drivers to sample the majority of Pirelli's range of new tyre ...Keep reading",
+      "link": "https://www.motorsport.com/f1/news/why-carlos-sainz-cant-believe-rivals-are-skipping-abu-dhabi-f1-tyre-test/10881183/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "source_name": "Motorsport",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/2dEoJ4wY/s6/carlos-sainz-williams-sergio-p.jpg",
+      "published_at": 1796641266000
+    },
     {
       "id": "https://www.motorsport.com/f1/news/max-verstappen-hailed-after-very-emotional-abu-dhabi-win-lump-in-my-throat/10881224/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
       "title": "Max Verstappen hailed after \"very emotional\" Abu Dhabi win: \"Lump in my throat\"",
@@ -28,7 +46,7 @@
       "snippet": "No clear winner has yet emerged in the private battle between Lewis Hamilton and Charles Leclerc at Ferrari. Can they work together in the interests of the team?",
       "link": "https://www.bbc.co.uk/sport/formula1/articles/c3wy0kenqk87o?at_medium=RSS&at_campaign=rss",
       "source_name": "BBC Sport",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/25d0/live/54dd2830-f19f-11f1-b840-d5fc1d3f36fd.jpg",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/611e/live/8faa0680-f231-11f1-9cef-c73695e27e64.jpg",
       "published_at": 1796637624000
     },
     {
@@ -183,24 +201,6 @@
       "source_name": "Motorsport",
       "image_url": "https://cdn-1.motorsport.com/images/amp/YBVjdb8Y/s6/valtteri-bottas-cadillac-racin.jpg",
       "published_at": 1796568541000
-    },
-    {
-      "id": "https://www.skysports.com/watch/video/13620803/abu-dhabi-grand-prix-race-highlights",
-      "title": "Abu Dhabi Grand Prix - Race highlights",
-      "snippet": "Highlights from the 2026 Abu Dhabi Grand Prix.",
-      "link": "https://www.skysports.com/watch/video/13620803/abu-dhabi-grand-prix-race-highlights",
-      "source_name": "Sky Sports",
-      "image_url": "https://e2.365dm.com/26/12/1920x1080/skysports-motorsport-f1_7426157.jpg?20261206145115",
-      "published_at": 1796568540000
-    },
-    {
-      "id": "https://www.motorsport.com/f1/news/oliver-bearman-asked-to-sign-12million-richard-mille-on-a-yacht-at-abu-dhabi-gp/10880981/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "title": "Oliver Bearman asked to sign $1.2million Richard Mille on a yacht at Abu Dhabi GP",
-      "snippet": "Most F1 drivers are used to signing caps, programmes and the odd model car. Oliver Bearman was asked to sign a watch that cost more than most houses.A clip posted on Instagram by the account tothnotes shows the Haas driver, in a cream T-shirt, marker pen in hand, signing a white-cased Richard Mille held out by a guest aboard a yacht during the Abu Dhabi Grand Prix weekend. The video had more ...Keep reading",
-      "link": "https://www.motorsport.com/f1/news/oliver-bearman-asked-to-sign-12million-richard-mille-on-a-yacht-at-abu-dhabi-gp/10880981/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "source_name": "Motorsport",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/2Qed1mP2/s6/oliver-bearman-haas-f1-team-a10880981-b708-2.jpg",
-      "published_at": 1796566154000
     }
   ]
 }
