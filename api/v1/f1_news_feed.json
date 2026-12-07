@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "last_updated": "2026-12-07T13:32:20.409396Z",
+    "last_updated": "2026-12-07T14:02:33.145671Z",
     "total_news": 22
   },
   "news": [
@@ -12,6 +12,15 @@
       "source_name": "Motorsport",
       "image_url": "https://cdn-1.motorsport.com/images/amp/6x7LrQ8Y/s6/zak-brown-mclaren-a10881279-b706-2.jpg",
       "published_at": 1796646334000
+    },
+    {
+      "id": "https://www.skysports.com/f1/news/12433/13621156/mclaren-weighing-up-right-of-review-challenge-after-lando-norris-abu-dhabi-gp-penalty-cost-third-in-constructors-championship",
+      "title": "McLaren weighing up possible penalty challenge after losing third to Red Bull",
+      "snippet": "McLaren have said they are considering the possibility of launching a right of review challenge against the decision to award Lando Norris a post-race penalty in the Abu Dhabi Grand Prix which cost them third place to Red Bull in F1's Constructors' Championship.",
+      "link": "https://www.skysports.com/f1/news/12433/13621156/mclaren-weighing-up-right-of-review-challenge-after-lando-norris-abu-dhabi-gp-penalty-cost-third-in-constructors-championship",
+      "source_name": "Sky Sports",
+      "image_url": "https://e2.365dm.com/26/12/1920x1080/skysports-mclaren-lando-norris_7427005.jpg?20261207120458",
+      "published_at": 1796643420000
     },
     {
       "id": "https://www.motorsport.com/f1/news/max-verstappen-im-not-touching-this-car-ever-again-maybe-only-to-clean-it/10881211/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
@@ -57,15 +66,6 @@
       "source_name": "Motorsport",
       "image_url": "https://cdn-1.motorsport.com/images/amp/6AlvNmwY/s6/max-verstappen-red-bull-racing-a10881224-b707-2.jpg",
       "published_at": 1796640782000
-    },
-    {
-      "id": "https://www.motorsport.com/f1/news/red-bull-and-mclaren-have-a-plan-for-gianpiero-lambiase-switch/10881189/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "title": "Red Bull and McLaren \"have a plan\" for Gianpiero Lambiase switch",
-      "snippet": "McLaren CEO Zak Brown says he and Red Bull have agreed a provisional plan for the transfer of Max Verstappen's now-former race engineer Gianpiero Liambiase, who will join McLaren as chief racing officer.In April, McLaren first announced the move for Lambiase at the end of his current Red Bull contract. The British engineer, who was also Red Bull's head of racing, is free to move to McLaren in ...Keep reading",
-      "link": "https://www.motorsport.com/f1/news/red-bull-and-mclaren-have-a-plan-for-gianpiero-lambiase-switch/10881189/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "source_name": "Motorsport",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/YW781gKY/s6/max-verstappen-and-gianpiero-l.jpg",
-      "published_at": 1796637945000
     },
     {
       "id": "https://www.bbc.co.uk/sport/formula1/articles/c3wy0kenqk87o?at_medium=RSS&at_campaign=rss",
