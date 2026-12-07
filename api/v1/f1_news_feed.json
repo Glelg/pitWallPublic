@@ -1,9 +1,18 @@
 {
   "metadata": {
-    "last_updated": "2026-12-07T16:02:41.621018Z",
+    "last_updated": "2026-12-07T16:32:36.152537Z",
     "total_news": 22
   },
   "news": [
+    {
+      "id": "https://www.motorsport.com/f1/news/rosberg-names-f1s-biggest-2026-regulation-winners-and-losers-and-warns-mercedes-development-rate-is/10879857/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "title": "Nico Rosberg names F1’s biggest 2026 regulation winners and losers",
+      "snippet": "Formula 1’s 2026 technical overhaul did not merely shuffle the constructors’ pecking order - it reshaped which elite drivers thrive.On the Sky Sports F1 Show, Nico Rosberg identified the clear winners and losers of the new rules and issued a blunt 2027 warning to Mercedes. Asked why Lewis Hamilton revived his form in 2026 after previously appearing dulled by age over a single lap ...Keep reading",
+      "link": "https://www.motorsport.com/f1/news/rosberg-names-f1s-biggest-2026-regulation-winners-and-losers-and-warns-mercedes-development-rate-is/10879857/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "source_name": "Motorsport",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/YBVjRgJY/s6/george-russell-mercedes-andrea-a10879857-b708-3.jpg",
+      "published_at": 1796660754000
+    },
     {
       "id": "https://www.motorsport.com/f1/news/zak-brown-releases-statement-after-late-lando-norris-penalty-cost-mclaren-p3-in-championship/10881279/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
       "title": "Zak Brown releases statement after late Lando Norris penalty cost McLaren P3 in championship",
@@ -21,6 +30,15 @@
       "source_name": "Sky Sports",
       "image_url": "https://e2.365dm.com/26/12/1920x1080/skysports-mclaren-lando-norris_7427005.jpg?20261207120458",
       "published_at": 1796643420000
+    },
+    {
+      "id": "https://www.motorsport.com/f1/news/lewis-hamilton-and-charles-leclerc-praised-for-serene-end-to-tumultuous-run-of-f1-races/10881336/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "title": "Lewis Hamilton and Charles Leclerc praised for 'serene end to tumultuous' run of F1 races",
+      "snippet": "Former IndyCar Series driver and F1 TV pundit James Hinchcliffe applauded Lewis Hamilton and Charles Leclerc for ending their 2026 Formula 1 campaign on the right note after weeks of friction inside Ferrari.Hamilton and Leclerc finished sixth and seventh at the Abu Dhabi Grand Prix. The pair swapped places on the pitwall's instruction after a virtual safety car, with the Maranello outfit ...Keep reading",
+      "link": "https://www.motorsport.com/f1/news/lewis-hamilton-and-charles-leclerc-praised-for-serene-end-to-tumultuous-run-of-f1-races/10881336/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "source_name": "Motorsport",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/2Qedx9O2/s6/charles-leclerc-ferrari-lewis-a10881336-b704-2.jpg",
+      "published_at": 1796660070000
     },
     {
       "id": "https://www.motorsport.com/f1/news/fernando-alonso-aston-martins-f1-car-was-borderline-unsafe-in-2026/10881276/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
@@ -176,15 +194,6 @@
       "published_at": 1796601198000
     },
     {
-      "id": "https://www.motorsport.com/f1/news/leclerc-relieved-to-end-2026-cleanly-with-hamilton-otherwise-it-would-have-been-a-pain-to-go-into-t/10881078/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "title": "Charles Leclerc relieved to end 2026 cleanly with Lewis Hamilton: \"Would have been a pain\"",
-      "snippet": "After an autumn defined by frayed tempers and carbon fibre clashes, Ferrari closed out 2026 on far calmer terms.Lewis Hamilton and Charles Leclerc crossed the line sixth and seventh at Sunday’s Abu Dhabi Grand Prix - separated by 1.248 seconds and 15.802s adrift of race winner Max Verstappen - swapping positions cleanly without a hint of the fireworks that overshadowed their recent ...Keep reading",
-      "link": "https://www.motorsport.com/f1/news/leclerc-relieved-to-end-2026-cleanly-with-hamilton-otherwise-it-would-have-been-a-pain-to-go-into-t/10881078/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "source_name": "Motorsport",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/0R7BOyO2/s6/charles-leclerc-ferrari-a10881078-b704-2.jpg",
-      "published_at": 1796588132000
-    },
-    {
       "id": "https://www.bbc.co.uk/sport/formula1/articles/cm0qj9d40377o?at_medium=RSS&at_campaign=rss",
       "title": "Emotions overwhelm Verstappen as he makes major statement with one of his great drives",
       "snippet": "This was Kimi Antonelli's year in F1 but it ended with Max Verstappen reminding everyone of his status as the pre-eminent driver of his generation.",
@@ -192,15 +201,6 @@
       "source_name": "BBC Sport",
       "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ec5e/live/11c718e0-f1a3-11f1-b840-d5fc1d3f36fd.jpg",
       "published_at": 1796585262000
-    },
-    {
-      "id": "https://www.bbc.co.uk/sounds/play/p0prtt8b?at_medium=RSS&at_campaign=rss",
-      "title": "F1: Chequered Flag",
-      "snippet": "Verstappen wins the season finale as a Norris penalty costs McLaren in the standings.",
-      "link": "https://www.bbc.co.uk/sounds/play/p0prtt8b?at_medium=RSS&at_campaign=rss",
-      "source_name": "BBC Sport",
-      "image_url": "https://ichef.bbci.co.uk/images/ic/240x135/p0n5q1dv.jpg",
-      "published_at": 1796584980000
     }
   ]
 }
