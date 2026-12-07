@@ -1,9 +1,27 @@
 {
   "metadata": {
-    "last_updated": "2026-12-07T09:32:29.955216Z",
+    "last_updated": "2026-12-07T10:02:25.223425Z",
     "total_news": 22
   },
   "news": [
+    {
+      "id": "https://www.bbc.co.uk/sport/formula1/articles/c3wy0kenqk87o?at_medium=RSS&at_campaign=rss",
+      "title": "What next in intense battle for supremacy at Ferrari?",
+      "snippet": "No clear winner has yet emerged in the private battle between Lewis Hamilton and Charles Leclerc at Ferrari. Can they work together in the interests of the team?",
+      "link": "https://www.bbc.co.uk/sport/formula1/articles/c3wy0kenqk87o?at_medium=RSS&at_campaign=rss",
+      "source_name": "BBC Sport",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/25d0/live/54dd2830-f19f-11f1-b840-d5fc1d3f36fd.jpg",
+      "published_at": 1796637624000
+    },
+    {
+      "id": "https://www.motorsport.com/f1/news/who-slept-worst-last-night-lawrence-stroll/10881206/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "title": "Who slept worst last night: Lawrence Stroll",
+      "snippet": "2026 was the sixth season for the modern-day Aston Martin Formula 1 team – and, with just seven championship points, all scored by Fernando Alonso, its least successful yet. Had it not been for newcomers Cadillac, the team formerly known as Force India and Racing Point would have finished bottom of the constructors' championship, scoring less than half as many points as a Williams team that ...Keep reading",
+      "link": "https://www.motorsport.com/f1/news/who-slept-worst-last-night-lawrence-stroll/10881206/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "source_name": "Motorsport",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/YBVjdWBY/s6/lawrence-stroll.jpg",
+      "published_at": 1796636708000
+    },
     {
       "id": "https://www.autosport.com/f1/news/red-bull-and-mclaren-have-a-plan-for-gianpiero-lambiase-switch/10881197/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
       "title": "Red Bull and McLaren \"have a plan\" for Lambiase switch",
@@ -183,24 +201,6 @@
       "source_name": "Motorsport",
       "image_url": "https://cdn-1.motorsport.com/images/amp/2Qed1mP2/s6/oliver-bearman-haas-f1-team-a10880981-b708-2.jpg",
       "published_at": 1796566154000
-    },
-    {
-      "id": "https://www.motorsport.com/f1/news/lewis-hamilton-reads-out-his-spotify-wrapped-but-ferrari-keeps-his-top-artist-secret/10880978/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "title": "Lewis Hamilton reads out his Spotify Wrapped – but Ferrari keeps his top artist secret",
-      "snippet": "Lewis Hamilton has shared his 2026 Spotify Wrapped in a Ferrari social media video, though the team cut away before he could name his two most-played artists.Scuderia Ferrari posted the clip on Instagram on Thursday, ahead of the Abu Dhabi Grand Prix, with the caption \"Top artist is top secret business though\". By Friday evening it had passed 302,000 likes.Filmed in the team's hospitality ...Keep reading",
-      "link": "https://www.motorsport.com/f1/news/lewis-hamilton-reads-out-his-spotify-wrapped-but-ferrari-keeps-his-top-artist-secret/10880978/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "source_name": "Motorsport",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/0rVPJJW0/s6/lewis-hamilton-ferrari-a10880978-b708-2.jpg",
-      "published_at": 1796564978000
-    },
-    {
-      "id": "https://www.autosport.com/f1/news/abu-dhabi-gp-lands-10-year-contract-extension-with-f1-until-2040/10880913/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "title": "Abu Dhabi GP lands 10-year contract extension with F1 until 2040",
-      "snippet": "Formula 1 chiefs and promoters of the Abu Dhabi Grand Prix have agreed a 10-year contract extension that will see the Yas Marina Circuit host the series' season finale until 2040.Abu Dhabi first joined the calendar in 2009 as the series' second race in the Middle East, hosting the season finale every year since 2014 with a twilight race around Yas Island.With its last contract dating back ...Keep reading",
-      "link": "https://www.autosport.com/f1/news/abu-dhabi-gp-lands-10-year-contract-extension-with-f1-until-2040/10880913/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "source_name": "Autosport",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/25dL5rQ0/s6/charles-leclerc-ferrari-2.jpg",
-      "published_at": 1796552257000
     }
   ]
 }
