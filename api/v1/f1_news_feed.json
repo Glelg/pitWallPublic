@@ -1,9 +1,18 @@
 {
   "metadata": {
-    "last_updated": "2026-12-07T06:02:27.908927Z",
+    "last_updated": "2026-12-07T06:32:25.247078Z",
     "total_news": 22
   },
   "news": [
+    {
+      "id": "https://www.skysports.com/watch/video/13572849/formula-one-story-of-the-2026-season",
+      "title": "The F1 season is over! Rewatch the defining moments of the 2026 season",
+      "snippet": "With the Formula One season having come to an end, we look back at how Mercedes driver Kimi Antonelli dominated to become the youngest ever world champion.",
+      "link": "https://www.skysports.com/watch/video/13572849/formula-one-story-of-the-2026-season",
+      "source_name": "Sky Sports",
+      "image_url": "https://e2.365dm.com/26/12/1920x1080/skysports-motorsport-f1_7426298.jpg?20261206160810",
+      "published_at": 1796623200000
+    },
     {
       "id": "https://www.autosport.com/f1/news/mclaren-considering-right-of-review-request-after-disappointing-lando-norris-penalty/10881140/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
       "title": "McLaren considering right of review request after \"disappointing\" Lando Norris penalty",
@@ -192,15 +201,6 @@
       "source_name": "Autosport",
       "image_url": "https://cdn-1.motorsport.com/images/amp/25dL5rQ0/s6/charles-leclerc-ferrari-2.jpg",
       "published_at": 1796552257000
-    },
-    {
-      "id": "https://www.autosport.com/f1/news/brown-voices-stinging-criticism-of-cadillac-f1-owner-twg-isnt-great-for-the-sport/10880887/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "title": "Brown voices stinging criticism of Cadillac F1 owner: \"TWG isn't great for the sport\"",
-      "snippet": "TWG Global's rumoured stale of a stake in the Cadillac F1 Team is continuing to ruffle feathers in the paddock.One week after Mercedes team boss Toto Wolff criticised the ownership for being \"all show, no substance\", a stance which he has subsequently nuanced, his McLaren colleague Zak Brown launched a broadside volley against the team's owners at the Abu Dhabi Grand Prix.Brown has been ...Keep reading",
-      "link": "https://www.autosport.com/f1/news/brown-voices-stinging-criticism-of-cadillac-f1-owner-twg-isnt-great-for-the-sport/10880887/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "source_name": "Autosport",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/24QeoZXY/s6/lando-norris-mclaren-valtteri--2.jpg",
-      "published_at": 1796547488000
     }
   ]
 }
