@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "last_updated": "2026-12-06T23:32:29.767455Z",
+    "last_updated": "2026-12-07T00:02:35.766397Z",
     "total_news": 22
   },
   "news": [
@@ -30,6 +30,15 @@
       "source_name": "Motorsport",
       "image_url": "https://cdn-1.motorsport.com/images/amp/YMXbjyn2/s6/isack-hadjar-red-bull-racing.jpg",
       "published_at": 1796576194000
+    },
+    {
+      "id": "https://www.motorsport.com/f1/news/zak-brown-slams-rumored-cadillac-stake-flip-and-floats-f1-entry-rule-changes/10881061/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "title": "Zak Brown slams rumoured Cadillac stake flip and floats F1 entry rule changes",
+      "snippet": "Formula 1’s 11th team has barely completed its pointless debut campaign, yet the paddock is already debating how to fortify the championship’s entry rules.Speaking on Sunday morning at the 2026 Abu Dhabi Grand Prix, McLaren Racing CEO Zak Brown joined Mercedes counterpart Toto Wolff in criticising persistent reports that TWG Global - estimated to hold a 67% stake in Cadillac F1 alongside ...Keep reading",
+      "link": "https://www.motorsport.com/f1/news/zak-brown-slams-rumored-cadillac-stake-flip-and-floats-f1-entry-rule-changes/10881061/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "source_name": "Motorsport",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/6x7LrQ8Y/s6/zak-brown-mclaren-a10881061-b706-2.jpg",
+      "published_at": 1796601198000
     },
     {
       "id": "https://www.motorsport.com/f1/news/leclerc-relieved-to-end-2026-cleanly-with-hamilton-otherwise-it-would-have-been-a-pain-to-go-into-t/10881078/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
@@ -185,22 +194,13 @@
       "published_at": 1796552257000
     },
     {
-      "id": "https://www.motorsport.com/f1/news/zak-brown-voices-stinging-criticism-of-cadillac-f1-owner-twg-isnt-great-for-the-sport/10880882/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "title": "Zak Brown voices stinging criticism of Cadillac F1 owner: \"TWG isn't great for the sport\"",
-      "snippet": "TWG Global's rumoured stale of a stake in the Cadillac Formula 1 team is continuing to ruffle feathers in the paddock.One week after Mercedes team boss Toto Wolff criticised the ownership for being \"all show, no substance\", a stance which he has subsequently nuanced, his McLaren colleague Zak Brown launched a broadside volley against the team's owners at the Abu Dhabi Grand Prix.Brown has ...Keep reading",
-      "link": "https://www.motorsport.com/f1/news/zak-brown-voices-stinging-criticism-of-cadillac-f1-owner-twg-isnt-great-for-the-sport/10880882/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "source_name": "Motorsport",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/6x7LrQ8Y/s6/zak-brown-mclaren.jpg",
-      "published_at": 1796547492000
-    },
-    {
-      "id": "https://www.motorsport.com/f1/news/how-isack-hadjar-raised-his-game-in-f1-watching-the-other-guys-drive-made-me-hungry/10880849/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "title": "How Isack Hadjar raised his game in F1: 'Watching the other guys drive made me hungry'",
-      "snippet": "Isack Hadjar has been able to look back on a successful first year at Red Bull for weeks – or even months – now, but in the Abu Dhabi media pen, he has often made it clear that in his own view, something is still missing: his first Formula 1 victory.For a long time, the Frenchman thought Las Vegas would offer the best opportunity, particularly because the layout along the Strip suited Red ...Keep reading",
-      "link": "https://www.motorsport.com/f1/news/how-isack-hadjar-raised-his-game-in-f1-watching-the-other-guys-drive-made-me-hungry/10880849/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "source_name": "Motorsport",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/0rVPJOq0/s6/isack-hadjar-red-bull-racing-2.jpg",
-      "published_at": 1796546576000
+      "id": "https://www.autosport.com/f1/news/brown-voices-stinging-criticism-of-cadillac-f1-owner-twg-isnt-great-for-the-sport/10880887/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "title": "Brown voices stinging criticism of Cadillac F1 owner: \"TWG isn't great for the sport\"",
+      "snippet": "TWG Global's rumoured stale of a stake in the Cadillac F1 Team is continuing to ruffle feathers in the paddock.One week after Mercedes team boss Toto Wolff criticised the ownership for being \"all show, no substance\", a stance which he has subsequently nuanced, his McLaren colleague Zak Brown launched a broadside volley against the team's owners at the Abu Dhabi Grand Prix.Brown has been ...Keep reading",
+      "link": "https://www.autosport.com/f1/news/brown-voices-stinging-criticism-of-cadillac-f1-owner-twg-isnt-great-for-the-sport/10880887/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "source_name": "Autosport",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/24QeoZXY/s6/lando-norris-mclaren-valtteri--2.jpg",
+      "published_at": 1796547488000
     }
   ]
 }
