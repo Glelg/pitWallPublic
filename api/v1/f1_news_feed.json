@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "last_updated": "2026-12-07T14:32:28.437656Z",
+    "last_updated": "2026-12-07T15:02:39.977922Z",
     "total_news": 22
   },
   "news": [
@@ -21,6 +21,15 @@
       "source_name": "Sky Sports",
       "image_url": "https://e2.365dm.com/26/12/1920x1080/skysports-mclaren-lando-norris_7427005.jpg?20261207120458",
       "published_at": 1796643420000
+    },
+    {
+      "id": "https://www.motorsport.com/f1/news/ill-disconnect-the-radio-what-was-behind-charles-leclercs-team-order-frustration/10881239/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "title": "\"I'll disconnect the radio\" - What was behind Charles Leclerc's Ferrari team order frustration",
+      "snippet": "For Lewis Hamilton, Ferrari's team tactics at the Abu Dhabi Grand Prix where he ultimately came out on top to finish 1.2 seconds ahead of Charles Leclerc in sixth, were \"a good experiment from the team's perspective\". Leclerc also insisted after the race that the position swaps between the two drivers were \"nothing special\". But the team radio told a rather different story.The \"experiment\" ...Keep reading",
+      "link": "https://www.motorsport.com/f1/news/ill-disconnect-the-radio-what-was-behind-charles-leclercs-team-order-frustration/10881239/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "source_name": "Motorsport",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/63QaROg2/s6/charles-leclerc-ferrari.jpg",
+      "published_at": 1796653879000
     },
     {
       "id": "https://www.motorsport.com/f1/news/jolyon-palmer-calls-for-change-to-f1-stewarding-following-lando-norris-investigation/10881303/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
@@ -192,15 +201,6 @@
       "source_name": "BBC Sport",
       "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/16df/live/302110f0-eff7-11f1-94e8-f5fc2bd6120d.jpg",
       "published_at": 1796576282000
-    },
-    {
-      "id": "https://www.skysports.com/f1/news/12433/13620686/max-verstappen-reveals-final-lap-tears-after-dedicating-abu-dhabi-gp-victory-to-late-uncle-and-family",
-      "title": "Verstappen reveals final-lap tears having promised family win after uncle's death",
-      "snippet": "Max Verstappen says he was unable to hold back tears during the final lap of his Abu Dhabi Grand Prix victory, having \"promised\" his family he would win the race for them following his uncle's death.",
-      "link": "https://www.skysports.com/f1/news/12433/13620686/max-verstappen-reveals-final-lap-tears-after-dedicating-abu-dhabi-gp-victory-to-late-uncle-and-family",
-      "source_name": "Sky Sports",
-      "image_url": "https://e2.365dm.com/26/12/1920x1080/skysports-max-verstappen-red-bull_7426329.jpg?20261206164001",
-      "published_at": 1796575200000
     }
   ]
 }
