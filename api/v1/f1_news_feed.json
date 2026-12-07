@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "last_updated": "2026-12-07T14:02:33.145671Z",
+    "last_updated": "2026-12-07T14:32:28.437656Z",
     "total_news": 22
   },
   "news": [
@@ -15,7 +15,7 @@
     },
     {
       "id": "https://www.skysports.com/f1/news/12433/13621156/mclaren-weighing-up-right-of-review-challenge-after-lando-norris-abu-dhabi-gp-penalty-cost-third-in-constructors-championship",
-      "title": "McLaren weighing up possible penalty challenge after losing third to Red Bull",
+      "title": "McLaren weighing up possible penalty challenge",
       "snippet": "McLaren have said they are considering the possibility of launching a right of review challenge against the decision to award Lando Norris a post-race penalty in the Abu Dhabi Grand Prix which cost them third place to Red Bull in F1's Constructors' Championship.",
       "link": "https://www.skysports.com/f1/news/12433/13621156/mclaren-weighing-up-right-of-review-challenge-after-lando-norris-abu-dhabi-gp-penalty-cost-third-in-constructors-championship",
       "source_name": "Sky Sports",
@@ -23,13 +23,22 @@
       "published_at": 1796643420000
     },
     {
-      "id": "https://www.motorsport.com/f1/news/max-verstappen-im-not-touching-this-car-ever-again-maybe-only-to-clean-it/10881211/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "title": "Max Verstappen: \"I'm not touching this car ever again, maybe only to clean it\"",
-      "snippet": "The Abu Dhabi Grand Prix brought an eventful Formula 1 season to a close. It was a season that began in Bahrain, where several drivers were highly critical of the new technical regulations and Max Verstappen even described the engine formula as \"Formula E on steroids\".Following the 'refinements' introduced by the FIA ahead of the Miami Grand Prix, the racing at least appears to have become ...Keep reading",
-      "link": "https://www.motorsport.com/f1/news/max-verstappen-im-not-touching-this-car-ever-again-maybe-only-to-clean-it/10881211/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "id": "https://www.motorsport.com/f1/news/jolyon-palmer-calls-for-change-to-f1-stewarding-following-lando-norris-investigation/10881303/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "title": "Jolyon Palmer calls for faster F1 stewarding following Lando Norris investigation",
+      "snippet": "Former Formula 1 driver and F1 TV pundit Jolyon Palmer has called for Formula 1's stewards to reach their verdicts faster, after the investigation into Lando Norris left the final order of the Abu Dhabi Grand Prix, and the constructors' championship, unsettled for hours.Norris left the track at Turn 6 while fighting Russell late in the race at the Yas Marina Circuit and stayed ahead, before ...Keep reading",
+      "link": "https://www.motorsport.com/f1/news/jolyon-palmer-calls-for-change-to-f1-stewarding-following-lando-norris-investigation/10881303/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
       "source_name": "Motorsport",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/YBVjdjBY/s6/max-verstappen-red-bull-racing.jpg",
-      "published_at": 1796646120000
+      "image_url": "https://cdn-1.motorsport.com/images/amp/6b8ZJww2/s6/lando-norris-mclaren-a10881303-b706-2.jpg",
+      "published_at": 1796653030000
+    },
+    {
+      "id": "https://www.skysports.com/f1/news/12433/13621182/max-verstappen-explains-absence-from-post-season-abu-dhabi-test-and-why-he-is-not-going-to-miss-f1-2026-red-bull-car",
+      "title": "'Not touching this car again!' - Verstappen to skip post-season test",
+      "snippet": "Max Verstappen says he is missing the post-season Abu Dhabi test as he is \"not touching this car ever again\" - and joked \"maybe only to clean it\".",
+      "link": "https://www.skysports.com/f1/news/12433/13621182/max-verstappen-explains-absence-from-post-season-abu-dhabi-test-and-why-he-is-not-going-to-miss-f1-2026-red-bull-car",
+      "source_name": "Sky Sports",
+      "image_url": "https://e0.365dm.com/26/12/1920x1080/skysports-max-verstappen-red-bull_7427102.jpg?20261207135605",
+      "published_at": 1796646900000
     },
     {
       "id": "https://www.bbc.co.uk/sport/formula1/articles/cwvg23rdemr1o?at_medium=RSS&at_campaign=rss",
@@ -66,6 +75,15 @@
       "source_name": "Motorsport",
       "image_url": "https://cdn-1.motorsport.com/images/amp/6AlvNmwY/s6/max-verstappen-red-bull-racing-a10881224-b707-2.jpg",
       "published_at": 1796640782000
+    },
+    {
+      "id": "https://www.motorsport.com/f1/news/red-bull-and-mclaren-have-a-plan-for-gianpiero-lambiase-switch/10881189/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "title": "Red Bull and McLaren \"have a plan\" for Gianpiero Lambiase switch",
+      "snippet": "McLaren CEO Zak Brown says he and Red Bull have agreed a provisional plan for the transfer of Max Verstappen's now-former race engineer Gianpiero Liambiase, who will join McLaren as chief racing officer.In April, McLaren first announced the move for Lambiase at the end of his current Red Bull contract. The British engineer, who was also Red Bull's head of racing, is free to move to McLaren in ...Keep reading",
+      "link": "https://www.motorsport.com/f1/news/red-bull-and-mclaren-have-a-plan-for-gianpiero-lambiase-switch/10881189/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "source_name": "Motorsport",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/YW781gKY/s6/max-verstappen-and-gianpiero-l.jpg",
+      "published_at": 1796637945000
     },
     {
       "id": "https://www.bbc.co.uk/sport/formula1/articles/c3wy0kenqk87o?at_medium=RSS&at_campaign=rss",
@@ -183,24 +201,6 @@
       "source_name": "Sky Sports",
       "image_url": "https://e2.365dm.com/26/12/1920x1080/skysports-max-verstappen-red-bull_7426329.jpg?20261206164001",
       "published_at": 1796575200000
-    },
-    {
-      "id": "https://www.motorsport.com/f1/news/sergio-perez-praised-by-f1-fans-for-checking-on-struggling-george-russell-after-abu-dhabi-gp/10881067/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "title": "Sergio Perez praised by F1 fans for checking on struggling George Russell after Abu Dhabi GP",
-      "snippet": "Sergio Perez has been praised by Formula 1 fans after onboard footage appeared to show him checking on a dizzy George Russell in parc ferme following the Abu Dhabi Grand Prix.When the pair were briefly shown together at the post-race weigh-in, Perez had a serious look on his face, and many viewers assumed the two had fallen out during the race.A clip shared on Reddit's r/formula1 forum ...Keep reading",
-      "link": "https://www.motorsport.com/f1/news/sergio-perez-praised-by-f1-fans-for-checking-on-struggling-george-russell-after-abu-dhabi-gp/10881067/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "source_name": "Motorsport",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/YBVjddJY/s6/george-russell-mercedes-a10881067-b705-2.jpg",
-      "published_at": 1796574097000
-    },
-    {
-      "id": "https://www.motorsport.com/f1/news/no-regrets-over-piastri-call-stella-says-mclaren-nailed-pit-timing-despite-near-miss/10881029/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "title": "Andrea Stella defends McLaren's Oscar Piastri pit timing in Abu Dhabi: \"Nailed it\"",
-      "snippet": "Oscar Piastri came within two laps of ending a winless 2026 Formula 1 campaign on the top step at Yas Marina.With Piastri starting fifth - and team-mate Lando Norris back in seventh - McLaren flipped Sunday’s Abu Dhabi Grand Prix on its head with an aggressive one-stop strategy, only for Max Verstappen to snatch victory on the penultimate lap and beat Piastri by 1.672 seconds.While ...Keep reading",
-      "link": "https://www.motorsport.com/f1/news/no-regrets-over-piastri-call-stella-says-mclaren-nailed-pit-timing-despite-near-miss/10881029/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "source_name": "Motorsport",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/Y9lNO172/s6/oscar-piastri-mclaren-a10881029-b706-2.jpg",
-      "published_at": 1796572334000
     }
   ]
 }
