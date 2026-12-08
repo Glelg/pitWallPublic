@@ -1,9 +1,27 @@
 {
   "metadata": {
-    "last_updated": "2026-12-08T05:32:20.312190Z",
+    "last_updated": "2026-12-08T06:02:37.477033Z",
     "total_news": 22
   },
   "news": [
+    {
+      "id": "https://www.skysports.com/f1/news/12433/13621217/mclaren-chief-zak-brown-says-cadillac-owners-should-put-money-back-into-f1-if-they-make-quick-sale",
+      "title": "Brown: Cadillac owners should put some money back into F1 if they sell",
+      "snippet": "McLaren chief Zak Brown says the majority shareholders of rival Formula 1 team Cadillac should return some money to the sport in the event they sell their stake for a sizeable profit.",
+      "link": "https://www.skysports.com/f1/news/12433/13621217/mclaren-chief-zak-brown-says-cadillac-owners-should-put-money-back-into-f1-if-they-make-quick-sale",
+      "source_name": "Sky Sports",
+      "image_url": "https://e0.365dm.com/26/12/1920x1080/skysports-zak-brown-mclaren_7427118.jpg?20261207141307",
+      "published_at": 1796709600000
+    },
+    {
+      "id": "https://www.skysports.com/f1/news/12433/13621257/london-marathon-f1s-11-teams-joining-forces-to-all-enter-runners-in-2027-race-in-charity-fundraising-initiative",
+      "title": "All 11 F1 teams join forces for major London Marathon entry",
+      "snippet": "Runners from all 11 Formula 1 teams, plus F1 and the FIA, will take part in the 2027 London Marathon in April to raise money for two charities close to the sport's heart, the Grand Prix Trust and The Brain & Spine Foundation.",
+      "link": "https://www.skysports.com/f1/news/12433/13621257/london-marathon-f1s-11-teams-joining-forces-to-all-enter-runners-in-2027-race-in-charity-fundraising-initiative",
+      "source_name": "Sky Sports",
+      "image_url": "https://e2.365dm.com/26/12/1920x1080/skysports-f1-2026-london-marathon_7427229.jpg?20261207163044",
+      "published_at": 1796709600000
+    },
     {
       "id": "https://www.motorsport.com/f1/news/rosberg-names-f1s-biggest-2026-regulation-winners-and-losers-and-warns-mercedes-development-rate-is/10879857/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
       "title": "Nico Rosberg names F1’s biggest 2026 regulation winners and losers",
@@ -183,24 +201,6 @@
       "source_name": "Sky Sports",
       "image_url": "https://e2.365dm.com/26/12/1920x1080/skysports-motorsport-f1_7426298.jpg?20261206160810",
       "published_at": 1796623200000
-    },
-    {
-      "id": "https://www.motorsport.com/f1/news/from-good-to-terrible-and-an-embarrassing-end-isack-hadjar-bemoans-red-bull-issue/10881080/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "title": "\"From good to terrible\" and an \"embarrassing\" end – Isack Hadjar collapses from pole due to Red Bull issue",
-      "snippet": "The Formula 1 Abu Dhabi Grand Prix did not turn out like anything Isack Hadjar had envisaged. The Frenchman capped a highly successful debut season at Red Bull with his first pole position on Saturday, but was unable to convert it into victory a day later.Hadjar lost the lead to Kimi Antonelli at the start and was passed by Max Verstappen not much later on the approach to Turn 12, which would ...Keep reading",
-      "link": "https://www.motorsport.com/f1/news/from-good-to-terrible-and-an-embarrassing-end-isack-hadjar-bemoans-red-bull-issue/10881080/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "source_name": "Motorsport",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/YMXbjyn2/s6/isack-hadjar-red-bull-racing.jpg",
-      "published_at": 1796576194000
-    },
-    {
-      "id": "https://www.motorsport.com/f1/news/zak-brown-slams-rumored-cadillac-stake-flip-and-floats-f1-entry-rule-changes/10881061/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "title": "Zak Brown slams rumoured Cadillac stake flip and floats F1 entry rule changes",
-      "snippet": "Formula 1’s 11th team has barely completed its pointless debut campaign, yet the paddock is already debating how to fortify the championship’s entry rules.Speaking on Sunday morning at the 2026 Abu Dhabi Grand Prix, McLaren Racing CEO Zak Brown joined Mercedes counterpart Toto Wolff in criticising persistent reports that TWG Global - estimated to hold a 67% stake in Cadillac F1 alongside ...Keep reading",
-      "link": "https://www.motorsport.com/f1/news/zak-brown-slams-rumored-cadillac-stake-flip-and-floats-f1-entry-rule-changes/10881061/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "source_name": "Motorsport",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/6x7LrQ8Y/s6/zak-brown-mclaren-a10881061-b706-2.jpg",
-      "published_at": 1796601198000
     }
   ]
 }
