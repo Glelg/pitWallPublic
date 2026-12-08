@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "last_updated": "2026-12-08T16:32:21.176690Z",
+    "last_updated": "2026-12-08T17:02:35.720019Z",
     "total_news": 22
   },
   "news": [
@@ -12,6 +12,24 @@
       "source_name": "Motorsport",
       "image_url": "https://cdn-1.motorsport.com/images/amp/27NoXxK0/s6/lando-norris-mclaren-max-verst.jpg",
       "published_at": 1796737338000
+    },
+    {
+      "id": "https://www.motorsport.com/f1/news/lewis-hamilton-vows-to-keep-speaking-up-after-elon-musks-hypocrite-jibe/10881614/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "title": "Lewis Hamilton vows to \"keep speaking up\" after Elon Musk's \"hypocrite\" jibe",
+      "snippet": "Lewis Hamilton says he is \"going to keep speaking up\" about child hunger, days after Elon Musk branded him a \"hypocrite\" over comments he made at the Formula 1 season finale at Abu Dhabi.The seven-time F1 champion took to his Instagram Stories on Tuesday to fire back at the tech billionaire. He didn't include Musk's name in his message, but argued that his comments had spawned something more ...Keep reading",
+      "link": "https://www.motorsport.com/f1/news/lewis-hamilton-vows-to-keep-speaking-up-after-elon-musks-hypocrite-jibe/10881614/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "source_name": "Motorsport",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/2jEAe5g0/s6/lewis-hamilton-ferrari-a10881614-b708-2.jpg",
+      "published_at": 1796748872000
+    },
+    {
+      "id": "https://www.motorsport.com/f1/news/got-rid-of-the-old-guy-helmut-marko-responds-to-lewis-hamiltons-criticism/10881581/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "title": "\"Got rid of the old guy\" – Helmut Marko responds to Lewis Hamilton's criticism",
+      "snippet": "Lewis Hamilton and Helmut Marko are unlikely to become friends in this lifetime.The latest episode in their ongoing feud, repeatedly played out through the media, came last weekend following Isack Hadjar's pole position at the Formula 1 season finale in Abu Dhabi.In an interview, Hamilton attributed Hadjar's achievement in part to \"positive changes\" at Red Bull since \"they got rid of the ...Keep reading",
+      "link": "https://www.motorsport.com/f1/news/got-rid-of-the-old-guy-helmut-marko-responds-to-lewis-hamiltons-criticism/10881581/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "source_name": "Motorsport",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/2GzXnrK0/s6/helmut-marko-red-bull-racing.jpg",
+      "published_at": 1796748357000
     },
     {
       "id": "https://www.motorsport.com/f1/news/max-verstappen-shares-heartwarming-farewell-post-to-gianpiero-lambiase-a-friend-for-life/10881462/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
@@ -183,24 +201,6 @@
       "source_name": "Motorsport",
       "image_url": "https://cdn-1.motorsport.com/images/amp/2Qedx9O2/s6/charles-leclerc-ferrari-lewis-a10881336-b704-2.jpg",
       "published_at": 1796660070000
-    },
-    {
-      "id": "https://www.motorsport.com/f1/news/fernando-alonso-aston-martins-f1-car-was-borderline-unsafe-in-2026/10881276/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "title": "Fernando Alonso: Aston Martin's F1 car was \"borderline unsafe\" in 2026",
-      "snippet": "Fernando Alonso reckons his Aston Martin Formula 1 car was “borderline unsafe” in the 2026 campaign as he expressed his glee at the year being over.The two-time champion has just experienced his worst season since his point-less rookie year with Minardi in 2001, scoring seven points across 23 grands prix.There are various factors behind the struggles but the uncompetitive Honda engine ...Keep reading",
-      "link": "https://www.motorsport.com/f1/news/fernando-alonso-aston-martins-f1-car-was-borderline-unsafe-in-2026/10881276/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "source_name": "Motorsport",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/0mXyJe46/s6/fernando-alonso-aston-martin-r.jpg",
-      "published_at": 1796658866000
-    },
-    {
-      "id": "https://www.skysports.com/f1/news/12433/13621226/lando-norris-george-russell-incident-and-max-verstappens-emotional-win-assessed-in-martin-brundles-abu-dhabi-gp-verdict",
-      "title": "Brundle's verdict on Norris vs Russell and 'virtuoso' Verstappen",
-      "snippet": "The Abu Dhabi Grand Prix was an excellent way to polish off the 2026 season. Once again, an excellent job was done all round in making the event happen at all given recent troubles in that region, and frankly the whole event was vibrant.",
-      "link": "https://www.skysports.com/f1/news/12433/13621226/lando-norris-george-russell-incident-and-max-verstappens-emotional-win-assessed-in-martin-brundles-abu-dhabi-gp-verdict",
-      "source_name": "Sky Sports",
-      "image_url": "https://e2.365dm.com/26/12/1920x1080/skysports-red-bull-mclaren_7427166.jpg?20261207150507",
-      "published_at": 1796658000000
     }
   ]
 }
