@@ -1,9 +1,18 @@
 {
   "metadata": {
-    "last_updated": "2026-12-08T07:32:23.045265Z",
+    "last_updated": "2026-12-08T08:02:35.729006Z",
     "total_news": 22
   },
   "news": [
+    {
+      "id": "https://www.bbc.co.uk/sport/formula1/articles/c63dglvg12e5o?at_medium=RSS&at_campaign=rss",
+      "title": "Could McLaren have resisted the 'Max factor'? - F1 Q&A",
+      "snippet": "BBC F1 correspondent Andrew Benson answers your latest questions after the season-closing Abu Dhabi Grand Prix.",
+      "link": "https://www.bbc.co.uk/sport/formula1/articles/c63dglvg12e5o?at_medium=RSS&at_campaign=rss",
+      "source_name": "BBC Sport",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5bb2/live/fb99d790-f1a4-11f1-b840-d5fc1d3f36fd.jpg",
+      "published_at": 1796715474000
+    },
     {
       "id": "https://www.skysports.com/f1/news/12433/13621217/mclaren-chief-zak-brown-says-cadillac-owners-should-put-money-back-into-f1-if-they-make-quick-sale",
       "title": "Brown: Cadillac owners should put some money back into F1 if they sell",
@@ -192,15 +201,6 @@
       "source_name": "Motorsport",
       "image_url": "https://cdn-1.motorsport.com/images/amp/YBVjdWBY/s6/lawrence-stroll.jpg",
       "published_at": 1796636708000
-    },
-    {
-      "id": "https://www.skysports.com/watch/video/13572849/formula-one-story-of-the-2026-season",
-      "title": "The F1 season is over! Rewatch the defining moments of the 2026 season",
-      "snippet": "With the Formula One season having come to an end, we look back at how Mercedes driver Kimi Antonelli dominated to become the youngest ever world champion.",
-      "link": "https://www.skysports.com/watch/video/13572849/formula-one-story-of-the-2026-season",
-      "source_name": "Sky Sports",
-      "image_url": "https://e2.365dm.com/26/12/1920x1080/skysports-motorsport-f1_7426298.jpg?20261206160810",
-      "published_at": 1796623200000
     }
   ]
 }
