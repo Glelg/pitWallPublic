@@ -1,17 +1,26 @@
 {
   "metadata": {
-    "last_updated": "2026-12-08T20:32:35.890394Z",
+    "last_updated": "2026-12-08T21:02:27.904129Z",
     "total_news": 22
   },
   "news": [
     {
-      "id": "https://www.skysports.com/f1/news/12433/13621651/mclaren-submit-right-of-review-over-lando-norris-penalty-that-lost-third-in-constructors-championship-to-red-bull-in-abu-dhabi-gp",
-      "title": "McLaren lodge challenge to Norris penalty after losing third to Red Bull",
-      "snippet": "McLaren have confirmed they have submitted a right of review to challenge Lando Norris' time penalty in the season-ending Abu Dhabi Grand Prix that cost them third place in this year's Constructors' Championship to Red Bull.",
-      "link": "https://www.skysports.com/f1/news/12433/13621651/mclaren-submit-right-of-review-over-lando-norris-penalty-that-lost-third-in-constructors-championship-to-red-bull-in-abu-dhabi-gp",
-      "source_name": "Sky Sports",
-      "image_url": "https://e0.365dm.com/26/12/1920x1080/skysports-lando-norris-mclaren_7424261.jpg?20261204142209",
-      "published_at": 1796760660000
+      "id": "https://www.bbc.co.uk/sport/formula1/articles/cr62p68j4ve0o?at_medium=RSS&at_campaign=rss",
+      "title": "McLaren seek to overturn Norris penalty which cost team £7.7m",
+      "snippet": "McLaren have launched an official attempt to overturn the penalty imposed on Lando Norris in Sunday's Abu Dhabi Grand Prix.",
+      "link": "https://www.bbc.co.uk/sport/formula1/articles/cr62p68j4ve0o?at_medium=RSS&at_campaign=rss",
+      "source_name": "BBC Sport",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b31d/live/65cd4380-f345-11f1-85b3-b3e77eab7443.jpg",
+      "published_at": 1796763235000
+    },
+    {
+      "id": "https://www.motorsport.com/f1/news/lando-norris-f1-abu-dhabi-gp-penalty-was-straightforward-red-bull/10881504/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "title": "Lando Norris' F1 Abu Dhabi GP penalty was \"straightforward\" - Red Bull",
+      "snippet": "Red Bull boss Laurent Mekies reckons it was a “straightforward” decision to give Lando Norris a contentious five-second penalty at the Formula 1 Abu Dhabi Grand Prix.The McLaren driver cut the Turn 6-7 chicane at Yas Marina on Sunday during the penultimate lap, as he attempted to avoid the Mercedes of George Russell on the inside.It kept Norris ahead before Russell overtook at Turn 6 ...Keep reading",
+      "link": "https://www.motorsport.com/f1/news/lando-norris-f1-abu-dhabi-gp-penalty-was-straightforward-red-bull/10881504/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "source_name": "Motorsport",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/27NoXxK0/s6/lando-norris-mclaren-max-verst.jpg",
+      "published_at": 1796737338000
     },
     {
       "id": "https://www.autosport.com/f1/news/mclaren-launches-bid-to-overturn-abu-dhabi-gp-result-and-reclaim-third-in-f1-standings/10881654/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
@@ -176,6 +185,15 @@
       "published_at": 1796660754000
     },
     {
+      "id": "https://www.skysports.com/f1/news/12433/13621156/mclaren-weighing-up-right-of-review-challenge-after-lando-norris-abu-dhabi-gp-penalty-cost-third-in-constructors-championship",
+      "title": "McLaren weighing up possible penalty challenge",
+      "snippet": "McLaren have said they are considering the possibility of launching a right of review challenge against the decision to award Lando Norris a post-race penalty in the Abu Dhabi Grand Prix which cost them third place to Red Bull in F1's Constructors' Championship.",
+      "link": "https://www.skysports.com/f1/news/12433/13621156/mclaren-weighing-up-right-of-review-challenge-after-lando-norris-abu-dhabi-gp-penalty-cost-third-in-constructors-championship",
+      "source_name": "Sky Sports",
+      "image_url": "https://e2.365dm.com/26/12/1920x1080/skysports-mclaren-lando-norris_7427005.jpg?20261207120458",
+      "published_at": 1796643420000
+    },
+    {
       "id": "https://www.motorsport.com/f1/news/what-was-behind-mclarens-late-pitstop-and-did-it-really-cost-oscar-piastri-the-win/10881327/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
       "title": "What was behind McLaren's late pitstop – and did it really cost Oscar Piastri the win?",
       "snippet": "With three consecutive podium finishes, Oscar Piastri ended the 2026 Formula 1 season on a strong note. The closing stages of the season offer hope, although the question remains as to how much better things could have been. After all, victory appeared to be within reach in Abu Dhabi during the final race weekend of the year.\"How much are they going to shorten the race by next year? Two or ...Keep reading",
@@ -183,24 +201,6 @@
       "source_name": "Motorsport",
       "image_url": "https://cdn-1.motorsport.com/images/amp/2dEoJN3Y/s6/oscar-piastri-mclaren-3.jpg",
       "published_at": 1796665793000
-    },
-    {
-      "id": "https://www.skysports.com/f1/news/12433/13516662/f1-team-mate-2026-head-to-head-qualifying-race-sprint-latest-scores-results-from-formula-1-season",
-      "title": "Final F1 2026 team-mate head-to-heads scores",
-      "snippet": "The 2026 Formula 1 head-to-heads with all of the final Qualifying, Sprint and Grand Prix scores from each of the 11 teams.",
-      "link": "https://www.skysports.com/f1/news/12433/13516662/f1-team-mate-2026-head-to-head-qualifying-race-sprint-latest-scores-results-from-formula-1-season",
-      "source_name": "Sky Sports",
-      "image_url": "https://e2.365dm.com/26/03/1920x1080/skysports-f1-f1-2026-f1-field_7186813.jpg?20260309102551",
-      "published_at": 1796665620000
-    },
-    {
-      "id": "https://www.motorsport.com/f1/news/charles-leclerc-plans-maranello-winter-move-with-family-to-help-ferrari-prepare-for-2027/10881352/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "title": "Charles Leclerc plans Maranello winter move with family to help Ferrari prepare for 2027",
-      "snippet": "Ferrari's Charles Leclerc revealed that he plans to temporarily move his family to Maranello during the winter break to prepare for the 2027 Formula 1 season.The 29-year-old finished sixth in the drivers' championship in 2026, 21 points behind his team-mate Lewis Hamilton in fifth, and he is already looking ahead to 2027. While speaking during a fan event in Abu Dhabi, he shared what he will ...Keep reading",
-      "link": "https://www.motorsport.com/f1/news/charles-leclerc-plans-maranello-winter-move-with-family-to-help-ferrari-prepare-for-2027/10881352/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "source_name": "Motorsport",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/0R7BOyO2/s6/charles-leclerc-ferrari-a10881352-b704-2.jpg",
-      "published_at": 1796663537000
     }
   ]
 }
