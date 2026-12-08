@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "last_updated": "2026-12-08T15:32:28.040914Z",
+    "last_updated": "2026-12-08T16:02:33.820368Z",
     "total_news": 22
   },
   "news": [
@@ -12,6 +12,15 @@
       "source_name": "Motorsport",
       "image_url": "https://cdn-1.motorsport.com/images/amp/27NoXxK0/s6/lando-norris-mclaren-max-verst.jpg",
       "published_at": 1796737338000
+    },
+    {
+      "id": "https://www.motorsport.com/f1/news/max-verstappen-shares-heartwarming-farewell-post-to-gianpiero-lambiase-a-friend-for-life/10881462/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "title": "Max Verstappen shares heartwarming farewell post to Gianpiero Lambiase",
+      "snippet": "Max Verstappen and Gianpiero Lambiase spent 11 seasons becoming Formula 1’s most recognisable pitwall partnership, and on Monday the four-time world champion delivered a simple, heartfelt farewell online.In a joint Instagram post with Red Bull Racing that quickly surpassed 789,000 likes, Verstappen stood smiling beside his outgoing race engineer with Sunday’s Abu Dhabi Grand Prix ...Keep reading",
+      "link": "https://www.motorsport.com/f1/news/max-verstappen-shares-heartwarming-farewell-post-to-gianpiero-lambiase-a-friend-for-life/10881462/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "source_name": "Motorsport",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/254NVEN0/s6/gianpiero-lambiase-race-engine-a10881462-b707-2.jpg",
+      "published_at": 1796745192000
     },
     {
       "id": "https://www.skysports.com/f1/news/12433/13621550/f1-abu-dhabi-post-season-test-isack-hadjar-fastest-as-lewis-hamilton-charles-leclerc-suffer-ferrari-power-unit-issues",
@@ -75,15 +84,6 @@
       "source_name": "Autosport",
       "image_url": "https://cdn-1.motorsport.com/images/amp/24QGeR4Y/s6/dries-van-langendonck-rodin-mo-2.jpg",
       "published_at": 1796729211000
-    },
-    {
-      "id": "https://www.motorsport.com/f1/news/why-gianpiero-lambiase-apologised-to-max-verstappen-before-last-f1-race-together/10881445/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "title": "Why Gianpiero Lambiase apologised to Max Verstappen before last F1 race together",
-      "snippet": "Immediately after the Abu Dhabi Grand Prix, the final Formula 1 race for one of the most successful driver-race engineer partnerships of recent decades, Max Verstappen smiled: \"I won the first race with him and the last one. It's just perfect.\"On both occasions, he did so from fourth on the grid, although it was anything but straightforward at the Yas Marina Circuit.Read ...Keep reading",
-      "link": "https://www.motorsport.com/f1/news/why-gianpiero-lambiase-apologised-to-max-verstappen-before-last-f1-race-together/10881445/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "source_name": "Motorsport",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/YBVjgBJY/s6/max-verstappen-red-bull-racing.jpg",
-      "published_at": 1796725877000
     },
     {
       "id": "https://www.skysports.com/f1/live-blog/12433/13518208/f1-academy-2026-reports-calendar-news-results-standings-and-highlights-for-races-this-season",
