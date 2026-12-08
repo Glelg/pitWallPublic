@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "last_updated": "2026-12-08T15:02:38.236013Z",
+    "last_updated": "2026-12-08T15:32:28.040914Z",
     "total_news": 22
   },
   "news": [
@@ -12,6 +12,15 @@
       "source_name": "Motorsport",
       "image_url": "https://cdn-1.motorsport.com/images/amp/27NoXxK0/s6/lando-norris-mclaren-max-verst.jpg",
       "published_at": 1796737338000
+    },
+    {
+      "id": "https://www.skysports.com/f1/news/12433/13621550/f1-abu-dhabi-post-season-test-isack-hadjar-fastest-as-lewis-hamilton-charles-leclerc-suffer-ferrari-power-unit-issues",
+      "title": "Hadjar fastest as Ferrari suffer power unit issues in post-season F1 Test",
+      "snippet": "Red Bull's Isack Hadjar was fastest in the Formula 1 Abu Dhabi post-season Test while Ferrari's Lewis Hamilton and Charles Leclerc had their running limited due to power unit issues.",
+      "link": "https://www.skysports.com/f1/news/12433/13621550/f1-abu-dhabi-post-season-test-isack-hadjar-fastest-as-lewis-hamilton-charles-leclerc-suffer-ferrari-power-unit-issues",
+      "source_name": "Sky Sports",
+      "image_url": "https://e0.365dm.com/26/12/1920x1080/skysports-f1-isack-hadjar_7427981.jpg?20261208151339",
+      "published_at": 1796742900000
     },
     {
       "id": "https://www.autosport.com/f1/news/how-miami-gp-leans-into-its-identity-with-expanded-hard-rock-beach-club/10881551/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
@@ -165,15 +174,6 @@
       "source_name": "Motorsport",
       "image_url": "https://cdn-1.motorsport.com/images/amp/0R7BOyO2/s6/charles-leclerc-ferrari-a10881352-b704-2.jpg",
       "published_at": 1796663537000
-    },
-    {
-      "id": "https://www.motorsport.com/f1/news/who-is-driving-in-f1s-post-season-abu-dhabi-test-10881325/10881325/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "title": "Who is driving in F1's post-season Abu Dhabi test?",
-      "snippet": "Formula 1 may have finished its racing for the 2026 campaign but teams and drivers remain in Abu Dhabi for the traditional post-season test.It will take place at the Yas Marina Circuit on Tuesday 8 December and is something which dates back to 2009, when it was first held at Jerez on the south coast of Spain.The day sees teams submit two cars each, one of which is a mule spec that will ...Keep reading",
-      "link": "https://www.motorsport.com/f1/news/who-is-driving-in-f1s-post-season-abu-dhabi-test-10881325/10881325/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "source_name": "Motorsport",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/25d3aAN0/s6/pierre-gasly-alpine.jpg",
-      "published_at": 1796662819000
     },
     {
       "id": "https://www.motorsport.com/f1/news/lewis-hamilton-and-charles-leclerc-praised-for-serene-end-to-tumultuous-run-of-f1-races/10881336/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
