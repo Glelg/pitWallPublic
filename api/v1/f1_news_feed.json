@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "last_updated": "2026-12-08T18:02:34.617603Z",
+    "last_updated": "2026-12-08T18:32:35.996008Z",
     "total_news": 22
   },
   "news": [
@@ -14,13 +14,22 @@
       "published_at": 1796737338000
     },
     {
-      "id": "https://www.motorsport.com/f1/news/lewis-hamilton-vows-to-keep-speaking-up-after-elon-musks-hypocrite-jibe/10881614/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "title": "Lewis Hamilton vows to \"keep speaking up\" after Elon Musk's \"hypocrite\" jibe",
-      "snippet": "Lewis Hamilton says he is \"going to keep speaking up\" about child hunger, days after Elon Musk branded him a \"hypocrite\" over comments he made at the Formula 1 season finale at Abu Dhabi.The seven-time F1 champion took to his Instagram Stories on Tuesday to fire back at the tech billionaire. He didn't include Musk's name in his message, but argued that his comments had spawned something more ...Keep reading",
-      "link": "https://www.motorsport.com/f1/news/lewis-hamilton-vows-to-keep-speaking-up-after-elon-musks-hypocrite-jibe/10881614/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "id": "https://www.skysports.com/f1/news/12433/13621619/lewis-hamilton-vows-to-keep-speaking-up-after-elon-musk-hypocrite-criticism-during-abu-dhabi-gp-weekend",
+      "title": "Hamilton vows to keep speaking up after Musk's 'hypocrite' claim",
+      "snippet": "Lewis Hamilton has vowed to \"keep speaking up\" on humanitarian issues after Elon Musk called the Ferrari driver a \"hypocrite\".",
+      "link": "https://www.skysports.com/f1/news/12433/13621619/lewis-hamilton-vows-to-keep-speaking-up-after-elon-musk-hypocrite-criticism-during-abu-dhabi-gp-weekend",
+      "source_name": "Sky Sports",
+      "image_url": "https://e0.365dm.com/26/12/1920x1080/skysports-f1-lewis-hamilton_7428120.jpg?20261208175048",
+      "published_at": 1796753400000
+    },
+    {
+      "id": "https://www.motorsport.com/f1/news/liam-lawson-to-drive-in-2027-race-of-champions/10881628/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "title": "Liam Lawson to drive in 2027 Race of Champions",
+      "snippet": "Liam Lawson has signed up to drive in the 2027 Race of Champions, which will take place in his home country of New Zealand at Wellington's Hnry Stadium in January.The Kiwi will join fellow current Formula 1 driver Valtteri Bottas, four-time F1 champion Sebastian Vettel, and 13-time grand prix winner David Coulthard at the event, linking up with fellow New Zealanders Brendon Hartley, Ryan Wood ...Keep reading",
+      "link": "https://www.motorsport.com/f1/news/liam-lawson-to-drive-in-2027-race-of-champions/10881628/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
       "source_name": "Motorsport",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/2jEAe5g0/s6/lewis-hamilton-ferrari-a10881614-b708-2.jpg",
-      "published_at": 1796748872000
+      "image_url": "https://cdn-1.motorsport.com/images/amp/0R7B3bV2/s6/liam-lawson-racing-bulls.jpg",
+      "published_at": 1796753176000
     },
     {
       "id": "https://www.motorsport.com/f1/news/got-rid-of-the-old-guy-helmut-marko-responds-to-lewis-hamiltons-criticism/10881581/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
@@ -192,15 +201,6 @@
       "source_name": "Motorsport",
       "image_url": "https://cdn-1.motorsport.com/images/amp/0R7BOyO2/s6/charles-leclerc-ferrari-a10881352-b704-2.jpg",
       "published_at": 1796663537000
-    },
-    {
-      "id": "https://www.motorsport.com/f1/news/lewis-hamilton-and-charles-leclerc-praised-for-serene-end-to-tumultuous-run-of-f1-races/10881336/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "title": "Lewis Hamilton and Charles Leclerc praised for 'serene end to tumultuous' run of F1 races",
-      "snippet": "Former IndyCar Series driver and F1 TV pundit James Hinchcliffe applauded Lewis Hamilton and Charles Leclerc for ending their 2026 Formula 1 campaign on the right note after weeks of friction inside Ferrari.Hamilton and Leclerc finished sixth and seventh at the Abu Dhabi Grand Prix. The pair swapped places on the pitwall's instruction after a virtual safety car, with the Maranello outfit ...Keep reading",
-      "link": "https://www.motorsport.com/f1/news/lewis-hamilton-and-charles-leclerc-praised-for-serene-end-to-tumultuous-run-of-f1-races/10881336/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "source_name": "Motorsport",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/2Qedx9O2/s6/charles-leclerc-ferrari-lewis-a10881336-b704-2.jpg",
-      "published_at": 1796660070000
     }
   ]
 }
