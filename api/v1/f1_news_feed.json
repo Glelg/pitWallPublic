@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "last_updated": "2026-12-08T23:32:31.457975Z",
+    "last_updated": "2026-12-09T00:02:46.573100Z",
     "total_news": 22
   },
   "news": [
@@ -12,6 +12,15 @@
       "source_name": "BBC Sport",
       "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b31d/live/65cd4380-f345-11f1-85b3-b3e77eab7443.jpg",
       "published_at": 1796763235000
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/formula1/articles/cxyvd2n44mjzo?at_medium=RSS&at_campaign=rss",
+      "title": "Hamilton to keep speaking up despite Musk's 'hypocrite' comment",
+      "snippet": "Lewis Hamilton says he will continue to speak up about wealth inequality and injustice after Elon Musk brands him a 'hypocrite'.",
+      "link": "https://www.bbc.co.uk/sport/formula1/articles/cxyvd2n44mjzo?at_medium=RSS&at_campaign=rss",
+      "source_name": "BBC Sport",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/909c/live/a7692c90-f35a-11f1-87c6-37b8b8efec97.jpg",
+      "published_at": 1796772669000
     },
     {
       "id": "https://www.motorsport.com/f1/news/lando-norris-f1-abu-dhabi-gp-penalty-was-straightforward-red-bull/10881504/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
@@ -30,15 +39,6 @@
       "source_name": "Autosport",
       "image_url": "https://cdn-1.motorsport.com/images/amp/2dEoJBnY/s6/lando-norris-mclaren-2.jpg",
       "published_at": 1796761105000
-    },
-    {
-      "id": "https://www.skysports.com/f1/news/12433/13621619/lewis-hamilton-vows-to-keep-speaking-up-after-elon-musk-hypocrite-criticism-during-abu-dhabi-gp-weekend",
-      "title": "Hamilton vows to keep speaking up after Musk's 'hypocrite' claim",
-      "snippet": "Lewis Hamilton has vowed to \"keep speaking up\" on humanitarian issues after Elon Musk called the Ferrari driver a \"hypocrite\".",
-      "link": "https://www.skysports.com/f1/news/12433/13621619/lewis-hamilton-vows-to-keep-speaking-up-after-elon-musk-hypocrite-criticism-during-abu-dhabi-gp-weekend",
-      "source_name": "Sky Sports",
-      "image_url": "https://e0.365dm.com/26/12/1920x1080/skysports-f1-lewis-hamilton_7428120.jpg?20261208175048",
-      "published_at": 1796753400000
     },
     {
       "id": "https://www.motorsport.com/f1/news/liam-lawson-to-drive-in-2027-race-of-champions/10881628/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
