@@ -1,9 +1,18 @@
 {
   "metadata": {
-    "last_updated": "2026-12-09T07:02:26.325917Z",
+    "last_updated": "2026-12-09T07:32:23.159574Z",
     "total_news": 22
   },
   "news": [
+    {
+      "id": "https://www.bbc.co.uk/sport/formula1/articles/c574pje0p2v8o?at_medium=RSS&at_campaign=rss",
+      "title": "More sprints and engine tweaks - what's new in F1 in 2027?",
+      "snippet": "With the 2026 season complete, BBC Sport breaks down what to expect in F1 next year, including more sprint races and Portugal and Istanbul's return.",
+      "link": "https://www.bbc.co.uk/sport/formula1/articles/c574pje0p2v8o?at_medium=RSS&at_campaign=rss",
+      "source_name": "BBC Sport",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2f52/live/933213b0-f1a0-11f1-b840-d5fc1d3f36fd.jpg",
+      "published_at": 1796801268000
+    },
     {
       "id": "https://www.skysports.com/f1/news/12433/13621461/f1-driver-ratings-kimi-antonelli-max-verstappen-lando-norris-lewis-hamilton-and-rest-of-2026-formula-1-grid-rated",
       "title": "F1 Driver Ratings: Who starred and who struggled in 2026?",
@@ -192,15 +201,6 @@
       "source_name": "Motorsport",
       "image_url": "https://cdn-1.motorsport.com/images/amp/YBVjRgJY/s6/george-russell-mercedes-andrea-a10879857-b708-3.jpg",
       "published_at": 1796660754000
-    },
-    {
-      "id": "https://www.skysports.com/f1/news/12433/13621156/mclaren-weighing-up-right-of-review-challenge-after-lando-norris-abu-dhabi-gp-penalty-cost-third-in-constructors-championship",
-      "title": "McLaren weighing up possible penalty challenge",
-      "snippet": "McLaren have said they are considering the possibility of launching a right of review challenge against the decision to award Lando Norris a post-race penalty in the Abu Dhabi Grand Prix which cost them third place to Red Bull in F1's Constructors' Championship.",
-      "link": "https://www.skysports.com/f1/news/12433/13621156/mclaren-weighing-up-right-of-review-challenge-after-lando-norris-abu-dhabi-gp-penalty-cost-third-in-constructors-championship",
-      "source_name": "Sky Sports",
-      "image_url": "https://e2.365dm.com/26/12/1920x1080/skysports-mclaren-lando-norris_7427005.jpg?20261207120458",
-      "published_at": 1796643420000
     }
   ]
 }
