@@ -1,9 +1,18 @@
 {
   "metadata": {
-    "last_updated": "2026-12-09T17:02:36.180973Z",
+    "last_updated": "2026-12-09T17:32:25.198013Z",
     "total_news": 22
   },
   "news": [
+    {
+      "id": "https://www.autosport.com/f1/news/fia-sets-date-for-mclarens-right-of-review-on-lando-norris-f1-abu-dhabi-gp-penalty/10881855/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "title": "FIA sets date for McLaren's right of review on Norris Abu Dhabi GP penalty",
+      "snippet": "The FIA has confirmed it has received McLaren's right of review petition regarding Lando Norris' five-second Abu Dhabi Grand Prix penalty and will hold a hearing on Friday 11 December.Norris finished fourth at Yas Marina but was handed a five-second penalty for cutting the track in his battle with Mercedes driver George Russell. As a result, Russell jumped above him in the final result ...Keep reading",
+      "link": "https://www.autosport.com/f1/news/fia-sets-date-for-mclarens-right-of-review-on-lando-norris-f1-abu-dhabi-gp-penalty/10881855/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "source_name": "Autosport",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/YN7v5Qm6/s6/lando-norris-mclaren-2.jpg",
+      "published_at": 1796837141000
+    },
     {
       "id": "https://www.bbc.co.uk/iplayer/episodes/m0033nbk/watch/p0prz4yh?at_mid=Mnkk9JFNu4&at_campaign=BBC_Trailer_The_Baddies&at_medium=display_ad&at_campaign_type=owned&at_nation=NET&at_audience_id=SS&at_product=iplayer&at_brand=m0033nbk&at_ptr_name=bbc&at_ptr_type=media&at_format=image&at_objective=consumption&at_link_title=BBC_Trailer_The_Baddies&at_bbc_team=BBC",
       "title": "First look: A fairy-tale comedy about a troll, a ghost and a witch",
@@ -77,15 +86,6 @@
       "published_at": 1796796000000
     },
     {
-      "id": "https://www.bbc.co.uk/sport/formula1/articles/cr62p68j4ve0o?at_medium=RSS&at_campaign=rss",
-      "title": "McLaren seek to overturn Norris penalty which cost team £7.7m",
-      "snippet": "McLaren have launched an official attempt to overturn the penalty imposed on Lando Norris in Sunday's Abu Dhabi Grand Prix.",
-      "link": "https://www.bbc.co.uk/sport/formula1/articles/cr62p68j4ve0o?at_medium=RSS&at_campaign=rss",
-      "source_name": "BBC Sport",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b31d/live/65cd4380-f345-11f1-85b3-b3e77eab7443.jpg",
-      "published_at": 1796763235000
-    },
-    {
       "id": "https://www.bbc.co.uk/sport/formula1/articles/cxyvd2n44mjzo?at_medium=RSS&at_campaign=rss",
       "title": "Hamilton to keep speaking up despite Musk's 'hypocrite' comment",
       "snippet": "Lewis Hamilton says he will continue to speak up about wealth inequality and injustice after Elon Musk brands him a 'hypocrite'.",
@@ -93,24 +93,6 @@
       "source_name": "BBC Sport",
       "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/909c/live/a7692c90-f35a-11f1-87c6-37b8b8efec97.jpg",
       "published_at": 1796772669000
-    },
-    {
-      "id": "https://www.motorsport.com/f1/news/lando-norris-f1-abu-dhabi-gp-penalty-was-straightforward-red-bull/10881504/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "title": "Lando Norris' F1 Abu Dhabi GP penalty was \"straightforward\" - Red Bull",
-      "snippet": "Red Bull boss Laurent Mekies reckons it was a “straightforward” decision to give Lando Norris a contentious five-second penalty at the Formula 1 Abu Dhabi Grand Prix.The McLaren driver cut the Turn 6-7 chicane at Yas Marina on Sunday during the penultimate lap, as he attempted to avoid the Mercedes of George Russell on the inside.It kept Norris ahead before Russell overtook at Turn 6 ...Keep reading",
-      "link": "https://www.motorsport.com/f1/news/lando-norris-f1-abu-dhabi-gp-penalty-was-straightforward-red-bull/10881504/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "source_name": "Motorsport",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/27NoXxK0/s6/lando-norris-mclaren-max-verst.jpg",
-      "published_at": 1796737338000
-    },
-    {
-      "id": "https://www.autosport.com/f1/news/mclaren-launches-bid-to-overturn-abu-dhabi-gp-result-and-reclaim-third-in-f1-standings/10881654/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "title": "McLaren launches bid to overturn F1 Abu Dhabi GP result",
-      "snippet": "McLaren has formally requested a right of review of the stewards' decision to hand Lando Norris a five-second time penalty at the Abu Dhabi Grand Prix, which cost the team third place in the Formula 1 constructors' championship.The team had indicated on Sunday evening that it was considering challenging the decision and has now confirmed its request.A statement read: \"McLaren Racing ...Keep reading",
-      "link": "https://www.autosport.com/f1/news/mclaren-launches-bid-to-overturn-abu-dhabi-gp-result-and-reclaim-third-in-f1-standings/10881654/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "source_name": "Autosport",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/2dEoJBnY/s6/lando-norris-mclaren-2.jpg",
-      "published_at": 1796761105000
     },
     {
       "id": "https://www.motorsport.com/f1/news/liam-lawson-to-drive-in-2027-race-of-champions/10881628/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
@@ -201,6 +183,24 @@
       "source_name": "Autosport",
       "image_url": "https://cdn-1.motorsport.com/images/amp/24QGeR4Y/s6/dries-van-langendonck-rodin-mo-2.jpg",
       "published_at": 1796729211000
+    },
+    {
+      "id": "https://www.skysports.com/f1/live-blog/12433/13518208/f1-academy-2026-reports-calendar-news-results-standings-and-highlights-for-races-this-season",
+      "title": "Hakkinen to make F1 Academy debut in 2027",
+      "snippet": "",
+      "link": "https://www.skysports.com/f1/live-blog/12433/13518208/f1-academy-2026-reports-calendar-news-results-standings-and-highlights-for-races-this-season",
+      "source_name": "Sky Sports",
+      "image_url": "https://e1.365dm.com/26/12/1920x1080/skysports-f1-ella-hakkinen_7427689.jpg?20261208102552",
+      "published_at": 1796725800000
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/formula1/articles/c63dglvg12e5o?at_medium=RSS&at_campaign=rss",
+      "title": "Could McLaren have resisted the 'Max factor'? - F1 Q&A",
+      "snippet": "BBC F1 correspondent Andrew Benson answers your latest questions after the season-closing Abu Dhabi Grand Prix.",
+      "link": "https://www.bbc.co.uk/sport/formula1/articles/c63dglvg12e5o?at_medium=RSS&at_campaign=rss",
+      "source_name": "BBC Sport",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5bb2/live/fb99d790-f1a4-11f1-b840-d5fc1d3f36fd.jpg",
+      "published_at": 1796715474000
     }
   ]
 }
