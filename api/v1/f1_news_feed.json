@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "last_updated": "2026-12-09T13:32:38.522915Z",
+    "last_updated": "2026-12-09T14:02:40.639223Z",
     "total_news": 22
   },
   "news": [
@@ -12,6 +12,15 @@
       "source_name": "BBC Sport",
       "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/506c/live/e4fce9c0-f341-11f1-99a1-253766e7ad8b.jpg",
       "published_at": 1798212964000
+    },
+    {
+      "id": "https://www.motorsport.com/f1/news/george-russell-buoyed-by-late-form-in-f1-2026-even-if-results-dont-show/10881756/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "title": "George Russell buoyed by late form in F1 2026 – even if results don't show",
+      "snippet": "George Russell reckons his progress in the final five races of a very poor 2026 Formula 1 season has been masked by the pecking order ‘closing up’.The Mercedes driver finished third in the 2026 standings and a damning 148 points behind his championship-winning team-mate Kimi Antonelli, with Red Bull’s Max Verstappen in second.Russell was dealt blow after blow for much of the year ...Keep reading",
+      "link": "https://www.motorsport.com/f1/news/george-russell-buoyed-by-late-form-in-f1-2026-even-if-results-dont-show/10881756/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "source_name": "Motorsport",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/2Qed1X32/s6/george-russell-mercedes.jpg",
+      "published_at": 1796823412000
     },
     {
       "id": "https://www.motorsport.com/f1/news/f1-2027-race-start-times-in-full/10881745/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
@@ -192,15 +201,6 @@
       "source_name": "BBC Sport",
       "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5bb2/live/fb99d790-f1a4-11f1-b840-d5fc1d3f36fd.jpg",
       "published_at": 1796715474000
-    },
-    {
-      "id": "https://www.skysports.com/f1/news/12433/13621217/mclaren-chief-zak-brown-says-cadillac-owners-should-put-money-back-into-f1-if-they-make-quick-sale",
-      "title": "Brown: Cadillac owners should put some money back into F1 if they sell",
-      "snippet": "McLaren chief Zak Brown says the majority shareholders of rival Formula 1 team Cadillac should return some money to the sport in the event they sell their stake for a sizeable profit.",
-      "link": "https://www.skysports.com/f1/news/12433/13621217/mclaren-chief-zak-brown-says-cadillac-owners-should-put-money-back-into-f1-if-they-make-quick-sale",
-      "source_name": "Sky Sports",
-      "image_url": "https://e0.365dm.com/26/12/1920x1080/skysports-zak-brown-mclaren_7427118.jpg?20261207141307",
-      "published_at": 1796709600000
     }
   ]
 }
