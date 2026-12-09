@@ -1,9 +1,18 @@
 {
   "metadata": {
-    "last_updated": "2026-12-09T09:32:35.431659Z",
+    "last_updated": "2026-12-09T10:02:35.146145Z",
     "total_news": 22
   },
   "news": [
+    {
+      "id": "https://www.motorsport.com/f1/news/f1-abu-dhabi-gp-a-good-showing-that-lewis-hamilton-and-charles-leclerc-can-race-cleanly/10881625/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "title": "Abu Dhabi GP \"a good showing\" that Lewis Hamilton and Charles Leclerc can race cleanly",
+      "snippet": "Lewis Hamilton reckons the Abu Dhabi Grand Prix clearly showed that he can race fairly with his Ferrari Formula 1 team-mate Charles Leclerc, following several clashes in 2026.The seven-time world champion finished sixth at Yas Marina on Sunday and one spot above Leclerc, after both successfully obeyed team orders from lap 47 until the end of the 57-tour contest.It started with Leclerc ...Keep reading",
+      "link": "https://www.motorsport.com/f1/news/f1-abu-dhabi-gp-a-good-showing-that-lewis-hamilton-and-charles-leclerc-can-race-cleanly/10881625/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "source_name": "Motorsport",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/2jEAJZq0/s6/lewis-hamilton-ferrari.jpg",
+      "published_at": 1796810107000
+    },
     {
       "id": "https://www.bbc.co.uk/sport/formula1/articles/c574pje0p2v8o?at_medium=RSS&at_campaign=rss",
       "title": "More sprints and engine tweaks - what's new in F1 in 2027?",
@@ -192,15 +201,6 @@
       "source_name": "Sky Sports",
       "image_url": "https://e1.365dm.com/26/12/1920x1080/skysports-motorsport-f1_7426364.jpg?20261206170148",
       "published_at": 1796709600000
-    },
-    {
-      "id": "https://www.motorsport.com/f1/news/rosberg-names-f1s-biggest-2026-regulation-winners-and-losers-and-warns-mercedes-development-rate-is/10879857/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "title": "Nico Rosberg names F1’s biggest 2026 regulation winners and losers",
-      "snippet": "Formula 1’s 2026 technical overhaul did not merely shuffle the constructors’ pecking order - it reshaped which elite drivers thrive.On the Sky Sports F1 Show, Nico Rosberg identified the clear winners and losers of the new rules and issued a blunt 2027 warning to Mercedes. Asked why Lewis Hamilton revived his form in 2026 after previously appearing dulled by age over a single lap ...Keep reading",
-      "link": "https://www.motorsport.com/f1/news/rosberg-names-f1s-biggest-2026-regulation-winners-and-losers-and-warns-mercedes-development-rate-is/10879857/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "source_name": "Motorsport",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/YBVjRgJY/s6/george-russell-mercedes-andrea-a10879857-b708-3.jpg",
-      "published_at": 1796660754000
     }
   ]
 }
