@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "last_updated": "2026-12-10T07:02:40.422353Z",
+    "last_updated": "2026-12-10T07:32:34.837972Z",
     "total_news": 22
   },
   "news": [
@@ -176,15 +176,6 @@
       "published_at": 1796745192000
     },
     {
-      "id": "https://www.skysports.com/f1/news/12433/13621550/f1-abu-dhabi-post-season-test-isack-hadjar-fastest-as-lewis-hamilton-charles-leclerc-suffer-ferrari-power-unit-issues",
-      "title": "Hadjar fastest as Ferrari suffer power unit issues in post-season F1 Test",
-      "snippet": "Red Bull's Isack Hadjar was fastest in the Formula 1 Abu Dhabi post-season Test while Ferrari's Lewis Hamilton and Charles Leclerc had their running limited due to power unit issues.",
-      "link": "https://www.skysports.com/f1/news/12433/13621550/f1-abu-dhabi-post-season-test-isack-hadjar-fastest-as-lewis-hamilton-charles-leclerc-suffer-ferrari-power-unit-issues",
-      "source_name": "Sky Sports",
-      "image_url": "https://e0.365dm.com/26/12/1920x1080/skysports-f1-isack-hadjar_7427981.jpg?20261208151339",
-      "published_at": 1796742900000
-    },
-    {
       "id": "https://www.bbc.co.uk/sport/formula1/articles/c60735md0jrpo?at_medium=RSS&at_campaign=rss",
       "title": "Whatever happened to the diamond that went missing in F1 crash?",
       "snippet": "Whatever happened to the diamond that went missing after the Formula 1 car it was attached to crashed?",
@@ -201,6 +192,15 @@
       "source_name": "Sky Sports",
       "image_url": "https://e2.365dm.com/26/12/1920x1080/skysports-mclaren-lando-norris_7427005.jpg?20261207120458",
       "published_at": 1796643420000
+    },
+    {
+      "id": "https://www.motorsport.com/f1/news/rosberg-names-f1s-biggest-2026-regulation-winners-and-losers-and-warns-mercedes-development-rate-is/10879857/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "title": "Nico Rosberg names F1’s biggest 2026 regulation winners and losers",
+      "snippet": "Formula 1’s 2026 technical overhaul did not merely shuffle the constructors’ pecking order - it reshaped which elite drivers thrive.On the Sky Sports F1 Show, Nico Rosberg identified the clear winners and losers of the new rules and issued a blunt 2027 warning to Mercedes. Asked why Lewis Hamilton revived his form in 2026 after previously appearing dulled by age over a single lap ...Keep reading",
+      "link": "https://www.motorsport.com/f1/news/rosberg-names-f1s-biggest-2026-regulation-winners-and-losers-and-warns-mercedes-development-rate-is/10879857/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "source_name": "Motorsport",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/YBVjRgJY/s6/george-russell-mercedes-andrea-a10879857-b708-3.jpg",
+      "published_at": 1796660754000
     }
   ]
 }
