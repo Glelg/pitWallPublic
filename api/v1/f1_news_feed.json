@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "last_updated": "2026-12-10T08:32:29.963404Z",
+    "last_updated": "2026-12-10T09:02:34.648028Z",
     "total_news": 22
   },
   "news": [
@@ -158,15 +158,6 @@
       "published_at": 1796753176000
     },
     {
-      "id": "https://www.motorsport.com/f1/news/got-rid-of-the-old-guy-helmut-marko-responds-to-lewis-hamiltons-criticism/10881581/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "title": "\"Got rid of the old guy\" – Helmut Marko responds to Lewis Hamilton's criticism",
-      "snippet": "Lewis Hamilton and Helmut Marko are unlikely to become friends in this lifetime.The latest episode in their ongoing feud, repeatedly played out through the media, came last weekend following Isack Hadjar's pole position at the Formula 1 season finale in Abu Dhabi.In an interview, Hamilton attributed Hadjar's achievement in part to \"positive changes\" at Red Bull since \"they got rid of the ...Keep reading",
-      "link": "https://www.motorsport.com/f1/news/got-rid-of-the-old-guy-helmut-marko-responds-to-lewis-hamiltons-criticism/10881581/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "source_name": "Motorsport",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/2GzXnrK0/s6/helmut-marko-red-bull-racing.jpg",
-      "published_at": 1796748357000
-    },
-    {
       "id": "https://www.bbc.co.uk/sport/formula1/articles/c60735md0jrpo?at_medium=RSS&at_campaign=rss",
       "title": "Whatever happened to the diamond that went missing in F1 crash?",
       "snippet": "Whatever happened to the diamond that went missing after the Formula 1 car it was attached to crashed?",
@@ -201,6 +192,15 @@
       "source_name": "Motorsport",
       "image_url": "https://cdn-1.motorsport.com/images/amp/2wlK8n8Y/s6/max-verstappen-red-bull-racing-2.jpg",
       "published_at": 1796583886000
+    },
+    {
+      "id": "https://www.motorsport.com/f1/news/from-good-to-terrible-and-an-embarrassing-end-isack-hadjar-bemoans-red-bull-issue/10881080/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "title": "\"From good to terrible\" and an \"embarrassing\" end – Isack Hadjar collapses from pole due to Red Bull issue",
+      "snippet": "The Formula 1 Abu Dhabi Grand Prix did not turn out like anything Isack Hadjar had envisaged. The Frenchman capped a highly successful debut season at Red Bull with his first pole position on Saturday, but was unable to convert it into victory a day later.Hadjar lost the lead to Kimi Antonelli at the start and was passed by Max Verstappen not much later on the approach to Turn 12, which would ...Keep reading",
+      "link": "https://www.motorsport.com/f1/news/from-good-to-terrible-and-an-embarrassing-end-isack-hadjar-bemoans-red-bull-issue/10881080/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "source_name": "Motorsport",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/YMXbjyn2/s6/isack-hadjar-red-bull-racing.jpg",
+      "published_at": 1796576194000
     }
   ]
 }
