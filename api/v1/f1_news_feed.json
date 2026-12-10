@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "last_updated": "2026-12-10T00:02:30.175046Z",
+    "last_updated": "2026-12-10T00:32:26.462088Z",
     "total_news": 22
   },
   "news": [
@@ -21,6 +21,15 @@
       "source_name": "BBC Sport",
       "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/506c/live/e4fce9c0-f341-11f1-99a1-253766e7ad8b.jpg",
       "published_at": 1798212985000
+    },
+    {
+      "id": "https://www.motorsport.com/f1/news/lewis-hamiltons-untelevised-abu-dhabi-radio-what-the-hell-as-ferrari-strategy-cost-him-14-seconds/10881796/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "title": "Lewis Hamilton’s untelevised Abu Dhabi radio messages revealed as VSC cost him 14 seconds",
+      "snippet": "Lewis Hamilton kept his post-race media tone measured at Yas Marina, but untelevised team radio from Sunday’s 2026 Abu Dhabi Grand Prix reveals just how sharply Ferrari’s strategy timing stung inside the cockpit.Starting sixth, Hamilton ran a competitive opening half in his SF-26, pitting from softs to mediums on Lap 16 before Ferrari called him in for his second and final stop on Lap 36 ...Keep reading",
+      "link": "https://www.motorsport.com/f1/news/lewis-hamiltons-untelevised-abu-dhabi-radio-what-the-hell-as-ferrari-strategy-cost-him-14-seconds/10881796/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "source_name": "Motorsport",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/6DGgZX7Y/s6/lewis-hamilton-ferrari-a10881796-b704-2.jpg",
+      "published_at": 1796862402000
     },
     {
       "id": "https://www.motorsport.com/f1/news/elon-musk-doubles-down-on-lewis-hamilton-row-where-are-they-starving-bro/10881805/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
@@ -75,15 +84,6 @@
       "source_name": "Motorsport",
       "image_url": "https://cdn-1.motorsport.com/images/amp/6n7b4bO0/s6/pitlane-atmosphere-2.jpg",
       "published_at": 1796818969000
-    },
-    {
-      "id": "https://www.autosport.com/f1/news/hamilton-abu-dhabi-gp-showed-leclerc-and-i-can-race-cleanly/10881721/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "title": "Hamilton: Abu Dhabi GP showed Leclerc and I can race cleanly",
-      "snippet": "Lewis Hamilton reckons the Abu Dhabi Grand Prix clearly showed that he can race fairly with his Ferrari Formula 1 team-mate Charles Leclerc, following several clashes in 2026.The seven-time world champion finished sixth at Yas Marina on Sunday and one spot above Leclerc, after both successfully obeyed team orders from lap 47 until the end of the 57-tour contest.It started with Leclerc ...Keep reading",
-      "link": "https://www.autosport.com/f1/news/hamilton-abu-dhabi-gp-showed-leclerc-and-i-can-race-cleanly/10881721/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "source_name": "Autosport",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/2jEAJZq0/s6/lewis-hamilton-ferrari.jpg",
-      "published_at": 1796810818000
     },
     {
       "id": "https://www.bbc.co.uk/sport/formula1/articles/c574pje0p2v8o?at_medium=RSS&at_campaign=rss",
