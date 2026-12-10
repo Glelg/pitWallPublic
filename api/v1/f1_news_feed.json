@@ -1,9 +1,18 @@
 {
   "metadata": {
-    "last_updated": "2026-12-10T16:02:38.739480Z",
+    "last_updated": "2026-12-10T16:32:36.596824Z",
     "total_news": 22
   },
   "news": [
+    {
+      "id": "https://www.motorsport.com/f1/news/official-aston-martin-announces-jonathan-wheatley-as-new-f1-team-principal/10882045/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "title": "Official: Aston Martin announces Jonathan Wheatley as new F1 team principal",
+      "snippet": "It had been on the cards for a long time in the Formula 1 paddock, but was officially confirmed on Thursday: Jonathan Wheatley is Aston Martin’s new team principal.Motorsport.com revealed back in March that Adrian Newey was to step down from his role as Aston’s team boss in order to focus on technical matters, with Wheatley set to replace him. Wheatley’s Audi exit was announced the next ...Keep reading",
+      "link": "https://www.motorsport.com/f1/news/official-aston-martin-announces-jonathan-wheatley-as-new-f1-team-principal/10882045/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "source_name": "Motorsport",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/2wlEjzbY/s6/jonathan-wheatley-team-princip.jpg",
+      "published_at": 1796920149000
+    },
     {
       "id": "https://www.skysports.com/f1/news/12433/13622289/f1s-return-to-v8-engines-for-2030-season-made-official-as-fresh-details-including-overtake-mode-revealed-by-fia",
       "title": "Fresh details of future F1 engines revealed as V8 return made official",
@@ -96,8 +105,8 @@
     },
     {
       "id": "https://www.motorsport.com/f1/news/why-max-verstappen-is-skipping-daytona-test-before-rolex-24-debut/10881960/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "title": "Why Max Verstappen is skipping Daytona test before Rolex 24 debut",
-      "snippet": "The No. 03 Verstappen Racing Mercedes-AMG GT3 was unveiled on Wednesday in blue and silver colours styled on Red Bull's drinks cans.While it is due to run at the official two-day IMSA test in the hands of his team-mates, Jules Gounon and Dani Juncadella, Verstappen will be heading into his Rolex 24 debut without taking part in testing.After finishing the 2026 Formula 1 season second in the ...Keep reading",
+      "title": "Why Max Verstappen is skipping this week's Daytona test before Rolex 24 debut",
+      "snippet": "The No. 03 Verstappen Racing Mercedes-AMG GT3 was unveiled on Wednesday in blue and silver colours styled on Red Bull's drinks cans.While it is due to run at the official two-day IMSA test in the hands of his team-mates, Jules Gounon and Dani Juncadella, Verstappen will be heading into his Rolex 24 debut without taking part in this week's testing.After finishing the 2026 Formula 1 season ...Keep reading",
       "link": "https://www.motorsport.com/f1/news/why-max-verstappen-is-skipping-daytona-test-before-rolex-24-debut/10881960/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
       "source_name": "Motorsport",
       "image_url": "https://cdn-1.motorsport.com/images/amp/Y9lNOEx2/s6/max-verstappen-red-bull-racing-a10881960-b708-2.jpg",
@@ -192,15 +201,6 @@
       "source_name": "Motorsport",
       "image_url": "https://cdn-1.motorsport.com/images/amp/6n7b4bO0/s6/pitlane-atmosphere-2.jpg",
       "published_at": 1796818969000
-    },
-    {
-      "id": "https://www.autosport.com/f1/news/hamilton-abu-dhabi-gp-showed-leclerc-and-i-can-race-cleanly/10881721/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "title": "Hamilton: Abu Dhabi GP showed Leclerc and I can race cleanly",
-      "snippet": "Lewis Hamilton reckons the Abu Dhabi Grand Prix clearly showed that he can race fairly with his Ferrari Formula 1 team-mate Charles Leclerc, following several clashes in 2026.The seven-time world champion finished sixth at Yas Marina on Sunday and one spot above Leclerc, after both successfully obeyed team orders from lap 47 until the end of the 57-tour contest.It started with Leclerc ...Keep reading",
-      "link": "https://www.autosport.com/f1/news/hamilton-abu-dhabi-gp-showed-leclerc-and-i-can-race-cleanly/10881721/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "source_name": "Autosport",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/2jEAJZq0/s6/lewis-hamilton-ferrari.jpg",
-      "published_at": 1796810818000
     }
   ]
 }
