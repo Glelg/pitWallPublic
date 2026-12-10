@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "last_updated": "2026-12-10T13:02:29.147479Z",
+    "last_updated": "2026-12-10T13:32:31.737414Z",
     "total_news": 22
   },
   "news": [
@@ -21,6 +21,33 @@
       "source_name": "Motorsport",
       "image_url": "https://cdn-1.motorsport.com/images/amp/6Al7yvNY/s6/lewis-hamilton-mercedes-f1-2.jpg",
       "published_at": 1796904463000
+    },
+    {
+      "id": "https://www.motorsport.com/f1/news/rival-f1-teams-to-run-the-2027-london-marathon-for-charity/10882014/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "title": "Rival F1 teams to run the 2027 London Marathon for charity",
+      "snippet": "Formula 1's 11 teams will be racing against each other in the 2027 London Marathon on Saturday 24 April to raise money for charity.Under the banner Racing Rivals Running Together, people representing each team, the commercial rights holder and the governing body will tackle the 2027 Double TCS London Marathon.The F1 group will be raising money for the Grand Prix Trust and the Brain & Spine ...Keep reading",
+      "link": "https://www.motorsport.com/f1/news/rival-f1-teams-to-run-the-2027-london-marathon-for-charity/10882014/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "source_name": "Motorsport",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/6VyKNlVY/s6/race-start-qatar-gp-a10882014-b708-2.jpg",
+      "published_at": 1796909261000
+    },
+    {
+      "id": "https://www.motorsport.com/f1/news/abu-dhabi-grand-prix-sets-new-attendance-record-for-second-consecutive-year/10882011/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "title": "Abu Dhabi Grand Prix sets new attendance record for second consecutive year",
+      "snippet": "The Abu Dhabi Grand Prix broke its own attendance record for the second year last weekend, with organiser Ethara putting the crowd at the Yas Marina Circuit at 205,000 across four days.That beats the 203,000 who watched last year's three-way title decider between McLaren's Lando Norris and Oscar Piastri and Red Bull's Max Verstappen, which was a record of its own and up from 192,000 in ...Keep reading",
+      "link": "https://www.motorsport.com/f1/news/abu-dhabi-grand-prix-sets-new-attendance-record-for-second-consecutive-year/10882011/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "source_name": "Motorsport",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/6O7zV1P6/s6/oscar-piastri-mclaren-a10882011-b708-2.jpg",
+      "published_at": 1796908349000
+    },
+    {
+      "id": "https://www.motorsport.com/f1/news/why-sergio-perez-will-end-his-f1-career-in-2029/10881936/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "title": "\"This is my last contract\" – Why Sergio Perez will end his F1 career in 2029",
+      "snippet": "Bucking the trend for drivers trying to stay on into their fourth decade, Cadillac driver Sergio Perez will not seek to remain in Formula 1 beyond his current contract.Ahead of this year's Mexico Grand Prix, Perez announced an extension which will take him to the end of the 2029 season.But it will then be very much \"three and done\", as Perez revealed in a round-table interview with select ...Keep reading",
+      "link": "https://www.motorsport.com/f1/news/why-sergio-perez-will-end-his-f1-career-in-2029/10881936/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "source_name": "Motorsport",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/6Alvv7oY/s6/sergio-perez-cadillac-racing.jpg",
+      "published_at": 1796907602000
     },
     {
       "id": "https://www.motorsport.com/f1/news/lewis-hamilton-reveals-the-health-fix-that-made-him-two-and-a-half-years-younger/10882006/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
@@ -174,33 +201,6 @@
       "source_name": "Sky Sports",
       "image_url": "https://e2.365dm.com/26/12/1920x1080/skysports-f1-formula-one-hamilton_7427861.jpg?20261208130414",
       "published_at": 1796796000000
-    },
-    {
-      "id": "https://www.bbc.co.uk/sport/formula1/articles/cr62p68j4ve0o?at_medium=RSS&at_campaign=rss",
-      "title": "McLaren seek to overturn Norris penalty which cost team £7.7m",
-      "snippet": "McLaren have launched an official attempt to overturn the penalty imposed on Lando Norris in Sunday's Abu Dhabi Grand Prix.",
-      "link": "https://www.bbc.co.uk/sport/formula1/articles/cr62p68j4ve0o?at_medium=RSS&at_campaign=rss",
-      "source_name": "BBC Sport",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b31d/live/65cd4380-f345-11f1-85b3-b3e77eab7443.jpg",
-      "published_at": 1796763235000
-    },
-    {
-      "id": "https://www.bbc.co.uk/sport/formula1/articles/cxyvd2n44mjzo?at_medium=RSS&at_campaign=rss",
-      "title": "Hamilton to keep speaking up despite Musk's 'hypocrite' comment",
-      "snippet": "Lewis Hamilton says he will continue to speak up about wealth inequality and injustice after Elon Musk brands him a 'hypocrite'.",
-      "link": "https://www.bbc.co.uk/sport/formula1/articles/cxyvd2n44mjzo?at_medium=RSS&at_campaign=rss",
-      "source_name": "BBC Sport",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/909c/live/a7692c90-f35a-11f1-87c6-37b8b8efec97.jpg",
-      "published_at": 1796772669000
-    },
-    {
-      "id": "https://www.bbc.co.uk/sport/formula1/articles/c60735md0jrpo?at_medium=RSS&at_campaign=rss",
-      "title": "Whatever happened to the diamond that went missing in F1 crash?",
-      "snippet": "Whatever happened to the diamond that went missing after the Formula 1 car it was attached to crashed?",
-      "link": "https://www.bbc.co.uk/sport/formula1/articles/c60735md0jrpo?at_medium=RSS&at_campaign=rss",
-      "source_name": "BBC Sport",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d8b0/live/da7ae610-deaa-11f1-8253-3f203a001288.jpg",
-      "published_at": 1794550340000
     }
   ]
 }
