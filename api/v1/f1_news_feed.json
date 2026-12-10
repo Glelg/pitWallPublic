@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "last_updated": "2026-12-10T04:32:31.157514Z",
+    "last_updated": "2026-12-10T05:02:40.516313Z",
     "total_news": 22
   },
   "news": [
@@ -185,15 +185,6 @@
       "published_at": 1796735122000
     },
     {
-      "id": "https://www.skysports.com/f1/news/12433/13621228/mclaren-boss-andrea-stella-reveals-how-gianpiero-lambiases-championship-experience-will-be-used-following-red-bull-exit",
-      "title": "Stella reveals how McLaren will use Lambiase's 'championship experience'",
-      "snippet": "McLaren boss Andrea Stella has revealed details of the role Gianpiero Lambiase will take on when he completes his switch from Red Bull next year.",
-      "link": "https://www.skysports.com/f1/news/12433/13621228/mclaren-boss-andrea-stella-reveals-how-gianpiero-lambiases-championship-experience-will-be-used-following-red-bull-exit",
-      "source_name": "Sky Sports",
-      "image_url": "https://e1.365dm.com/26/12/1920x1080/skysports-gianpiero-lambiase_7427136.jpg?20261207144512",
-      "published_at": 1796734800000
-    },
-    {
       "id": "https://www.bbc.co.uk/sport/formula1/articles/c60735md0jrpo?at_medium=RSS&at_campaign=rss",
       "title": "Whatever happened to the diamond that went missing in F1 crash?",
       "snippet": "Whatever happened to the diamond that went missing after the Formula 1 car it was attached to crashed?",
@@ -201,6 +192,15 @@
       "source_name": "BBC Sport",
       "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d8b0/live/da7ae610-deaa-11f1-8253-3f203a001288.jpg",
       "published_at": 1794550340000
+    },
+    {
+      "id": "https://www.skysports.com/f1/news/12433/13621156/mclaren-weighing-up-right-of-review-challenge-after-lando-norris-abu-dhabi-gp-penalty-cost-third-in-constructors-championship",
+      "title": "McLaren weighing up possible penalty challenge",
+      "snippet": "McLaren have said they are considering the possibility of launching a right of review challenge against the decision to award Lando Norris a post-race penalty in the Abu Dhabi Grand Prix which cost them third place to Red Bull in F1's Constructors' Championship.",
+      "link": "https://www.skysports.com/f1/news/12433/13621156/mclaren-weighing-up-right-of-review-challenge-after-lando-norris-abu-dhabi-gp-penalty-cost-third-in-constructors-championship",
+      "source_name": "Sky Sports",
+      "image_url": "https://e2.365dm.com/26/12/1920x1080/skysports-mclaren-lando-norris_7427005.jpg?20261207120458",
+      "published_at": 1796643420000
     }
   ]
 }
