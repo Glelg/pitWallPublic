@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "last_updated": "2026-12-10T09:02:34.648028Z",
+    "last_updated": "2026-12-10T09:32:30.855132Z",
     "total_news": 22
   },
   "news": [
@@ -12,6 +12,15 @@
       "source_name": "BBC Sport",
       "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/506c/live/e4fce9c0-f341-11f1-99a1-253766e7ad8b.jpg",
       "published_at": 1798212985000
+    },
+    {
+      "id": "https://www.autosport.com/f1/news/quite-obvious-where-ferrari-must-improve-for-f1-2027-vasseur/10881931/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "title": "\"Quite obvious\" where Ferrari must improve for F1 2027 - Vasseur",
+      "snippet": "Fred Vaseur has claimed “it’s quite obvious” which weaknesses Ferrari needs to improve for the 2027 Formula 1 season because the transition is much easier than in 2026.This year F1 introduced its latest regulation overhaul with significant changes to both the chassis and power unit, meaning teams were quite blind when developing their 2026 cars.But the process for 2027 has been ...Keep reading",
+      "link": "https://www.autosport.com/f1/news/quite-obvious-where-ferrari-must-improve-for-f1-2027-vasseur/10881931/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "source_name": "Autosport",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/2wlK8VVY/s6/charles-leclerc-ferrari-2.jpg",
+      "published_at": 1796894014000
     },
     {
       "id": "https://www.skysports.com/f1/news/12433/13621278/fernando-alonso-reveals-who-he-ranks-alongside-himself-among-f1s-top-four-drivers-following-2026-season",
@@ -192,15 +201,6 @@
       "source_name": "Motorsport",
       "image_url": "https://cdn-1.motorsport.com/images/amp/2wlK8n8Y/s6/max-verstappen-red-bull-racing-2.jpg",
       "published_at": 1796583886000
-    },
-    {
-      "id": "https://www.motorsport.com/f1/news/from-good-to-terrible-and-an-embarrassing-end-isack-hadjar-bemoans-red-bull-issue/10881080/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "title": "\"From good to terrible\" and an \"embarrassing\" end – Isack Hadjar collapses from pole due to Red Bull issue",
-      "snippet": "The Formula 1 Abu Dhabi Grand Prix did not turn out like anything Isack Hadjar had envisaged. The Frenchman capped a highly successful debut season at Red Bull with his first pole position on Saturday, but was unable to convert it into victory a day later.Hadjar lost the lead to Kimi Antonelli at the start and was passed by Max Verstappen not much later on the approach to Turn 12, which would ...Keep reading",
-      "link": "https://www.motorsport.com/f1/news/from-good-to-terrible-and-an-embarrassing-end-isack-hadjar-bemoans-red-bull-issue/10881080/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "source_name": "Motorsport",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/YMXbjyn2/s6/isack-hadjar-red-bull-racing.jpg",
-      "published_at": 1796576194000
     }
   ]
 }
