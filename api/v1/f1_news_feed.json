@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "last_updated": "2026-12-10T14:02:28.165153Z",
+    "last_updated": "2026-12-10T14:32:35.156936Z",
     "total_news": 22
   },
   "news": [
@@ -21,6 +21,15 @@
       "source_name": "Motorsport",
       "image_url": "https://cdn-1.motorsport.com/images/amp/6Al7yvNY/s6/lewis-hamilton-mercedes-f1-2.jpg",
       "published_at": 1796904463000
+    },
+    {
+      "id": "https://www.motorsport.com/f1/news/max-verstappens-abu-dhabi-radio-i-might-have-to-retire-the-car/10881906/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "title": "Max Verstappen team radio radio reveals retirement threat ahead of Abu Dhabi GP victory",
+      "snippet": "Max Verstappen’s penultimate-lap triumph at Yas Marina looked effortless from the outside, yet team radio from the Abu Dhabi Grand Prix reveals just how close his final race with Gianpiero Lambiase came to ending in the garage.Trouble surfaced early. Starting fourth before climbing to second on the first lap, Verstappen reported severe front-right wear by Lap 10 - calling it \"awful balance ...Keep reading",
+      "link": "https://www.motorsport.com/f1/news/max-verstappens-abu-dhabi-radio-i-might-have-to-retire-the-car/10881906/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "source_name": "Motorsport",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/63QaR182/s6/max-verstappen-red-bull-racing-a10881906-b707-2.jpg",
+      "published_at": 1796913002000
     },
     {
       "id": "https://www.motorsport.com/f1/news/inside-mercedes-new-15000sq-ft-abu-dhabi-f1-club-designed-by-restoration-hardware/10882018/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
@@ -192,15 +201,6 @@
       "source_name": "BBC Sport",
       "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2f52/live/933213b0-f1a0-11f1-b840-d5fc1d3f36fd.jpg",
       "published_at": 1796801268000
-    },
-    {
-      "id": "https://www.skysports.com/f1/news/12433/13621461/f1-driver-ratings-kimi-antonelli-max-verstappen-lando-norris-lewis-hamilton-and-rest-of-2026-formula-1-grid-rated",
-      "title": "F1 Driver Ratings: Who starred and who struggled in 2026?",
-      "snippet": "Who starred and who struggled in Formula 1 2026? Running through the grid in final Drivers' Championship order, see how this year's stars are rated for their performances...",
-      "link": "https://www.skysports.com/f1/news/12433/13621461/f1-driver-ratings-kimi-antonelli-max-verstappen-lando-norris-lewis-hamilton-and-rest-of-2026-formula-1-grid-rated",
-      "source_name": "Sky Sports",
-      "image_url": "https://e2.365dm.com/26/12/1920x1080/skysports-f1-formula-one-hamilton_7427861.jpg?20261208130414",
-      "published_at": 1796796000000
     }
   ]
 }
