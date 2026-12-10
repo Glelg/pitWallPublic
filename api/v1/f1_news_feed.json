@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "last_updated": "2026-12-10T10:32:32.389528Z",
+    "last_updated": "2026-12-10T11:02:31.072921Z",
     "total_news": 22
   },
   "news": [
@@ -12,6 +12,24 @@
       "source_name": "BBC Sport",
       "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/506c/live/e4fce9c0-f341-11f1-99a1-253766e7ad8b.jpg",
       "published_at": 1798212985000
+    },
+    {
+      "id": "https://www.motorsport.com/f1/news/red-bulls-laurent-mekies-calls-mclarens-abu-dhabi-one-stop-very-ballsy/10881909/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "title": "Red Bull’s Laurent Mekies calls McLaren’s Abu Dhabi one-stop “very ballsy”",
+      "snippet": "Red Bull and McLaren may be locked in an off-track dispute over third place in the 2026 constructors’ championship, but team principal Laurent Mekies had nothing but respect for how Woking played its hand at Yas Marina.Arriving in Abu Dhabi deadlocked on 456 points, with Red Bull ahead on countback courtesy of Max Verstappen’s four prior victories to Lando Norris’s three, McLaren faced ...Keep reading",
+      "link": "https://www.motorsport.com/f1/news/red-bulls-laurent-mekies-calls-mclarens-abu-dhabi-one-stop-very-ballsy/10881909/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "source_name": "Motorsport",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/25dL5g90/s6/oscar-piastri-mclaren-max-vers-a10881909-b707-2.jpg",
+      "published_at": 1796899900000
+    },
+    {
+      "id": "https://www.motorsport.com/f1/news/why-max-verstappen-is-skipping-daytona-test-before-rolex-24-debut/10881960/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "title": "Why Max Verstappen is skipping Daytona test before Rolex 24 debut",
+      "snippet": "The No. 03 Verstappen Racing Mercedes-AMG GT3 was unveiled on Wednesday in blue and silver colours styled on Red Bull's drinks cans.While it is due to run at the official two-day IMSA test in the hands of his team-mates, Jules Gounon and Dani Juncadella, Verstappen will be heading into his Rolex 24 debut without taking part in testing.After finishing the 2026 Formula 1 season second in the ...Keep reading",
+      "link": "https://www.motorsport.com/f1/news/why-max-verstappen-is-skipping-daytona-test-before-rolex-24-debut/10881960/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "source_name": "Motorsport",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/Y9lNOEx2/s6/max-verstappen-red-bull-racing-a10881960-b708-2.jpg",
+      "published_at": 1796899362000
     },
     {
       "id": "https://www.autosport.com/f1/news/quite-obvious-where-ferrari-must-improve-for-f1-2027-vasseur/10881931/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
@@ -39,15 +57,6 @@
       "source_name": "BBC Sport",
       "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3e15/live/3b269be0-f3cc-11f1-b69c-7967aa6eaa8e.jpg",
       "published_at": 1796885772000
-    },
-    {
-      "id": "https://www.autosport.com/f1/news/fia-sets-date-for-mclarens-right-of-review-on-lando-norris-f1-abu-dhabi-gp-penalty/10881855/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "title": "FIA sets date for McLaren's right of review on Norris Abu Dhabi GP penalty",
-      "snippet": "The FIA has confirmed it has received McLaren's right of review petition regarding Lando Norris' five-second Abu Dhabi Grand Prix penalty and will hold a hearing on Friday 11 December.Norris finished fourth at Yas Marina but was handed a five-second penalty for cutting the track in his battle with Mercedes driver George Russell. As a result, Russell jumped above him in the final result ...Keep reading",
-      "link": "https://www.autosport.com/f1/news/fia-sets-date-for-mclarens-right-of-review-on-lando-norris-f1-abu-dhabi-gp-penalty/10881855/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "source_name": "Autosport",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/YN7v5Qm6/s6/lando-norris-mclaren-2.jpg",
-      "published_at": 1796837141000
     },
     {
       "id": "https://www.motorsport.com/f1/news/oscar-piastri-to-mclaren-engineer-in-untelevised-radio-get-me-in-front/10881792/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
@@ -104,15 +113,6 @@
       "published_at": 1796834649000
     },
     {
-      "id": "https://www.motorsport.com/imsa/news/max-verstappen-unveils-daytona-24-hours-livery/10881827/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "title": "Max Verstappen unveils Rolex 24 at Daytona livery",
-      "snippet": "Max Verstappen has unveiled the livery that will don his Mercedes-AMG GT3 for the 2027 Rolex 24 at Daytona.It comes a week after the four-time Formula 1 world champion announced his entry for the IMSA SportsCar Championship season opener on 28-31 January.Verstappen will compete in the GTD Pro category - the third-highest class after GTP and LMP2 - with Jules Gounon and Daniel Juncadella ...Keep reading",
-      "link": "https://www.motorsport.com/imsa/news/max-verstappen-unveils-daytona-24-hours-livery/10881827/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "source_name": "Motorsport",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/6DGgwV7Y/s6/si202612090012.jpg",
-      "published_at": 1796833101000
-    },
-    {
       "id": "https://www.motorsport.com/f1/news/george-russell-buoyed-by-late-form-in-f1-2026-even-if-results-dont-show/10881756/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
       "title": "George Russell buoyed by late form in F1 2026 – even if results don't show",
       "snippet": "George Russell reckons his progress in the final five races of a very poor 2026 Formula 1 season has been masked by the pecking order ‘closing up’.The Mercedes driver finished third in the 2026 standings and a damning 148 points behind his championship-winning team-mate Kimi Antonelli, with Red Bull’s Max Verstappen in second.Russell was dealt blow after blow for much of the year ...Keep reading",
@@ -149,6 +149,15 @@
       "published_at": 1796796000000
     },
     {
+      "id": "https://www.bbc.co.uk/sport/formula1/articles/cr62p68j4ve0o?at_medium=RSS&at_campaign=rss",
+      "title": "McLaren seek to overturn Norris penalty which cost team £7.7m",
+      "snippet": "McLaren have launched an official attempt to overturn the penalty imposed on Lando Norris in Sunday's Abu Dhabi Grand Prix.",
+      "link": "https://www.bbc.co.uk/sport/formula1/articles/cr62p68j4ve0o?at_medium=RSS&at_campaign=rss",
+      "source_name": "BBC Sport",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b31d/live/65cd4380-f345-11f1-85b3-b3e77eab7443.jpg",
+      "published_at": 1796763235000
+    },
+    {
       "id": "https://www.bbc.co.uk/sport/formula1/articles/cxyvd2n44mjzo?at_medium=RSS&at_campaign=rss",
       "title": "Hamilton to keep speaking up despite Musk's 'hypocrite' comment",
       "snippet": "Lewis Hamilton says he will continue to speak up about wealth inequality and injustice after Elon Musk brands him a 'hypocrite'.",
@@ -183,15 +192,6 @@
       "source_name": "Motorsport",
       "image_url": "https://cdn-1.motorsport.com/images/amp/YBVjRgJY/s6/george-russell-mercedes-andrea-a10879857-b708-3.jpg",
       "published_at": 1796660754000
-    },
-    {
-      "id": "https://www.motorsport.com/f1/news/winners-and-losers-from-f1s-absorbing-abu-dhabi-season-finale/10881123/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "title": "Winners and losers from F1's absorbing Abu Dhabi GP season finale",
-      "snippet": "While Formula 1 2026's biggest prizes had already been handed out, the Abu Dhabi Grand Prix finale delivered perhaps Yas Marina's finest edition yet to send off a gruelling 23-race campaign with one last bang.The Yas Marina circuit is not known for its scintillating action or deep strategic opportunities, but the recipe was just right for the final race of 2026 thanks to the validity of both ...Keep reading",
-      "link": "https://www.motorsport.com/f1/news/winners-and-losers-from-f1s-absorbing-abu-dhabi-season-finale/10881123/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "source_name": "Motorsport",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/2wlK8n8Y/s6/max-verstappen-red-bull-racing-2.jpg",
-      "published_at": 1796583886000
     },
     {
       "id": "https://www.autosport.com/f1/news/f1-abu-dhabi-gp-qualifying-report/10880692/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
