@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "last_updated": "2026-12-10T13:32:31.737414Z",
+    "last_updated": "2026-12-10T14:02:28.165153Z",
     "total_news": 22
   },
   "news": [
@@ -23,6 +23,15 @@
       "published_at": 1796904463000
     },
     {
+      "id": "https://www.motorsport.com/f1/news/inside-mercedes-new-15000sq-ft-abu-dhabi-f1-club-designed-by-restoration-hardware/10882018/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "title": "Inside Mercedes' new 15,000sq ft Abu Dhabi F1 club designed by Restoration Hardware",
+      "snippet": "Mercedes ended its title-winning 2026 Formula 1 season with a new home for its guests at the Yas Marina Circuit, after luxury furniture brand Restoration Hardware (RH) redesigned the team's Abu Dhabi Club.The space covered 15,000 square feet and took up a whole level of the Paddock Club building, with a terrace that provided guests with views down the main straight into Turn 1 and into the pit ...Keep reading",
+      "link": "https://www.motorsport.com/f1/news/inside-mercedes-new-15000sq-ft-abu-dhabi-f1-club-designed-by-restoration-hardware/10882018/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "source_name": "Motorsport",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/YN7vObP6/s6/andrea-kimi-antonelli-mercedes-a10882018-b708-2.jpg",
+      "published_at": 1796910150000
+    },
+    {
       "id": "https://www.motorsport.com/f1/news/rival-f1-teams-to-run-the-2027-london-marathon-for-charity/10882014/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
       "title": "Rival F1 teams to run the 2027 London Marathon for charity",
       "snippet": "Formula 1's 11 teams will be racing against each other in the 2027 London Marathon on Saturday 24 April to raise money for charity.Under the banner Racing Rivals Running Together, people representing each team, the commercial rights holder and the governing body will tackle the 2027 Double TCS London Marathon.The F1 group will be raising money for the Grand Prix Trust and the Brain & Spine ...Keep reading",
@@ -30,15 +39,6 @@
       "source_name": "Motorsport",
       "image_url": "https://cdn-1.motorsport.com/images/amp/6VyKNlVY/s6/race-start-qatar-gp-a10882014-b708-2.jpg",
       "published_at": 1796909261000
-    },
-    {
-      "id": "https://www.motorsport.com/f1/news/abu-dhabi-grand-prix-sets-new-attendance-record-for-second-consecutive-year/10882011/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "title": "Abu Dhabi Grand Prix sets new attendance record for second consecutive year",
-      "snippet": "The Abu Dhabi Grand Prix broke its own attendance record for the second year last weekend, with organiser Ethara putting the crowd at the Yas Marina Circuit at 205,000 across four days.That beats the 203,000 who watched last year's three-way title decider between McLaren's Lando Norris and Oscar Piastri and Red Bull's Max Verstappen, which was a record of its own and up from 192,000 in ...Keep reading",
-      "link": "https://www.motorsport.com/f1/news/abu-dhabi-grand-prix-sets-new-attendance-record-for-second-consecutive-year/10882011/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "source_name": "Motorsport",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/6O7zV1P6/s6/oscar-piastri-mclaren-a10882011-b708-2.jpg",
-      "published_at": 1796908349000
     },
     {
       "id": "https://www.motorsport.com/f1/news/why-sergio-perez-will-end-his-f1-career-in-2029/10881936/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
