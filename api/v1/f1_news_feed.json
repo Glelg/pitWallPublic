@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "last_updated": "2026-12-10T04:02:41.465854Z",
+    "last_updated": "2026-12-10T04:32:31.157514Z",
     "total_news": 22
   },
   "news": [
@@ -194,13 +194,13 @@
       "published_at": 1796734800000
     },
     {
-      "id": "https://www.bbc.co.uk/sport/formula1/articles/cm1j62r12e51o?at_medium=RSS&at_campaign=rss",
-      "title": "F1 prospect, 16, signals change in McLaren focus",
-      "snippet": "McLaren are focusing on younger driving talent and view 16-year-old Dries van Langendonck as their next likely candidate for a Formula 1 seat.",
-      "link": "https://www.bbc.co.uk/sport/formula1/articles/cm1j62r12e51o?at_medium=RSS&at_campaign=rss",
+      "id": "https://www.bbc.co.uk/sport/formula1/articles/c60735md0jrpo?at_medium=RSS&at_campaign=rss",
+      "title": "Whatever happened to the diamond that went missing in F1 crash?",
+      "snippet": "Whatever happened to the diamond that went missing after the Formula 1 car it was attached to crashed?",
+      "link": "https://www.bbc.co.uk/sport/formula1/articles/c60735md0jrpo?at_medium=RSS&at_campaign=rss",
       "source_name": "BBC Sport",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7476/live/c25656a0-f2fa-11f1-b2f5-7586a7efd2e4.jpg",
-      "published_at": 1796732590000
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d8b0/live/da7ae610-deaa-11f1-8253-3f203a001288.jpg",
+      "published_at": 1794550340000
     }
   ]
 }
