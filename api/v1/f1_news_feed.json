@@ -1,9 +1,18 @@
 {
   "metadata": {
-    "last_updated": "2026-12-11T14:02:31.815196Z",
+    "last_updated": "2026-12-11T14:32:36.252250Z",
     "total_news": 22
   },
   "news": [
+    {
+      "id": "https://www.motorsport.com/f1/news/guenther-steiner-urges-oscar-piastri-to-put-himself-on-the-f1-driver-market/10882263/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "title": "Guenther Steiner urges Oscar Piastri to put himself on the F1 driver market",
+      "snippet": "Former Haas Formula 1 team principal Guenther Steiner urged Oscar Piastri to put himself on the driver market, arguing that McLaren's strategy in Abu Dhabi cost him a first win of the season.Piastri finished second at the Yas Marina Circuit, beaten by Max Verstappen's penultimate-lap pass, after the Woking outfit left him behind Lando Norris for several laps despite Piastri's pleas over the ...Keep reading",
+      "link": "https://www.motorsport.com/f1/news/guenther-steiner-urges-oscar-piastri-to-put-himself-on-the-f1-driver-market/10882263/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "source_name": "Motorsport",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/YE9E87MY/s6/oscar-piastri-mclaren-a10882263-b706-2.jpg",
+      "published_at": 1796998053000
+    },
     {
       "id": "https://www.motorsport.com/f1/news/why-kimi-antonelli-failed-to-win-in-abu-dhabi/10882200/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
       "title": "The three factors that stopped Kimi Antonelli from winning the F1 Abu Dhabi GP",
@@ -192,15 +201,6 @@
       "source_name": "BBC Sport",
       "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3e15/live/3b269be0-f3cc-11f1-b69c-7967aa6eaa8e.jpg",
       "published_at": 1796885772000
-    },
-    {
-      "id": "https://www.motorsport.com/f1/news/oscar-piastri-to-mclaren-engineer-in-untelevised-radio-get-me-in-front/10881792/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "title": "Oscar Piastri to McLaren engineer in untelevised radio: “Get me in front”",
-      "snippet": "Oscar Piastri kept his composure in front of the post-race microphones at Yas Marina, but untelevised team radio from Sunday’s Abu Dhabi Grand Prix paints a far tenser picture inside the cockpit.Running an ambitious one-stop strategy from fifth on the grid, Piastri had built a 5.5-second lead over seventh-starting team-mate Lando Norris before Norris flat-spotted his right-front tyre locking ...Keep reading",
-      "link": "https://www.motorsport.com/f1/news/oscar-piastri-to-mclaren-engineer-in-untelevised-radio-get-me-in-front/10881792/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "source_name": "Motorsport",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/Y9lNO172/s6/oscar-piastri-mclaren-a10881792-b706-2.jpg",
-      "published_at": 1796862989000
     }
   ]
 }
