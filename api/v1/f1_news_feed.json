@@ -1,9 +1,18 @@
 {
   "metadata": {
-    "last_updated": "2026-12-11T19:32:23.834333Z",
+    "last_updated": "2026-12-11T20:02:27.263302Z",
     "total_news": 22
   },
   "news": [
+    {
+      "id": "https://www.motorsport.com/indycar/news/colton-herta-closes-the-door-on-formula-1-and-embraces-a-fresh-start-with-penske-indy-500-shot/10882339/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "title": "Colton Herta closes the door on Formula 1 and embraces a ‘fresh start’ with Penske Indy 500 shot",
+      "snippet": "After spending 2026 pursuing a path toward Formula 1, Herta is turning the page to a fresh start in the #22 Menards Chevrolet for Team Penske’s fourth entry in the 2027 Indianapolis 500. Rather than waiting on the sidelines in a reserve role, Herta is committing to racing—and aiming for a full-time IndyCar return in 2028. A Fresh Start andClosing the Door on F1During a small Team ...Keep reading",
+      "link": "https://www.motorsport.com/indycar/news/colton-herta-closes-the-door-on-formula-1-and-embraces-a-fresh-start-with-penske-indy-500-shot/10882339/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "source_name": "Motorsport",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/YE9E8x1Y/s6/colton-herta-java-house-grand-.jpg",
+      "published_at": 1797017816000
+    },
     {
       "id": "https://www.motorsport.com/f1/news/guenther-steiner-reveals-key-to-max-verstappen-and-gianpiero-lambiases-successful-partnership/10882278/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
       "title": "Guenther Steiner reveals key to Max Verstappen and Gianpiero Lambiase’s successful partnership",
@@ -192,15 +201,6 @@
       "source_name": "Motorsport",
       "image_url": "https://cdn-1.motorsport.com/images/amp/Y9lNOEx2/s6/max-verstappen-red-bull-racing-a10881960-b708-2.jpg",
       "published_at": 1796899362000
-    },
-    {
-      "id": "https://www.autosport.com/f1/news/quite-obvious-where-ferrari-must-improve-for-f1-2027-vasseur/10881931/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "title": "\"Quite obvious\" where Ferrari must improve for F1 2027 - Vasseur",
-      "snippet": "Fred Vaseur has claimed “it’s quite obvious” which weaknesses Ferrari needs to improve for the 2027 Formula 1 season because the transition is much easier than in 2026.This year F1 introduced its latest regulation overhaul with significant changes to both the chassis and power unit, meaning teams were quite blind when developing their 2026 cars.But the process for 2027 has been ...Keep reading",
-      "link": "https://www.autosport.com/f1/news/quite-obvious-where-ferrari-must-improve-for-f1-2027-vasseur/10881931/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "source_name": "Autosport",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/2wlK8VVY/s6/charles-leclerc-ferrari-2.jpg",
-      "published_at": 1796894014000
     }
   ]
 }
