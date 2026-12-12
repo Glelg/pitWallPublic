@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "last_updated": "2026-12-12T15:32:33.795737Z",
+    "last_updated": "2026-12-12T16:02:34.339799Z",
     "total_news": 22
   },
   "news": [
@@ -14,6 +14,33 @@
       "published_at": 1797074876000
     },
     {
+      "id": "https://www.motorsport.com/f1/news/toto-wolff-hands-gift-to-fia-president-at-prize-giving-ceremony-in-china/10882478/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "title": "Toto Wolff hands gift to FIA president at prize giving ceremony in China",
+      "snippet": "Mercedes Formula 1 boss Toto Wolff was supposed to pick up a trophy at the FIA Awards in Shanghai.First, though, he had something to hand over himself: a used piston from the Mercedes engine that powered George Russell to victory in Singapore last year. The gift was for FIA president Mohammed Ben Sulayem, who was invited to read the inscription aloud.“In recognition of your extraordinary ...Keep reading",
+      "link": "https://www.motorsport.com/f1/news/toto-wolff-hands-gift-to-fia-president-at-prize-giving-ceremony-in-china/10882478/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "source_name": "Motorsport",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/6Al7KdGY/s6/toto-wolff-mercedes.jpg",
+      "published_at": 1797091247000
+    },
+    {
+      "id": "https://www.motorsport.com/f1/news/max-verstappens-end-of-season-surge-has-jacques-villeneuve-warning-f1-rivals/10882447/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "title": "Max Verstappen's end-of-season surge has Jacques Villeneuve warning F1 rivals",
+      "snippet": "1997 Formula 1 champion Jacques Villeneuve believes Max Verstappen's end to the 2026 season should worry the rest of the Formula 1 grid going into 2027.The Red Bull driver won five of the final eight grands prix, including last weekend's season finale in Abu Dhabi, to finish second in the championship despite a difficult start to the year for the Milton Keynes outfit.Speaking on Sky ...Keep reading",
+      "link": "https://www.motorsport.com/f1/news/max-verstappens-end-of-season-surge-has-jacques-villeneuve-warning-f1-rivals/10882447/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "source_name": "Motorsport",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/0mXykV56/s6/max-verstappen-red-bull-racing-a10882447-b707-2.jpg",
+      "published_at": 1797091202000
+    },
+    {
+      "id": "https://www.skysports.com/watch/video/13623021/kimi-antonelli-lifts-2026-f1-drivers-championship-trophy-at-fia-awards",
+      "title": "'This is just the beginning' - Antonelli receives his Drivers' Championship trophy",
+      "snippet": "Kimi Antonelli collects his 2026 F1 Drivers' Championship trophy at the FIA Awards, declaring 'this is just the beginning' as he pays tribute to the Mercedes team.",
+      "link": "https://www.skysports.com/watch/video/13623021/kimi-antonelli-lifts-2026-f1-drivers-championship-trophy-at-fia-awards",
+      "source_name": "Sky Sports",
+      "image_url": "https://e0.365dm.com/26/12/1920x1080/skysports-antonelli-f1_7431313.jpg?20261212154309",
+      "published_at": 1797089760000
+    },
+    {
       "id": "https://www.motorsport.com/f1/news/max-verstappens-simply-lovely-catchphrase-gets-its-own-topps-trading-card/10882445/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
       "title": "Max Verstappen's \"simply lovely\" catchphrase gets its own Topps trading card",
       "snippet": "Max Verstappen's fan-favourite team radio phrase has been turned into a collector's item.Trading card company Topps has revealed a signed Verstappen card inscribed with the words \"Simply Lovely\", which will be found in its upcoming Topps Composite Formula 1 set.\"Doesn't this look Simply Lovely? Find Max's 'Simply Lovely' card in Topps Composite F1, coming soon,\" Topps wrote on Instagram in ...Keep reading",
@@ -21,15 +48,6 @@
       "source_name": "Motorsport",
       "image_url": "https://cdn-1.motorsport.com/images/amp/0mXykV56/s6/max-verstappen-red-bull-racing-a10882445-b708-2.jpg",
       "published_at": 1797087901000
-    },
-    {
-      "id": "https://www.skysports.com/f1/news/12433/13622686/kimi-antonelli-collects-drivers-championship-trophy-for-2026-f1-title-win-at-fia-awards-with-mercedes-also-crowned",
-      "title": "Antonelli collects F1 championship trophy",
-      "snippet": "Kimi Antonelli was formally crowned as the 2026 world champion and collected the Drivers' Championship trophy at the end-of-year FIA Awards in Shanghai.",
-      "link": "https://www.skysports.com/f1/news/12433/13622686/kimi-antonelli-collects-drivers-championship-trophy-for-2026-f1-title-win-at-fia-awards-with-mercedes-also-crowned",
-      "source_name": "Sky Sports",
-      "image_url": "https://e1.365dm.com/26/12/1920x1080/skysports-kimi-antonelli_7431233.jpg?20261212150358",
-      "published_at": 1797087600000
     },
     {
       "id": "https://www.motorsport.com/f1/news/oscar-piastri-takes-scissors-to-mclaren-team-members-beard-in-end-of-season-weight-saving/10882440/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
@@ -183,24 +201,6 @@
       "source_name": "Motorsport",
       "image_url": "https://cdn-1.motorsport.com/images/amp/6grQ4pbY/s6/jonathan-wheatley-2.jpg",
       "published_at": 1796920149000
-    },
-    {
-      "id": "https://www.bbc.co.uk/sport/formula1/articles/c6vg2jdj55q4o?at_medium=RSS&at_campaign=rss",
-      "title": "Hamilton 'ecstatic' for Hadjar after stellar Abu Dhabi pole",
-      "snippet": "Lewis Hamilton says he is \"ecstatic\" to see Isack Hadjar take his first pole position in F1 at the season-closing Abu Dhabi Grand Prix.",
-      "link": "https://www.bbc.co.uk/sport/formula1/articles/c6vg2jdj55q4o?at_medium=RSS&at_campaign=rss",
-      "source_name": "BBC Sport",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fd37/live/84eb4460-f0d4-11f1-9e7a-2f3e6e7f1688.jpg",
-      "published_at": 1796494152000
-    },
-    {
-      "id": "https://www.bbc.co.uk/sport/formula1/articles/c60735md0jrpo?at_medium=RSS&at_campaign=rss",
-      "title": "Whatever happened to the diamond that went missing in F1 crash?",
-      "snippet": "Whatever happened to the diamond that went missing after the Formula 1 car it was attached to crashed?",
-      "link": "https://www.bbc.co.uk/sport/formula1/articles/c60735md0jrpo?at_medium=RSS&at_campaign=rss",
-      "source_name": "BBC Sport",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d8b0/live/da7ae610-deaa-11f1-8253-3f203a001288.jpg",
-      "published_at": 1794550340000
     }
   ]
 }
