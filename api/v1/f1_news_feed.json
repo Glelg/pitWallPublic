@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "last_updated": "2026-12-12T17:32:36.116638Z",
+    "last_updated": "2026-12-12T18:02:36.426977Z",
     "total_news": 22
   },
   "news": [
@@ -12,6 +12,15 @@
       "source_name": "BBC Sport",
       "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d37f/live/21b02a30-f617-11f1-9520-2f0ea40690d1.jpg",
       "published_at": 1797074876000
+    },
+    {
+      "id": "https://www.motorsport.com/f1/news/jacques-villeneuve-lewis-hamilton-has-taken-control-of-ferrari-from-charles-leclerc/10882481/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "title": "Jacques Villeneuve: Lewis Hamilton has taken control from Charles Leclerc at Ferrari",
+      "snippet": "1997 Formula 1 champion Jacques Villeneuve believes Lewis Hamilton has spent the final races of 2026 taking control of Ferrari from Charles Leclerc.The seven-time champion finished ahead of Leclerc in the drivers' championship for the first time since joining Ferrari in 2025, taking fifth on 283 points to Leclerc's 262, and the pair's battles on track have been one of the stories of the ...Keep reading",
+      "link": "https://www.motorsport.com/f1/news/jacques-villeneuve-lewis-hamilton-has-taken-control-of-ferrari-from-charles-leclerc/10882481/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "source_name": "Motorsport",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/YE9EmnMY/s6/charles-leclerc-ferrari-lewis-a10882481-b704-2.jpg",
+      "published_at": 1797098405000
     },
     {
       "id": "https://www.autosport.com/f1/news/early-race-debut-for-haas-f1-upside-down-rear-wing/10882488/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
@@ -30,15 +39,6 @@
       "source_name": "Motorsport",
       "image_url": "https://cdn-1.motorsport.com/images/amp/6Al7KdGY/s6/toto-wolff-mercedes.jpg",
       "published_at": 1797091247000
-    },
-    {
-      "id": "https://www.motorsport.com/f1/news/max-verstappens-end-of-season-surge-has-jacques-villeneuve-warning-f1-rivals/10882447/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "title": "Max Verstappen's end-of-season surge has Jacques Villeneuve warning F1 rivals",
-      "snippet": "1997 Formula 1 champion Jacques Villeneuve believes Max Verstappen's end to the 2026 season should worry the rest of the Formula 1 grid going into 2027.The Red Bull driver won five of the final eight grands prix, including last weekend's season finale in Abu Dhabi, to finish second in the championship despite a difficult start to the year for the Milton Keynes outfit.Speaking on Sky ...Keep reading",
-      "link": "https://www.motorsport.com/f1/news/max-verstappens-end-of-season-surge-has-jacques-villeneuve-warning-f1-rivals/10882447/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "source_name": "Motorsport",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/0mXykV56/s6/max-verstappen-red-bull-racing-a10882447-b707-2.jpg",
-      "published_at": 1797091202000
     },
     {
       "id": "https://www.skysports.com/watch/video/13623021/kimi-antonelli-lifts-2026-f1-drivers-championship-trophy-at-fia-awards",
@@ -122,15 +122,6 @@
       "published_at": 1797008402000
     },
     {
-      "id": "https://www.motorsport.com/f1/news/lewis-hamilton-explains-why-his-ferrari-f40-monza-arrival-was-a-200-metre-drive/10882287/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "title": "Lewis Hamilton explains why his Ferrari F40 Monza arrival was a 200-metre drive",
-      "snippet": "Seven-time Formula 1 champion Lewis Hamilton has explained that his eye-catching entrance at the Italian Grand Prix, behind the wheel of his Ferrari F40, involved only a very short drive.Hamilton arrived for Thursday media day at Monza on 3 September in the red supercar, dressed in a suit, tie, beret and long camel overcoat.Looking back on his biggest Ferrari moments in a video for GQ ...Keep reading",
-      "link": "https://www.motorsport.com/f1/news/lewis-hamilton-explains-why-his-ferrari-f40-monza-arrival-was-a-200-metre-drive/10882287/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "source_name": "Motorsport",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/6zoDAqe0/s6/lewis-hamilton-ferrari-a10882287-b708-2.jpg",
-      "published_at": 1797004802000
-    },
-    {
       "id": "https://www.bbc.co.uk/sport/formula1/articles/cm4gnyn2dwxeo?at_medium=RSS&at_campaign=rss",
       "title": "FIA orders Russia to close offices in occupied Ukraine",
       "snippet": "Russia is ordered to close offices of its automobile federation that have been opened in occupied parts of Ukraine.",
@@ -201,6 +192,15 @@
       "source_name": "Autosport",
       "image_url": "https://cdn-1.motorsport.com/images/amp/6grQp5lY/s6/andrea-kimi-antonelli-mercedes-2.jpg",
       "published_at": 1796981468000
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/formula1/articles/c6vg2jdj55q4o?at_medium=RSS&at_campaign=rss",
+      "title": "Hamilton 'ecstatic' for Hadjar after stellar Abu Dhabi pole",
+      "snippet": "Lewis Hamilton says he is \"ecstatic\" to see Isack Hadjar take his first pole position in F1 at the season-closing Abu Dhabi Grand Prix.",
+      "link": "https://www.bbc.co.uk/sport/formula1/articles/c6vg2jdj55q4o?at_medium=RSS&at_campaign=rss",
+      "source_name": "BBC Sport",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fd37/live/84eb4460-f0d4-11f1-9e7a-2f3e6e7f1688.jpg",
+      "published_at": 1796494152000
     }
   ]
 }
