@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "last_updated": "2026-12-12T12:32:24.143507Z",
+    "last_updated": "2026-12-12T13:02:28.464796Z",
     "total_news": 22
   },
   "news": [
@@ -12,6 +12,15 @@
       "source_name": "BBC Sport",
       "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d37f/live/21b02a30-f617-11f1-9520-2f0ea40690d1.jpg",
       "published_at": 1797074876000
+    },
+    {
+      "id": "https://www.motorsport.com/f1/news/f1-champion-kimi-antonelli-squeezes-in-gta-6-session-on-flight-to-fia-awards/10882438/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "title": "F1 champion Kimi Antonelli squeezes in \"GTA 6\" session on flight to FIA Awards",
+      "snippet": "Life as the 2026 Formula 1 world champion has kept Kimi Antonelli busy since the season came to an end, but this hasn't stopped him from squeeaing in some screen time on the biggest game of the year.A picture has gone viral as fans of the driver shared it on social media. It appears to show the 20-year-old playing Grand Theft Auto VI on board a private jet, using a portable screen-and-console ...Keep reading",
+      "link": "https://www.motorsport.com/f1/news/f1-champion-kimi-antonelli-squeezes-in-gta-6-session-on-flight-to-fia-awards/10882438/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "source_name": "Motorsport",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/0arEJor2/s6/andrea-kimi-antonelli-mercedes-a10882438-b708-2.jpg",
+      "published_at": 1797080239000
     },
     {
       "id": "https://www.autosport.com/f1/news/mclaren-questions-consistency-in-right-of-review-rejection/10882429/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
@@ -140,15 +149,6 @@
       "published_at": 1796920149000
     },
     {
-      "id": "https://www.skysports.com/f1/news/12433/13622289/f1s-return-to-v8-engines-for-2030-season-made-official-as-fresh-details-including-overtake-mode-revealed-by-fia",
-      "title": "Fresh details of future F1 engines revealed as V8 return made official",
-      "snippet": "The FIA has revealed fresh details of the engines that Formula 1 will run from 2030 after the return of V8s was rubber-stamped by the World Motor Sport Council.",
-      "link": "https://www.skysports.com/f1/news/12433/13622289/f1s-return-to-v8-engines-for-2030-season-made-official-as-fresh-details-including-overtake-mode-revealed-by-fia",
-      "source_name": "Sky Sports",
-      "image_url": "https://e2.365dm.com/26/12/1920x1080/skysports-f1-start-race-abu-dhabi-gp_7429557.jpg?20261210114758",
-      "published_at": 1796906100000
-    },
-    {
       "id": "https://www.bbc.co.uk/sport/formula1/articles/c6vg2jdj55q4o?at_medium=RSS&at_campaign=rss",
       "title": "Hamilton 'ecstatic' for Hadjar after stellar Abu Dhabi pole",
       "snippet": "Lewis Hamilton says he is \"ecstatic\" to see Isack Hadjar take his first pole position in F1 at the season-closing Abu Dhabi Grand Prix.",
@@ -167,6 +167,15 @@
       "published_at": 1794550340000
     },
     {
+      "id": "https://www.skysports.com/f1/news/12433/13622289/f1s-return-to-v8-engines-for-2030-season-made-official-as-fresh-details-including-overtake-mode-revealed-by-fia",
+      "title": "Fresh details of future F1 engines revealed as V8 return made official",
+      "snippet": "The FIA has revealed fresh details of the engines that Formula 1 will run from 2030 after the return of V8s was rubber-stamped by the World Motor Sport Council.",
+      "link": "https://www.skysports.com/f1/news/12433/13622289/f1s-return-to-v8-engines-for-2030-season-made-official-as-fresh-details-including-overtake-mode-revealed-by-fia",
+      "source_name": "Sky Sports",
+      "image_url": "https://e2.365dm.com/26/12/1920x1080/skysports-f1-start-race-abu-dhabi-gp_7429557.jpg?20261210114758",
+      "published_at": 1796906100000
+    },
+    {
       "id": "https://www.skysports.com/f1/news/12433/13621156/mclaren-weighing-up-right-of-review-challenge-after-lando-norris-abu-dhabi-gp-penalty-cost-third-in-constructors-championship",
       "title": "McLaren weighing up possible penalty challenge",
       "snippet": "McLaren have said they are considering the possibility of launching a right of review challenge against the decision to award Lando Norris a post-race penalty in the Abu Dhabi Grand Prix which cost them third place to Red Bull in F1's Constructors' Championship.",
@@ -183,15 +192,6 @@
       "source_name": "Motorsport",
       "image_url": "https://cdn-1.motorsport.com/images/amp/6Al7yvNY/s6/lewis-hamilton-mercedes-f1-2.jpg",
       "published_at": 1796904463000
-    },
-    {
-      "id": "https://www.motorsport.com/f1/news/lando-norris-f1-abu-dhabi-gp-penalty-was-straightforward-red-bull/10881504/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "title": "Lando Norris' F1 Abu Dhabi GP penalty was \"straightforward\" - Red Bull",
-      "snippet": "Red Bull boss Laurent Mekies reckons it was a “straightforward” decision to give Lando Norris a contentious five-second penalty at the Formula 1 Abu Dhabi Grand Prix.The McLaren driver cut the Turn 6-7 chicane at Yas Marina on Sunday during the penultimate lap, as he attempted to avoid the Mercedes of George Russell on the inside.It kept Norris ahead before Russell overtook at Turn 6 ...Keep reading",
-      "link": "https://www.motorsport.com/f1/news/lando-norris-f1-abu-dhabi-gp-penalty-was-straightforward-red-bull/10881504/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "source_name": "Motorsport",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/27NoXxK0/s6/lando-norris-mclaren-max-verst.jpg",
-      "published_at": 1796737338000
     },
     {
       "id": "https://www.bbc.co.uk/sport/formula1/articles/c68082p21rzdo?at_medium=RSS&at_campaign=rss",
