@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "last_updated": "2026-12-13T03:02:40.253249Z",
+    "last_updated": "2026-12-13T03:32:39.420170Z",
     "total_news": 22
   },
   "news": [
@@ -158,24 +158,6 @@
       "published_at": 1796989859000
     },
     {
-      "id": "https://www.motorsport.com/f1/news/charles-leclerc-rejects-old-idea-that-fatherhood-slows-formula-1-drivers/10882197/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "title": "Charles Leclerc rejects old idea that fatherhood slows Formula 1 drivers",
-      "snippet": "Ferrari's Charles Leclerc says becoming a father has had no effect on his driving, and believes the old idea that it makes Formula 1 drivers slower belongs to a more dangerous era.The Monegasque driver and his wife Alexandra welcomed their first child, a daughter named Bianca, on 3 November, after tying the knot in an intimate ceremony at the start of the year.Speaking ahead of this ...Keep reading",
-      "link": "https://www.motorsport.com/f1/news/charles-leclerc-rejects-old-idea-that-fatherhood-slows-formula-1-drivers/10882197/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "source_name": "Motorsport",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/6DGgNgGY/s6/charles-leclerc-ferrari-a10882197-b704-2.jpg",
-      "published_at": 1796988674000
-    },
-    {
-      "id": "https://www.motorsport.com/f1/news/jolyon-palmer-admits-he-doubted-whether-lewis-hamilton-would-ever-win-another-f1-race/10882192/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "title": "Jolyon Palmer admits he doubted whether Lewis Hamilton would ever win another F1 race",
-      "snippet": "Former Formula 1 driver and F1 pundit Jolyon Palmer has admitted he was not sure Lewis Hamilton would win another grand prix, after the Briton's difficult first season with Ferrari.Asked for his highlight of the 2026 season on F1 TV's post-race show after the Abu Dhabi Grand Prix, Palmer chose the seven-time champion's breakthrough win for Ferrari at the Barcelona-Catalunya Grand ...Keep reading",
-      "link": "https://www.motorsport.com/f1/news/jolyon-palmer-admits-he-doubted-whether-lewis-hamilton-would-ever-win-another-f1-race/10882192/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "source_name": "Motorsport",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/0JXw1WOY/s6/lewis-hamilton-ferrari-a10882192-b704-2.jpg",
-      "published_at": 1796987948000
-    },
-    {
       "id": "https://www.bbc.co.uk/sport/formula1/articles/c6vg2jdj55q4o?at_medium=RSS&at_campaign=rss",
       "title": "Hamilton 'ecstatic' for Hadjar after stellar Abu Dhabi pole",
       "snippet": "Lewis Hamilton says he is \"ecstatic\" to see Isack Hadjar take his first pole position in F1 at the season-closing Abu Dhabi Grand Prix.",
@@ -201,6 +183,24 @@
       "source_name": "Sky Sports",
       "image_url": "https://e2.365dm.com/26/12/1920x1080/skysports-f1-start-race-abu-dhabi-gp_7429557.jpg?20261210114758",
       "published_at": 1796906100000
+    },
+    {
+      "id": "https://www.skysports.com/f1/news/12433/13621156/mclaren-weighing-up-right-of-review-challenge-after-lando-norris-abu-dhabi-gp-penalty-cost-third-in-constructors-championship",
+      "title": "McLaren weighing up possible penalty challenge",
+      "snippet": "McLaren have said they are considering the possibility of launching a right of review challenge against the decision to award Lando Norris a post-race penalty in the Abu Dhabi Grand Prix which cost them third place to Red Bull in F1's Constructors' Championship.",
+      "link": "https://www.skysports.com/f1/news/12433/13621156/mclaren-weighing-up-right-of-review-challenge-after-lando-norris-abu-dhabi-gp-penalty-cost-third-in-constructors-championship",
+      "source_name": "Sky Sports",
+      "image_url": "https://e2.365dm.com/26/12/1920x1080/skysports-mclaren-lando-norris_7427005.jpg?20261207120458",
+      "published_at": 1796643420000
+    },
+    {
+      "id": "https://www.motorsport.com/f1/news/official-aston-martin-announces-jonathan-wheatley-as-new-f1-team-principal/10882045/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "title": "Official: Aston Martin announces Jonathan Wheatley as new F1 team principal",
+      "snippet": "It had been on the cards for a long time in the Formula 1 paddock, but was officially confirmed on Thursday: Jonathan Wheatley is Aston Martin’s new team principal.Motorsport.com revealed back in March that Adrian Newey was to step down from his role as Aston’s team boss in order to focus on technical matters, with Wheatley set to replace him. Wheatley’s Audi exit was announced the next ...Keep reading",
+      "link": "https://www.motorsport.com/f1/news/official-aston-martin-announces-jonathan-wheatley-as-new-f1-team-principal/10882045/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "source_name": "Motorsport",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/6grQ4pbY/s6/jonathan-wheatley-2.jpg",
+      "published_at": 1796920149000
     }
   ]
 }
