@@ -1,9 +1,18 @@
 {
   "metadata": {
-    "last_updated": "2026-12-13T11:02:38.365739Z",
+    "last_updated": "2026-12-13T11:32:31.879050Z",
     "total_news": 22
   },
   "news": [
+    {
+      "id": "https://www.motorsport.com/f1/news/why-lewis-hamilton-feels-two-and-a-half-years-younger-in-hunt-for-f1-title/10882468/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "title": "Why Lewis Hamilton feels \"two and a half years younger” in hunt for F1 title",
+      "snippet": "Lewis Hamilton has explained why he feels “two and a half years younger” to guard against an increased risk of burnout as Formula 1 seasons become continuously more demanding.The championship is currently hosting its longest-ever seasons at 24 rounds across five continents, as a result of its boom in global popularity since Drive to Survive was released in 2019.But Hamilton is still ...Keep reading",
+      "link": "https://www.motorsport.com/f1/news/why-lewis-hamilton-feels-two-and-a-half-years-younger-in-hunt-for-f1-title/10882468/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "source_name": "Motorsport",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/0Zq8NMR6/s6/lewis-hamilton-ferrari.jpg",
+      "published_at": 1797159603000
+    },
     {
       "id": "https://www.autosport.com/f1/news/what-f1s-v8-framework-really-means-and-the-key-factor-that-wasnt-publicly-announced/10882553/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
       "title": "What F1's V8 framework really means – and the key factor that wasn't publicly announced",
@@ -192,15 +201,6 @@
       "source_name": "BBC Sport",
       "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c849/live/126cfde0-f569-11f1-a177-cdd300155b36.jpg",
       "published_at": 1797003108000
-    },
-    {
-      "id": "https://www.motorsport.com/f1/news/red-bull-performance-degradation-a-serious-issue-to-fix-over-winter/10882033/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "title": "Red Bull: 'Performance degradation' a serious issue to fix in F1's off-season",
-      "snippet": "When Max Verstappen said his Red Bull Formula 1 car felt like it was \"made of paper\" after qualifying for September's Italian Grand Prix, he was trying to articulate a technical issue which had been vexing him and the team for months – and which continued to do so until the end of 2026.Verstappen won the final round of the season in Abu Dhabi but, not for the first time, experienced a ...Keep reading",
-      "link": "https://www.motorsport.com/f1/news/red-bull-performance-degradation-a-serious-issue-to-fix-over-winter/10882033/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "source_name": "Motorsport",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/0rVPJjG0/s6/max-verstappen-red-bull-racing.jpg",
-      "published_at": 1797001759000
     }
   ]
 }
