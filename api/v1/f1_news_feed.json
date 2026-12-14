@@ -1,9 +1,18 @@
 {
   "metadata": {
-    "last_updated": "2026-12-14T16:02:36.566321Z",
+    "last_updated": "2026-12-14T16:32:43.351176Z",
     "total_news": 22
   },
   "news": [
+    {
+      "id": "https://www.motorsport.com/f1/news/lewis-hamilton-and-charles-leclerc-clashes-a-factor-in-fred-vasseurs-ferrari-exit-says-f1-pundit/10882808/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "title": "Lewis Hamilton and Charles Leclerc clashes a factor in Fred Vasseur's Ferrari exit, says F1 pundit",
+      "snippet": "The repeated clashes between seven-time Formula 1 champion Lewis Hamilton and his team-mate Charles Leclerc played a part in Fred Vasseur's decision to quit as Ferrari team principal, according to Sky Sports' Craig Slater.Vasseur resigned with immediate effect on Monday after four years in charge, citing \"personal reasons\", with CEO Benedetto Vigna taking over on an interim basis.Speaking ...Keep reading",
+      "link": "https://www.motorsport.com/f1/news/lewis-hamilton-and-charles-leclerc-clashes-a-factor-in-fred-vasseurs-ferrari-exit-says-f1-pundit/10882808/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "source_name": "Motorsport",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/0qgP87yY/s6/charles-leclerc-ferrari-lewis-a10882808-b704-2.jpg",
+      "published_at": 1797265349000
+    },
     {
       "id": "https://www.autosport.com/f1/news/kimi-antonellis-record-breaking-f1-campaign-in-numbers/10882685/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
       "title": "Antonelli’s record-breaking F1 campaign in numbers",
@@ -14,13 +23,13 @@
       "published_at": 1797235885000
     },
     {
-      "id": "https://www.motorsport.com/f1/news/who-could-be-the-candidates-to-replace-fred-vasseur-as-ferrari-f1-team-principal/10882752/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "title": "Who could be the candidates to replace Fred Vasseur as Ferrari F1 team principal?",
-      "snippet": "Ferrari has begun its search for a new Formula 1 team principal following Fred Vasseur’s resignation from the role with immediate effect.As per the statement announcing Vasseur’s departure, Ferrari CEO Benedetto Vigna will take an interim role while the search for a new team principal is under way.Read Also:Formula 1Fred Vasseur resigns from Ferrari F1 team principal ...Keep reading",
-      "link": "https://www.motorsport.com/f1/news/who-could-be-the-candidates-to-replace-fred-vasseur-as-ferrari-f1-team-principal/10882752/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "source_name": "Motorsport",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/254qaPD0/s6/christian-horner-team-principa.jpg",
-      "published_at": 1797255887000
+      "id": "https://www.skysports.com/f1/news/12433/13623791/fred-vasseur-the-potential-candidates-for-ferraris-next-team-principal-including-christian-horner-andrea-stella-massimo-rivola",
+      "title": "Who could replace Vasseur at Ferrari?",
+      "snippet": "Ferrari are searching for their sixth team principal in 13 years after Fred Vasseur's exit from Formula 1's most-scrutinised job was confirmed.",
+      "link": "https://www.skysports.com/f1/news/12433/13623791/fred-vasseur-the-potential-candidates-for-ferraris-next-team-principal-including-christian-horner-andrea-stella-massimo-rivola",
+      "source_name": "Sky Sports",
+      "image_url": "https://e1.365dm.com/26/12/1920x1080/skysports-f1-ferrari-christian-horner_7433088.jpg?20261214150635",
+      "published_at": 1797263580000
     },
     {
       "id": "https://www.motorsport.com/f1/news/kim-kardashian-addresses-martin-brundle-monaco-gp-encounter-and-kimi-antonelli-towel-controversy/10882718/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
@@ -30,6 +39,15 @@
       "source_name": "Motorsport",
       "image_url": "https://cdn-1.motorsport.com/images/amp/YXypLXd6/s6/kim-kardashian-in-parc-ferme-a10882718-b708-2.jpg",
       "published_at": 1797244704000
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/formula1/articles/c6lywezvrrn8o?at_medium=RSS&at_campaign=rss",
+      "title": "Vasseur resigns as Ferrari team boss after difficult season",
+      "snippet": "Frederic Vasseur resigns as Ferrari team principal with immediate effect.",
+      "link": "https://www.bbc.co.uk/sport/formula1/articles/c6lywezvrrn8o?at_medium=RSS&at_campaign=rss",
+      "source_name": "BBC Sport",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c493/live/c0f3a940-f7a3-11f1-b770-bfef53247cca.jpg",
+      "published_at": 1797242936000
     },
     {
       "id": "https://www.bbc.co.uk/sport/formula1/articles/c6zxvznrkvpko?at_medium=RSS&at_campaign=rss",
@@ -57,15 +75,6 @@
       "source_name": "Motorsport",
       "image_url": "https://cdn-1.motorsport.com/images/amp/6AlvmG1Y/s6/andrea-kimi-antonelli-4.jpg",
       "published_at": 1797177603000
-    },
-    {
-      "id": "https://www.motorsport.com/f1/news/charles-leclerc-spotted-driving-ultra-rare-ferrari-in-monaco-after-season-to-learn-from/10882470/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "title": "Charles Leclerc spotted driving rare Ferrari in Monaco after \"season to learn from\"",
-      "snippet": "Ferrari Formula 1 driver Charles Leclerc has been spotted driving his personalised Ferrari 812 Competizione Aperta around Monte Carlo's Casino Square after the season-ending Abu Dhabi Grand Prix last weekend.Footage of the Monegasque driver was shared across social media and had already picked up more than 61,000 likes at the time of writing. The video shows the white convertible being brought ...Keep reading",
-      "link": "https://www.motorsport.com/f1/news/charles-leclerc-spotted-driving-ultra-rare-ferrari-in-monaco-after-season-to-learn-from/10882470/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "source_name": "Motorsport",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/6VyKNmLY/s6/charles-leclerc-ferrari-a10882470-b708-2.jpg",
-      "published_at": 1797163202000
     },
     {
       "id": "https://www.motorsport.com/f1/news/lando-norris-writes-heartfelt-message-to-kimi-antonelli-in-f1-helmet-swap/10882579/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
@@ -192,15 +201,6 @@
       "source_name": "BBC Sport",
       "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8a2f/live/72d0fe80-f22f-11f1-a094-5fdc692f3e33.jpg",
       "published_at": 1796642021000
-    },
-    {
-      "id": "https://www.bbc.co.uk/sport/formula1/videos/cq4gnxkkm5d4o?at_medium=RSS&at_campaign=rss",
-      "title": "The man behind Monaco's missing diamond",
-      "snippet": "Jaguar Racing's former Director of Communications sat down with BBC Sport to tell the incredible story of one of Formula 1's biggest mysteries.",
-      "link": "https://www.bbc.co.uk/sport/formula1/videos/cq4gnxkkm5d4o?at_medium=RSS&at_campaign=rss",
-      "source_name": "BBC Sport",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6b8f/live/e1f046f0-de01-11f1-93e1-3b657b665bcf.jpg",
-      "published_at": 1794554926000
     }
   ]
 }
