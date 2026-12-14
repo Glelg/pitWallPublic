@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "last_updated": "2026-12-14T02:32:37.396114Z",
+    "last_updated": "2026-12-14T03:02:32.544520Z",
     "total_news": 22
   },
   "news": [
@@ -158,15 +158,6 @@
       "published_at": 1797075602000
     },
     {
-      "id": "https://www.motorsport.com/f1/news/red-bull-takes-blame-for-isack-hadjars-dip-in-results-after-he-went-well-beyond-expectations/10882272/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "title": "Red Bull takes blame for Isack Hadjar's form dip after he 'exceeded expectations'",
-      "snippet": "A look at Isack Hadjar’s results since Formula 1’s summer break shows two podium finishes and just one other top-five result. Those cold statistics, however, do not come close to reflecting how impressively fast the young Frenchman has been at times.Hadjar was forced to sit out three race weekends immediately after the summer break due to his wrist injury and returned to action with a ...Keep reading",
-      "link": "https://www.motorsport.com/f1/news/red-bull-takes-blame-for-isack-hadjars-dip-in-results-after-he-went-well-beyond-expectations/10882272/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "source_name": "Motorsport",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/YMXb1Xn2/s6/isack-hadjar-red-bull-racing.jpg",
-      "published_at": 1797071995000
-    },
-    {
       "id": "https://www.bbc.co.uk/sport/formula1/articles/c6vg2jdj55q4o?at_medium=RSS&at_campaign=rss",
       "title": "Hamilton 'ecstatic' for Hadjar after stellar Abu Dhabi pole",
       "snippet": "Lewis Hamilton says he is \"ecstatic\" to see Isack Hadjar take his first pole position in F1 at the season-closing Abu Dhabi Grand Prix.",
@@ -201,6 +192,15 @@
       "source_name": "Sky Sports",
       "image_url": "https://e2.365dm.com/26/12/1920x1080/skysports-mclaren-lando-norris_7427005.jpg?20261207120458",
       "published_at": 1796643420000
+    },
+    {
+      "id": "https://www.motorsport.com/f1/news/official-aston-martin-announces-jonathan-wheatley-as-new-f1-team-principal/10882045/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "title": "Official: Aston Martin announces Jonathan Wheatley as new F1 team principal",
+      "snippet": "It had been on the cards for a long time in the Formula 1 paddock, but was officially confirmed on Thursday: Jonathan Wheatley is Aston Martin’s new team principal.Motorsport.com revealed back in March that Adrian Newey was to step down from his role as Aston’s team boss in order to focus on technical matters, with Wheatley set to replace him. Wheatley’s Audi exit was announced the next ...Keep reading",
+      "link": "https://www.motorsport.com/f1/news/official-aston-martin-announces-jonathan-wheatley-as-new-f1-team-principal/10882045/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "source_name": "Motorsport",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/6grQ4pbY/s6/jonathan-wheatley-2.jpg",
+      "published_at": 1796920149000
     }
   ]
 }
