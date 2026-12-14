@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "last_updated": "2026-12-14T17:02:38.435892Z",
+    "last_updated": "2026-12-14T17:32:34.853632Z",
     "total_news": 22
   },
   "news": [
@@ -167,15 +167,6 @@
       "published_at": 1796920149000
     },
     {
-      "id": "https://www.autosport.com/f1/news/early-race-debut-for-haas-f1-upside-down-rear-wing/10882488/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "title": "Early race debut made for upside-down rear wing prototype on Haas F1 car",
-      "snippet": "Oliver Bearman’s 10th-place finish in Abu Dhabi wrapped up Haas’s 2026 Formula 1 season on a positive note and proved enough to fend off Audi for seventh in the constructors' championship. What went largely unnoticed, however, is that Bearman did it with a prototype of the team’s new upside-down rear wing that wasn’t initially meant to be raced.It is a curious detail because the wing ...Keep reading",
-      "link": "https://www.autosport.com/f1/news/early-race-debut-for-haas-f1-upside-down-rear-wing/10882488/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "source_name": "Autosport",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/2wlKa5WY/s6/dettaglio-tecnico-haas-vf-26.jpg",
-      "published_at": 1797095049000
-    },
-    {
       "id": "https://www.bbc.co.uk/sport/formula1/articles/cm4gnyn2dwxeo?at_medium=RSS&at_campaign=rss",
       "title": "FIA orders Russia to close offices in occupied Ukraine",
       "snippet": "Russia is ordered to close offices of its automobile federation that have been opened in occupied parts of Ukraine.",
@@ -201,6 +192,15 @@
       "source_name": "BBC Sport",
       "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3e15/live/3b269be0-f3cc-11f1-b69c-7967aa6eaa8e.jpg",
       "published_at": 1796885772000
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/formula1/videos/cwjd78rl39dro?at_medium=RSS&at_campaign=rss",
+      "title": "Ferrari need 'reset' following 'anonymous' end to season",
+      "snippet": "Chequered Flag's Rosanna Tennant, Harry Benjamin and Alice Powell feel following an \"anonymous\" second half of the F1 season that Ferrari need a \"reset\" if they are to achieve greater things in 2027.",
+      "link": "https://www.bbc.co.uk/sport/formula1/videos/cwjd78rl39dro?at_medium=RSS&at_campaign=rss",
+      "source_name": "BBC Sport",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8a2f/live/72d0fe80-f22f-11f1-a094-5fdc692f3e33.jpg",
+      "published_at": 1796642021000
     }
   ]
 }
