@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "last_updated": "2026-12-14T15:32:39.995468Z",
+    "last_updated": "2026-12-14T16:02:36.566321Z",
     "total_news": 22
   },
   "news": [
@@ -158,33 +158,6 @@
       "published_at": 1797095049000
     },
     {
-      "id": "https://www.motorsport.com/f1/news/toto-wolff-hands-gift-to-fia-president-at-prize-giving-ceremony-in-china/10882478/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "title": "Toto Wolff hands gift to FIA president at prize giving ceremony in China",
-      "snippet": "Mercedes Formula 1 boss Toto Wolff was supposed to pick up a trophy at the FIA Awards in Shanghai.First, though, he had something to hand over himself: a used piston from the Mercedes engine that powered George Russell to victory in Singapore last year. The gift was for FIA president Mohammed Ben Sulayem, who was invited to read the inscription aloud.“In recognition of your extraordinary ...Keep reading",
-      "link": "https://www.motorsport.com/f1/news/toto-wolff-hands-gift-to-fia-president-at-prize-giving-ceremony-in-china/10882478/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "source_name": "Motorsport",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/6Al7KdGY/s6/toto-wolff-mercedes.jpg",
-      "published_at": 1797091247000
-    },
-    {
-      "id": "https://www.motorsport.com/f1/news/max-verstappens-end-of-season-surge-has-jacques-villeneuve-warning-f1-rivals/10882447/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "title": "Max Verstappen's end-of-season surge has Jacques Villeneuve warning F1 rivals",
-      "snippet": "1997 Formula 1 champion Jacques Villeneuve believes Max Verstappen's end to the 2026 season should worry the rest of the Formula 1 grid going into 2027.The Red Bull driver won five of the final eight grands prix, including last weekend's season finale in Abu Dhabi, to finish second in the championship despite a difficult start to the year for the Milton Keynes outfit.Speaking on Sky ...Keep reading",
-      "link": "https://www.motorsport.com/f1/news/max-verstappens-end-of-season-surge-has-jacques-villeneuve-warning-f1-rivals/10882447/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "source_name": "Motorsport",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/0mXykV56/s6/max-verstappen-red-bull-racing-a10882447-b707-2.jpg",
-      "published_at": 1797091202000
-    },
-    {
-      "id": "https://www.skysports.com/watch/video/13623021/kimi-antonelli-lifts-2026-f1-drivers-championship-trophy-at-fia-awards",
-      "title": "'This is just the beginning' - Antonelli pays tribute to Mercedes team",
-      "snippet": "Kimi Antonelli collects his 2026 F1 Drivers' Championship trophy at the FIA Awards, declaring 'this is just the beginning' as he pays tribute to the Mercedes team.",
-      "link": "https://www.skysports.com/watch/video/13623021/kimi-antonelli-lifts-2026-f1-drivers-championship-trophy-at-fia-awards",
-      "source_name": "Sky Sports",
-      "image_url": "https://e0.365dm.com/26/12/1920x1080/skysports-antonelli-f1_7431313.jpg?20261212154309",
-      "published_at": 1797089760000
-    },
-    {
       "id": "https://www.bbc.co.uk/sport/formula1/articles/cm4gnyn2dwxeo?at_medium=RSS&at_campaign=rss",
       "title": "FIA orders Russia to close offices in occupied Ukraine",
       "snippet": "Russia is ordered to close offices of its automobile federation that have been opened in occupied parts of Ukraine.",
@@ -201,6 +174,33 @@
       "source_name": "BBC Sport",
       "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b221/live/1556e860-f4ae-11f1-99bd-dd77511731ba.jpg",
       "published_at": 1796917556000
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/formula1/articles/cw62pd721q27o?at_medium=RSS&at_campaign=rss",
+      "title": "Verstappen's title? Antonelli to prove greatness? What 2026 tells us about 2027",
+      "snippet": "What can we learn from how the 2026 season ended for 2027? F1 correspondent Andrew Benson analyses in detail.",
+      "link": "https://www.bbc.co.uk/sport/formula1/articles/cw62pd721q27o?at_medium=RSS&at_campaign=rss",
+      "source_name": "BBC Sport",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3e15/live/3b269be0-f3cc-11f1-b69c-7967aa6eaa8e.jpg",
+      "published_at": 1796885772000
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/formula1/videos/cwjd78rl39dro?at_medium=RSS&at_campaign=rss",
+      "title": "Ferrari need 'reset' following 'anonymous' end to season",
+      "snippet": "Chequered Flag's Rosanna Tennant, Harry Benjamin and Alice Powell feel following an \"anonymous\" second half of the F1 season that Ferrari need a \"reset\" if they are to achieve greater things in 2027.",
+      "link": "https://www.bbc.co.uk/sport/formula1/videos/cwjd78rl39dro?at_medium=RSS&at_campaign=rss",
+      "source_name": "BBC Sport",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8a2f/live/72d0fe80-f22f-11f1-a094-5fdc692f3e33.jpg",
+      "published_at": 1796642021000
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/formula1/videos/cq4gnxkkm5d4o?at_medium=RSS&at_campaign=rss",
+      "title": "The man behind Monaco's missing diamond",
+      "snippet": "Jaguar Racing's former Director of Communications sat down with BBC Sport to tell the incredible story of one of Formula 1's biggest mysteries.",
+      "link": "https://www.bbc.co.uk/sport/formula1/videos/cq4gnxkkm5d4o?at_medium=RSS&at_campaign=rss",
+      "source_name": "BBC Sport",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6b8f/live/e1f046f0-de01-11f1-93e1-3b657b665bcf.jpg",
+      "published_at": 1794554926000
     }
   ]
 }
