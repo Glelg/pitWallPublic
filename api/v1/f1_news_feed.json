@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "last_updated": "2026-12-14T14:32:38.366559Z",
+    "last_updated": "2026-12-14T15:02:29.531493Z",
     "total_news": 22
   },
   "news": [
@@ -194,13 +194,13 @@
       "published_at": 1797087901000
     },
     {
-      "id": "https://www.skysports.com/f1/news/12433/13622686/kimi-antonelli-collects-drivers-championship-trophy-for-2026-f1-title-win-at-fia-awards-with-mercedes-also-crowned",
-      "title": "Antonelli collects F1 championship trophy",
-      "snippet": "Kimi Antonelli was formally crowned as the 2026 world champion and collected the Drivers' Championship trophy at the end-of-year FIA Awards in Shanghai.",
-      "link": "https://www.skysports.com/f1/news/12433/13622686/kimi-antonelli-collects-drivers-championship-trophy-for-2026-f1-title-win-at-fia-awards-with-mercedes-also-crowned",
-      "source_name": "Sky Sports",
-      "image_url": "https://e1.365dm.com/26/12/1920x1080/skysports-kimi-antonelli_7431233.jpg?20261212150358",
-      "published_at": 1797087600000
+      "id": "https://www.bbc.co.uk/sport/formula1/articles/cm4gnyn2dwxeo?at_medium=RSS&at_campaign=rss",
+      "title": "FIA orders Russia to close offices in occupied Ukraine",
+      "snippet": "Russia is ordered to close offices of its automobile federation that have been opened in occupied parts of Ukraine.",
+      "link": "https://www.bbc.co.uk/sport/formula1/articles/cm4gnyn2dwxeo?at_medium=RSS&at_campaign=rss",
+      "source_name": "BBC Sport",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c849/live/126cfde0-f569-11f1-a177-cdd300155b36.jpg",
+      "published_at": 1797003108000
     }
   ]
 }
