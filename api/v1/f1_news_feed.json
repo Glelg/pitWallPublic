@@ -1,9 +1,18 @@
 {
   "metadata": {
-    "last_updated": "2026-12-14T08:02:32.672777Z",
+    "last_updated": "2026-12-14T08:32:28.044968Z",
     "total_news": 22
   },
   "news": [
+    {
+      "id": "https://www.autosport.com/f1/news/kimi-antonellis-record-breaking-f1-campaign-in-numbers/10882685/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "title": "Antonelli’s record-breaking F1 campaign in numbers",
+      "snippet": "Youngest polesitterPrevious record: Sebastian Vettel – 21y, 2m, 11d – 2008 Italian GPNew record: Kimi Antonelli – 19y, 6m, 18d – 2026 Chinese GPKimi Antonelli broke a number of age-related records on his way to his maiden Formula 1 title, starting with his pole position at the Chinese Grand Prix. The Italian outpaced team-mate George Russell by 0.222s to clinch pole at Shanghai ...Keep reading",
+      "link": "https://www.autosport.com/f1/news/kimi-antonellis-record-breaking-f1-campaign-in-numbers/10882685/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "source_name": "Autosport",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/63Qa3m72/s6/lewis-hamilton-ferrari-max-ver.jpg",
+      "published_at": 1797235885000
+    },
     {
       "id": "https://www.bbc.co.uk/sport/formula1/articles/c6zxvznrkvpko?at_medium=RSS&at_campaign=rss",
       "title": "Aston Martin ditch sponsor that supplies Israeli army",
@@ -16,7 +25,7 @@
     {
       "id": "https://www.autosport.com/f1/news/aston-martin-ends-controversial-ondas-f1-sponsorship-agreement/10882654/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
       "title": "Aston Martin ends controversial Ondas F1 sponsorship agreement",
-      "snippet": "The Aston Martin F1 team has terminated its controversial partnership with US military contractor Ondas amid backlash over the company’s supply of military drones to Israel.Aston Martin quietly announced the deal with Ondas on 18 November, with the Florida-based company featured on the nose of the AMR26 run by Fernando Alonso and Lance Stroll in Las Vegas, Qatar and Abu Dhabi.The deal ...Keep reading",
+      "snippet": "The Aston Martin Formula 1 team has terminated its controversial partnership with US military contractor Ondas amid backlash over the company’s supply of military drones to Israel.Aston Martin quietly announced the deal with Ondas on 18 November, with the Florida-based company featured on the nose of the AMR26 driven by Fernando Alonso and Lance Stroll in Las Vegas, Qatar and Abu ...Keep reading",
       "link": "https://www.autosport.com/f1/news/aston-martin-ends-controversial-ondas-f1-sponsorship-agreement/10882654/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
       "source_name": "Autosport",
       "image_url": "https://cdn-1.motorsport.com/images/amp/0qgKJ8EY/s6/mari-boya-aston-martin-f1-team-2.jpg",
@@ -159,7 +168,7 @@
     },
     {
       "id": "https://www.skysports.com/watch/video/13623021/kimi-antonelli-lifts-2026-f1-drivers-championship-trophy-at-fia-awards",
-      "title": "'This is just the beginning' - Antonelli receives his Drivers' Championship trophy",
+      "title": "'This is just the beginning' - Antonelli pays tribute to Mercedes team",
       "snippet": "Kimi Antonelli collects his 2026 F1 Drivers' Championship trophy at the FIA Awards, declaring 'this is just the beginning' as he pays tribute to the Mercedes team.",
       "link": "https://www.skysports.com/watch/video/13623021/kimi-antonelli-lifts-2026-f1-drivers-championship-trophy-at-fia-awards",
       "source_name": "Sky Sports",
@@ -176,6 +185,15 @@
       "published_at": 1797087901000
     },
     {
+      "id": "https://www.skysports.com/f1/news/12433/13622686/kimi-antonelli-collects-drivers-championship-trophy-for-2026-f1-title-win-at-fia-awards-with-mercedes-also-crowned",
+      "title": "Antonelli collects F1 championship trophy",
+      "snippet": "Kimi Antonelli was formally crowned as the 2026 world champion and collected the Drivers' Championship trophy at the end-of-year FIA Awards in Shanghai.",
+      "link": "https://www.skysports.com/f1/news/12433/13622686/kimi-antonelli-collects-drivers-championship-trophy-for-2026-f1-title-win-at-fia-awards-with-mercedes-also-crowned",
+      "source_name": "Sky Sports",
+      "image_url": "https://e1.365dm.com/26/12/1920x1080/skysports-kimi-antonelli_7431233.jpg?20261212150358",
+      "published_at": 1797087600000
+    },
+    {
       "id": "https://www.motorsport.com/f1/news/oscar-piastri-takes-scissors-to-mclaren-team-members-beard-in-end-of-season-weight-saving/10882440/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
       "title": "Oscar Piastri takes scissors to McLaren team member's beard in \"end of season weight saving\"",
       "snippet": "Oscar Piastri found a new way to save weight at the end of what was a mixed Formula 1 season for the Australian, by cutting off a team member's beard.The McLaren driver posted photos on Instagram from Yas Marina, showing him going at a colleague's impressive beard and handlebar moustache with scissors and clippers, under the caption: \"End of season weight saving went well.\"The first photo ...Keep reading",
@@ -183,24 +201,6 @@
       "source_name": "Motorsport",
       "image_url": "https://cdn-1.motorsport.com/images/amp/6zoDBPe0/s6/oscar-piastri-mclaren-a10882440-b708-2.jpg",
       "published_at": 1797084302000
-    },
-    {
-      "id": "https://www.motorsport.com/f1/news/why-lewis-hamilton-isnt-following-max-verstappen-and-fernando-alonso-in-racing-outside-f1/10882228/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "title": "Why Lewis Hamilton isn't following Max Verstappen and Fernando Alonso in racing outside F1",
-      "snippet": "The Formula 1 season is particularly long these days – far too long according to many drivers – but that does not stop some of them from venturing outside the pinnacle of motorsport.Fernando Alonso will contest the Dakar Rally for the second time in his career in January, while Max Verstappen will compete in the Rolex 24 at Daytona, which, following the Nurburgring 24 Hours, will mark his ...Keep reading",
-      "link": "https://www.motorsport.com/f1/news/why-lewis-hamilton-isnt-following-max-verstappen-and-fernando-alonso-in-racing-outside-f1/10882228/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "source_name": "Motorsport",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/0rVPJJW0/s6/lewis-hamilton-ferrari.jpg",
-      "published_at": 1797084002000
-    },
-    {
-      "id": "https://www.motorsport.com/f1/news/f1-champion-kimi-antonelli-squeezes-in-gta-6-session-on-flight-to-fia-awards/10882438/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "title": "F1 champion Kimi Antonelli squeezes in \"GTA 6\" session on flight to FIA Awards",
-      "snippet": "Life as the 2026 Formula 1 world champion has kept Kimi Antonelli busy since the season came to an end, but this hasn't stopped him from squeeaing in some screen time on the biggest game of the year.A picture has gone viral as fans of the driver shared it on social media. It appears to show the 20-year-old playing Grand Theft Auto VI on board a private jet, using a portable screen-and-console ...Keep reading",
-      "link": "https://www.motorsport.com/f1/news/f1-champion-kimi-antonelli-squeezes-in-gta-6-session-on-flight-to-fia-awards/10882438/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "source_name": "Motorsport",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/0arEJor2/s6/andrea-kimi-antonelli-mercedes-a10882438-b708-2.jpg",
-      "published_at": 1797080239000
     }
   ]
 }
