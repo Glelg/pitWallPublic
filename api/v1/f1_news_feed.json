@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "last_updated": "2026-12-14T09:02:34.812374Z",
+    "last_updated": "2026-12-14T09:32:23.373350Z",
     "total_news": 22
   },
   "news": [
@@ -12,6 +12,15 @@
       "source_name": "Autosport",
       "image_url": "https://cdn-1.motorsport.com/images/amp/63Qa3m72/s6/lewis-hamilton-ferrari-max-ver.jpg",
       "published_at": 1797235885000
+    },
+    {
+      "id": "https://www.autosport.com/f1/news/fred-vasseur-resigns-from-ferrari-f1-team-principal-role/10882695/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "title": "Vasseur resigns as Ferrari F1 team principal",
+      "snippet": "Fred Vasseur has resigned as Ferrari team principal with immediate effect after four years in charge of the Formula 1 team.Ferrari announced that it had accepted Vasseur's resignation on Monday morning, and will now be looking to find the Frenchman's successor. CEO Benedetto Vigna will assume his duties on an interim basis, as it assesses candidates ahead of the 2027 season.More to ...Keep reading",
+      "link": "https://www.autosport.com/f1/news/fred-vasseur-resigns-from-ferrari-f1-team-principal-role/10882695/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "source_name": "Autosport",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/2GdKEeoY/s6/frederic-vasseur-ferrari-2.jpg",
+      "published_at": 1797240382000
     },
     {
       "id": "https://www.bbc.co.uk/sport/formula1/articles/c6zxvznrkvpko?at_medium=RSS&at_campaign=rss",
@@ -86,15 +95,6 @@
       "published_at": 1797074876000
     },
     {
-      "id": "https://www.autosport.com/f1/news/early-race-debut-for-haas-f1-upside-down-rear-wing/10882488/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "title": "Early race debut made for upside-down rear wing prototype on Haas F1 car",
-      "snippet": "Oliver Bearman’s 10th-place finish in Abu Dhabi wrapped up Haas’s 2026 Formula 1 season on a positive note and proved enough to fend off Audi for seventh in the constructors' championship. What went largely unnoticed, however, is that Bearman did it with a prototype of the team’s new upside-down rear wing that wasn’t initially meant to be raced.It is a curious detail because the wing ...Keep reading",
-      "link": "https://www.autosport.com/f1/news/early-race-debut-for-haas-f1-upside-down-rear-wing/10882488/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "source_name": "Autosport",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/2wlKa5WY/s6/dettaglio-tecnico-haas-vf-26.jpg",
-      "published_at": 1797095049000
-    },
-    {
       "id": "https://www.bbc.co.uk/sport/formula1/articles/c6vg2jdj55q4o?at_medium=RSS&at_campaign=rss",
       "title": "Hamilton 'ecstatic' for Hadjar after stellar Abu Dhabi pole",
       "snippet": "Lewis Hamilton says he is \"ecstatic\" to see Isack Hadjar take his first pole position in F1 at the season-closing Abu Dhabi Grand Prix.",
@@ -149,6 +149,15 @@
       "published_at": 1796904463000
     },
     {
+      "id": "https://www.autosport.com/f1/news/early-race-debut-for-haas-f1-upside-down-rear-wing/10882488/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "title": "Early race debut made for upside-down rear wing prototype on Haas F1 car",
+      "snippet": "Oliver Bearman’s 10th-place finish in Abu Dhabi wrapped up Haas’s 2026 Formula 1 season on a positive note and proved enough to fend off Audi for seventh in the constructors' championship. What went largely unnoticed, however, is that Bearman did it with a prototype of the team’s new upside-down rear wing that wasn’t initially meant to be raced.It is a curious detail because the wing ...Keep reading",
+      "link": "https://www.autosport.com/f1/news/early-race-debut-for-haas-f1-upside-down-rear-wing/10882488/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "source_name": "Autosport",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/2wlKa5WY/s6/dettaglio-tecnico-haas-vf-26.jpg",
+      "published_at": 1797095049000
+    },
+    {
       "id": "https://www.motorsport.com/f1/news/toto-wolff-hands-gift-to-fia-president-at-prize-giving-ceremony-in-china/10882478/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
       "title": "Toto Wolff hands gift to FIA president at prize giving ceremony in China",
       "snippet": "Mercedes Formula 1 boss Toto Wolff was supposed to pick up a trophy at the FIA Awards in Shanghai.First, though, he had something to hand over himself: a used piston from the Mercedes engine that powered George Russell to victory in Singapore last year. The gift was for FIA president Mohammed Ben Sulayem, who was invited to read the inscription aloud.“In recognition of your extraordinary ...Keep reading",
@@ -192,15 +201,6 @@
       "source_name": "Sky Sports",
       "image_url": "https://e1.365dm.com/26/12/1920x1080/skysports-kimi-antonelli_7431233.jpg?20261212150358",
       "published_at": 1797087600000
-    },
-    {
-      "id": "https://www.motorsport.com/f1/news/oscar-piastri-takes-scissors-to-mclaren-team-members-beard-in-end-of-season-weight-saving/10882440/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "title": "Oscar Piastri takes scissors to McLaren team member's beard in \"end of season weight saving\"",
-      "snippet": "Oscar Piastri found a new way to save weight at the end of what was a mixed Formula 1 season for the Australian, by cutting off a team member's beard.The McLaren driver posted photos on Instagram from Yas Marina, showing him going at a colleague's impressive beard and handlebar moustache with scissors and clippers, under the caption: \"End of season weight saving went well.\"The first photo ...Keep reading",
-      "link": "https://www.motorsport.com/f1/news/oscar-piastri-takes-scissors-to-mclaren-team-members-beard-in-end-of-season-weight-saving/10882440/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "source_name": "Motorsport",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/6zoDBPe0/s6/oscar-piastri-mclaren-a10882440-b708-2.jpg",
-      "published_at": 1797084302000
     }
   ]
 }
