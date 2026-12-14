@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "last_updated": "2026-12-14T13:32:29.515712Z",
+    "last_updated": "2026-12-14T14:02:39.260413Z",
     "total_news": 22
   },
   "news": [
@@ -14,13 +14,13 @@
       "published_at": 1797235885000
     },
     {
-      "id": "https://www.motorsport.com/f1/news/why-fred-vasseurs-exit-alone-wont-change-ferraris-fortunes-in-f1/10882744/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "title": "Why Fred Vasseur’s exit alone won’t change Ferrari’s fortunes in F1",
-      "snippet": "Amid Fred Vasseur’s resignation as Ferrari’s Formula 1 team principal, there's a question that goes beyond his successor’s profile.The problem with constantly changing people, as Ferrari president John Elkann is fniding out, is that after a while, a belief takes hold that the problem isn't necessarily those who are hired, fired or voluntarily leave.Read Also:Formula ...Keep reading",
-      "link": "https://www.motorsport.com/f1/news/why-fred-vasseurs-exit-alone-wont-change-ferraris-fortunes-in-f1/10882744/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "id": "https://www.motorsport.com/f1/news/who-could-be-the-candidates-to-replace-fred-vasseur-as-ferrari-f1-team-principal/10882752/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "title": "Who could be the candidates to replace Fred Vasseur as Ferrari F1 team principal?",
+      "snippet": "Ferrari has begun its search for a new Formula 1 team principal following Fred Vasseur’s resignation from the role with immediate effect.As per the statement announcing Vasseur’s departure, Ferrari CEO Benedetto Vigna will take an interim role while the search for a new team principal is under way.Read Also:Formula 1Fred Vasseur resigns from Ferrari F1 team principal ...Keep reading",
+      "link": "https://www.motorsport.com/f1/news/who-could-be-the-candidates-to-replace-fred-vasseur-as-ferrari-f1-team-principal/10882752/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
       "source_name": "Motorsport",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/01QNyVQ0/s6/lewis-hamilton-ferrari-2.jpg",
-      "published_at": 1797251156000
+      "image_url": "https://cdn-1.motorsport.com/images/amp/254qaPD0/s6/christian-horner-team-principa.jpg",
+      "published_at": 1797255887000
     },
     {
       "id": "https://www.motorsport.com/f1/news/kim-kardashian-addresses-martin-brundle-monaco-gp-encounter-and-kimi-antonelli-towel-controversy/10882718/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
@@ -30,15 +30,6 @@
       "source_name": "Motorsport",
       "image_url": "https://cdn-1.motorsport.com/images/amp/YXypLXd6/s6/kim-kardashian-in-parc-ferme-a10882718-b708-2.jpg",
       "published_at": 1797244704000
-    },
-    {
-      "id": "https://www.bbc.co.uk/sport/formula1/articles/c6lywezvrrn8o?at_medium=RSS&at_campaign=rss",
-      "title": "Vasseur resigns as Ferrari team boss after difficult season",
-      "snippet": "Frederic Vasseur resigns as Ferrari team principal with immediate effect.",
-      "link": "https://www.bbc.co.uk/sport/formula1/articles/c6lywezvrrn8o?at_medium=RSS&at_campaign=rss",
-      "source_name": "BBC Sport",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c493/live/c0f3a940-f7a3-11f1-b770-bfef53247cca.jpg",
-      "published_at": 1797242936000
     },
     {
       "id": "https://www.bbc.co.uk/sport/formula1/articles/c6zxvznrkvpko?at_medium=RSS&at_campaign=rss",
@@ -158,15 +149,6 @@
       "published_at": 1796920149000
     },
     {
-      "id": "https://www.motorsport.com/f1/news/f1s-return-to-v8-engines-in-2030-confirmed/10881988/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "title": "F1’s return to V8 engines in 2030 confirmed",
-      "snippet": "The last theoretical barrier to the return of V8 engines to Formula 1 has been cleared now that the FIA’s World Motor Sport Council has ratified a set of proposals agreed between the stakeholders earlier this month.While the formula introduced this year was originally due to remain until the expiry of the current Concorde Agreement at the end of 2030, widespread dissatisfaction with the ...Keep reading",
-      "link": "https://www.motorsport.com/f1/news/f1s-return-to-v8-engines-in-2030-confirmed/10881988/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "source_name": "Motorsport",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/6Al7yvNY/s6/lewis-hamilton-mercedes-f1-2.jpg",
-      "published_at": 1796904463000
-    },
-    {
       "id": "https://www.autosport.com/f1/news/early-race-debut-for-haas-f1-upside-down-rear-wing/10882488/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
       "title": "Early race debut made for upside-down rear wing prototype on Haas F1 car",
       "snippet": "Oliver Bearman’s 10th-place finish in Abu Dhabi wrapped up Haas’s 2026 Formula 1 season on a positive note and proved enough to fend off Audi for seventh in the constructors' championship. What went largely unnoticed, however, is that Bearman did it with a prototype of the team’s new upside-down rear wing that wasn’t initially meant to be raced.It is a curious detail because the wing ...Keep reading",
@@ -201,6 +183,24 @@
       "source_name": "Sky Sports",
       "image_url": "https://e0.365dm.com/26/12/1920x1080/skysports-antonelli-f1_7431313.jpg?20261212154309",
       "published_at": 1797089760000
+    },
+    {
+      "id": "https://www.motorsport.com/f1/news/max-verstappens-simply-lovely-catchphrase-gets-its-own-topps-trading-card/10882445/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "title": "Max Verstappen's \"simply lovely\" catchphrase gets its own Topps trading card",
+      "snippet": "Max Verstappen's fan-favourite team radio phrase has been turned into a collector's item.Trading card company Topps has revealed a signed Verstappen card inscribed with the words \"Simply Lovely\", which will be found in its upcoming Topps Composite Formula 1 set.\"Doesn't this look Simply Lovely? Find Max's 'Simply Lovely' card in Topps Composite F1, coming soon,\" Topps wrote on Instagram in ...Keep reading",
+      "link": "https://www.motorsport.com/f1/news/max-verstappens-simply-lovely-catchphrase-gets-its-own-topps-trading-card/10882445/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "source_name": "Motorsport",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/0mXykV56/s6/max-verstappen-red-bull-racing-a10882445-b708-2.jpg",
+      "published_at": 1797087901000
+    },
+    {
+      "id": "https://www.skysports.com/f1/news/12433/13622686/kimi-antonelli-collects-drivers-championship-trophy-for-2026-f1-title-win-at-fia-awards-with-mercedes-also-crowned",
+      "title": "Antonelli collects F1 championship trophy",
+      "snippet": "Kimi Antonelli was formally crowned as the 2026 world champion and collected the Drivers' Championship trophy at the end-of-year FIA Awards in Shanghai.",
+      "link": "https://www.skysports.com/f1/news/12433/13622686/kimi-antonelli-collects-drivers-championship-trophy-for-2026-f1-title-win-at-fia-awards-with-mercedes-also-crowned",
+      "source_name": "Sky Sports",
+      "image_url": "https://e1.365dm.com/26/12/1920x1080/skysports-kimi-antonelli_7431233.jpg?20261212150358",
+      "published_at": 1797087600000
     }
   ]
 }
