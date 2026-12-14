@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "last_updated": "2026-12-14T07:02:38.606898Z",
+    "last_updated": "2026-12-14T07:32:24.900593Z",
     "total_news": 22
   },
   "news": [
@@ -113,15 +113,6 @@
       "published_at": 1797089760000
     },
     {
-      "id": "https://www.motorsport.com/f1/news/max-verstappens-simply-lovely-catchphrase-gets-its-own-topps-trading-card/10882445/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "title": "Max Verstappen's \"simply lovely\" catchphrase gets its own Topps trading card",
-      "snippet": "Max Verstappen's fan-favourite team radio phrase has been turned into a collector's item.Trading card company Topps has revealed a signed Verstappen card inscribed with the words \"Simply Lovely\", which will be found in its upcoming Topps Composite Formula 1 set.\"Doesn't this look Simply Lovely? Find Max's 'Simply Lovely' card in Topps Composite F1, coming soon,\" Topps wrote on Instagram in ...Keep reading",
-      "link": "https://www.motorsport.com/f1/news/max-verstappens-simply-lovely-catchphrase-gets-its-own-topps-trading-card/10882445/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "source_name": "Motorsport",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/0mXykV56/s6/max-verstappen-red-bull-racing-a10882445-b708-2.jpg",
-      "published_at": 1797087901000
-    },
-    {
       "id": "https://www.bbc.co.uk/sport/formula1/articles/c6vg2jdj55q4o?at_medium=RSS&at_campaign=rss",
       "title": "Hamilton 'ecstatic' for Hadjar after stellar Abu Dhabi pole",
       "snippet": "Lewis Hamilton says he is \"ecstatic\" to see Isack Hadjar take his first pole position in F1 at the season-closing Abu Dhabi Grand Prix.",
@@ -174,6 +165,15 @@
       "source_name": "Motorsport",
       "image_url": "https://cdn-1.motorsport.com/images/amp/6Al7yvNY/s6/lewis-hamilton-mercedes-f1-2.jpg",
       "published_at": 1796904463000
+    },
+    {
+      "id": "https://www.motorsport.com/f1/news/max-verstappens-simply-lovely-catchphrase-gets-its-own-topps-trading-card/10882445/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "title": "Max Verstappen's \"simply lovely\" catchphrase gets its own Topps trading card",
+      "snippet": "Max Verstappen's fan-favourite team radio phrase has been turned into a collector's item.Trading card company Topps has revealed a signed Verstappen card inscribed with the words \"Simply Lovely\", which will be found in its upcoming Topps Composite Formula 1 set.\"Doesn't this look Simply Lovely? Find Max's 'Simply Lovely' card in Topps Composite F1, coming soon,\" Topps wrote on Instagram in ...Keep reading",
+      "link": "https://www.motorsport.com/f1/news/max-verstappens-simply-lovely-catchphrase-gets-its-own-topps-trading-card/10882445/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "source_name": "Motorsport",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/0mXykV56/s6/max-verstappen-red-bull-racing-a10882445-b708-2.jpg",
+      "published_at": 1797087901000
     },
     {
       "id": "https://www.motorsport.com/f1/news/oscar-piastri-takes-scissors-to-mclaren-team-members-beard-in-end-of-season-weight-saving/10882440/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
