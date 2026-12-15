@@ -1,17 +1,17 @@
 {
   "metadata": {
-    "last_updated": "2026-12-15T15:32:29.390070Z",
+    "last_updated": "2026-12-15T16:02:37.280680Z",
     "total_news": 22
   },
   "news": [
     {
-      "id": "https://www.motorsport.com/f1/news/williams-chooses-50th-anniversary-for-2027-season-launch-date/10883001/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "title": "Williams chooses 50th anniversary for 2027 season launch date",
-      "snippet": "Williams will unveil its 2027 Formula 1 livery at a London season launch event on 8 February, selecting the day on which Williams Grand Prix Engineering was officially incorporated 50 years ago. The team will then hold a two-week \"immersive fan experience\" in Waterloo, London from 11-28 February, with a handful of display cars from the team's history, including a showcar with the 2027 ...Keep reading",
-      "link": "https://www.motorsport.com/f1/news/williams-chooses-50th-anniversary-for-2027-season-launch-date/10883001/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "source_name": "Motorsport",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/YMXbjN32/s6/carlos-sainz-williams.jpg",
-      "published_at": 1797348498000
+      "id": "https://www.autosport.com/f1/news/williams-to-unveil-f1-2027-livery-in-february/10883003/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "title": "Williams to unveil F1 2027 livery on date of 50th anniversary",
+      "snippet": "Williams will unveil its 2027 Formula 1 livery at a London season launch event on 8 February, selecting the day on which Williams Grand Prix Engineering was officially incorporated 50 years ago. The team will then hold a two-week \"immersive fan experience\" in Waterloo from 11-28 February, with a handful of display cars from the team's history, including a showcar with the 2027 livery.The ...Keep reading",
+      "link": "https://www.autosport.com/f1/news/williams-to-unveil-f1-2027-livery-in-february/10883003/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "source_name": "Autosport",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/0R7BbxB2/s6/carlos-sainz-williams-2.jpg",
+      "published_at": 1797348975000
     },
     {
       "id": "https://www.motorsport.com/f1/news/lando-norris-reveals-how-f1-title-boosted-his-confidence-my-lows-are-not-as-low-/10882977/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
@@ -185,15 +185,6 @@
       "published_at": 1797190401000
     },
     {
-      "id": "https://www.motorsport.com/f1/news/the-story-behind-f1s-world-championship-trophy/10882566/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "title": "The story behind F1's world championship trophy",
-      "snippet": "Winning a Formula 1 world championship secures a place in history and receiving the world championship trophy means holding that history in your hands. More than a symbol of the ultimate achievement in F1, it is a link between generations of champions. Engraved on its surface are the names of the drivers who have shaped the championship, creating a connection between past, present and ...Keep reading",
-      "link": "https://www.motorsport.com/f1/news/the-story-behind-f1s-world-championship-trophy/10882566/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "source_name": "Motorsport",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/6AlvmG1Y/s6/andrea-kimi-antonelli-4.jpg",
-      "published_at": 1797177603000
-    },
-    {
       "id": "https://www.bbc.co.uk/sport/formula1/articles/cm4gnyn2dwxeo?at_medium=RSS&at_campaign=rss",
       "title": "FIA orders Russia to close offices in occupied Ukraine",
       "snippet": "Russia is ordered to close offices of its automobile federation that have been opened in occupied parts of Ukraine.",
@@ -201,6 +192,15 @@
       "source_name": "BBC Sport",
       "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c849/live/126cfde0-f569-11f1-a177-cdd300155b36.jpg",
       "published_at": 1797003108000
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/formula1/articles/c6vg27eeq3vko?at_medium=RSS&at_campaign=rss",
+      "title": "Wheatley to become Aston Martin team principal",
+      "snippet": "Aston Martin appoint former Audi team principal Jonathan Wheatley to lead their Formula 1 operations.",
+      "link": "https://www.bbc.co.uk/sport/formula1/articles/c6vg27eeq3vko?at_medium=RSS&at_campaign=rss",
+      "source_name": "BBC Sport",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b300/live/6022d100-f4d2-11f1-9160-45f9eb3457b6.jpg",
+      "published_at": 1796922169000
     }
   ]
 }
