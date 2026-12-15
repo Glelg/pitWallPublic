@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "last_updated": "2026-12-15T13:02:30.726996Z",
+    "last_updated": "2026-12-15T13:32:44.947356Z",
     "total_news": 22
   },
   "news": [
@@ -122,15 +122,6 @@
       "published_at": 1797242936000
     },
     {
-      "id": "https://www.bbc.co.uk/sport/formula1/articles/c6zxvznrkvpko?at_medium=RSS&at_campaign=rss",
-      "title": "Aston Martin ditch sponsor that supplies Israeli army",
-      "snippet": "Aston Martin has ended its sponsorship contract with a company that makes drones for the Israeli army.",
-      "link": "https://www.bbc.co.uk/sport/formula1/articles/c6zxvznrkvpko?at_medium=RSS&at_campaign=rss",
-      "source_name": "BBC Sport",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a72e/live/7b4768b0-f739-11f1-8851-fd9b8f0869f1.jpg",
-      "published_at": 1797196440000
-    },
-    {
       "id": "https://www.bbc.co.uk/sport/formula1/articles/ck9d7800ej48o?at_medium=RSS&at_campaign=rss",
       "title": "FIA rejects McLaren bid to overturn Norris penalty",
       "snippet": "F1's governing body rejects McLaren's attempt to overturn a penalty for Lando Norris in Abu Dhabi that cost them third place in the constructors' championship.",
@@ -156,6 +147,15 @@
       "source_name": "Sky Sports",
       "image_url": "https://e2.365dm.com/26/12/1920x1080/skysports-f1-start-race-abu-dhabi-gp_7429557.jpg?20261210114758",
       "published_at": 1796906100000
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/formula1/articles/c6zxvznrkvpko?at_medium=RSS&at_campaign=rss",
+      "title": "Aston Martin ditch sponsor that supplies Israeli army",
+      "snippet": "Aston Martin has ended its sponsorship contract with a company that makes drones for the Israeli army.",
+      "link": "https://www.bbc.co.uk/sport/formula1/articles/c6zxvznrkvpko?at_medium=RSS&at_campaign=rss",
+      "source_name": "BBC Sport",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a72e/live/7b4768b0-f739-11f1-8851-fd9b8f0869f1.jpg",
+      "published_at": 1797196440000
     },
     {
       "id": "https://www.autosport.com/f1/news/aston-martin-ends-controversial-ondas-f1-sponsorship-agreement/10882654/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
