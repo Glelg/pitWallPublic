@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "last_updated": "2026-12-15T01:02:26.174645Z",
+    "last_updated": "2026-12-15T01:32:30.943890Z",
     "total_news": 22
   },
   "news": [
@@ -140,15 +140,6 @@
       "published_at": 1797159603000
     },
     {
-      "id": "https://www.autosport.com/f1/news/what-f1s-v8-framework-really-means-and-the-key-factor-that-wasnt-publicly-announced/10882553/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "title": "What F1's V8 framework really means – and the key factor that wasn't publicly announced",
-      "snippet": "Ahead of the FIA prize giving ceremony in Shanghai, the return of V8 engines to Formula 1 was officially ratified by the FIA World Motor Sport Council. The framework had previously received unanimous approval from the Formula 1 Commission and the power unit manufacturers.The fact that the framework establishes the basic technical principles for the years from 2030 onwards is well known – a ...Keep reading",
-      "link": "https://www.autosport.com/f1/news/what-f1s-v8-framework-really-means-and-the-key-factor-that-wasnt-publicly-announced/10882553/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "source_name": "Autosport",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/YP7rVg42/s6/race-start-2.jpg",
-      "published_at": 1797153324000
-    },
-    {
       "id": "https://www.bbc.co.uk/sport/formula1/articles/ck9d7800ej48o?at_medium=RSS&at_campaign=rss",
       "title": "FIA rejects McLaren bid to overturn Norris penalty",
       "snippet": "F1's governing body rejects McLaren's attempt to overturn a penalty for Lando Norris in Abu Dhabi that cost them third place in the constructors' championship.",
@@ -192,6 +183,15 @@
       "source_name": "Motorsport",
       "image_url": "https://cdn-1.motorsport.com/images/amp/6grQ4pbY/s6/jonathan-wheatley-2.jpg",
       "published_at": 1796920149000
+    },
+    {
+      "id": "https://www.autosport.com/f1/news/what-f1s-v8-framework-really-means-and-the-key-factor-that-wasnt-publicly-announced/10882553/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "title": "What F1's V8 framework really means – and the key factor that wasn't publicly announced",
+      "snippet": "Ahead of the FIA prize giving ceremony in Shanghai, the return of V8 engines to Formula 1 was officially ratified by the FIA World Motor Sport Council. The framework had previously received unanimous approval from the Formula 1 Commission and the power unit manufacturers.The fact that the framework establishes the basic technical principles for the years from 2030 onwards is well known – a ...Keep reading",
+      "link": "https://www.autosport.com/f1/news/what-f1s-v8-framework-really-means-and-the-key-factor-that-wasnt-publicly-announced/10882553/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "source_name": "Autosport",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/YP7rVg42/s6/race-start-2.jpg",
+      "published_at": 1797153324000
     },
     {
       "id": "https://www.bbc.co.uk/sport/formula1/articles/cm4gnyn2dwxeo?at_medium=RSS&at_campaign=rss",
