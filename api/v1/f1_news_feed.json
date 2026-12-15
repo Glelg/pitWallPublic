@@ -1,9 +1,18 @@
 {
   "metadata": {
-    "last_updated": "2026-12-15T08:32:39.402340Z",
+    "last_updated": "2026-12-15T09:02:30.745702Z",
     "total_news": 22
   },
   "news": [
+    {
+      "id": "https://www.skysports.com/f1/news/12433/13623925/ferrari-should-involve-lewis-hamilton-in-decision-over-who-replaces-fred-vasseur-as-team-principal-says-karun-chandhok",
+      "title": "Chandhok: Ferrari must involve Hamilton in decision over Vasseur replacement",
+      "snippet": "Ferrari should ensure Lewis Hamilton is involved in the process of the Italian squad appointing a new team principal following Fred Vasseur's shock exit, according to Sky Sports F1's Karun Chandhok.",
+      "link": "https://www.skysports.com/f1/news/12433/13623925/ferrari-should-involve-lewis-hamilton-in-decision-over-who-replaces-fred-vasseur-as-team-principal-says-karun-chandhok",
+      "source_name": "Sky Sports",
+      "image_url": "https://e2.365dm.com/26/12/1920x1080/skysports-lewis-hamilton-ferrari_7433455.jpg?20261214232154",
+      "published_at": 1797325200000
+    },
     {
       "id": "https://www.skysports.com/f1/news/12433/13623926/fred-vasseur-lewis-hamilton-and-charles-leclerc-will-be-shocked-by-ferrari-team-principals-sudden-exit-says-martin-brundle",
       "title": "Brundle: Hamilton and Leclerc will be shocked Vasseur has gone",
@@ -192,15 +201,6 @@
       "source_name": "Autosport",
       "image_url": "https://cdn-1.motorsport.com/images/amp/YP7rVg42/s6/race-start-2.jpg",
       "published_at": 1797153324000
-    },
-    {
-      "id": "https://www.bbc.co.uk/sport/formula1/articles/cm4gnyn2dwxeo?at_medium=RSS&at_campaign=rss",
-      "title": "FIA orders Russia to close offices in occupied Ukraine",
-      "snippet": "Russia is ordered to close offices of its automobile federation that have been opened in occupied parts of Ukraine.",
-      "link": "https://www.bbc.co.uk/sport/formula1/articles/cm4gnyn2dwxeo?at_medium=RSS&at_campaign=rss",
-      "source_name": "BBC Sport",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c849/live/126cfde0-f569-11f1-a177-cdd300155b36.jpg",
-      "published_at": 1797003108000
     }
   ]
 }
