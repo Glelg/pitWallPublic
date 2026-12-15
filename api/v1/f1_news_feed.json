@@ -1,9 +1,18 @@
 {
   "metadata": {
-    "last_updated": "2026-12-15T12:02:23.290011Z",
+    "last_updated": "2026-12-15T12:32:22.957754Z",
     "total_news": 22
   },
   "news": [
+    {
+      "id": "https://www.motorsport.com/f1/news/toto-wolff-2018-is-when-i-first-believed-kimi-antonelli-could-win-an-f1-world-title/10882818/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "title": "Toto Wolff: 2018 is when I first believed Kimi Antonelli could win an F1 world title",
+      "snippet": "Back in 2018, Kimi Antonelli was an 11-year-old karting driver, but Mercedes team principal Toto Wolff says he already believed the Italian youngster could become a Formula 1 world champion.After signing with the German brand then – which was made official one year later – Antonelli proved he was deserving of that support with success at every level. He won the WSK Euro Series and the ...Keep reading",
+      "link": "https://www.motorsport.com/f1/news/toto-wolff-2018-is-when-i-first-believed-kimi-antonelli-could-win-an-f1-world-title/10882818/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "source_name": "Motorsport",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/2jEDrJ90/s6/andrea-kimi-antonelli-mercedes-2.jpg",
+      "published_at": 1797336101000
+    },
     {
       "id": "https://www.motorsport.com/f1/news/hadjar-not-much-pride-after-abu-dhabi-despite-his-first-pole/10882779/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
       "title": "Isack Hadjar dismisses breakthrough season pride after painful F1 Abu Dhabi GP",
@@ -192,15 +201,6 @@
       "source_name": "BBC Sport",
       "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b221/live/1556e860-f4ae-11f1-99bd-dd77511731ba.jpg",
       "published_at": 1796917556000
-    },
-    {
-      "id": "https://www.bbc.co.uk/sport/formula1/articles/cw62pd721q27o?at_medium=RSS&at_campaign=rss",
-      "title": "Verstappen's title? Antonelli to prove greatness? What 2026 tells us about 2027",
-      "snippet": "What can we learn from how the 2026 season ended for 2027? F1 correspondent Andrew Benson analyses in detail.",
-      "link": "https://www.bbc.co.uk/sport/formula1/articles/cw62pd721q27o?at_medium=RSS&at_campaign=rss",
-      "source_name": "BBC Sport",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3e15/live/3b269be0-f3cc-11f1-b69c-7967aa6eaa8e.jpg",
-      "published_at": 1796885772000
     }
   ]
 }
