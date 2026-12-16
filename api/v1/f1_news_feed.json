@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "last_updated": "2026-12-16T15:32:27.827476Z",
+    "last_updated": "2026-12-16T16:02:29.080929Z",
     "total_news": 22
   },
   "news": [
@@ -194,13 +194,13 @@
       "published_at": 1797267552000
     },
     {
-      "id": "https://www.skysports.com/f1/news/12433/13623791/fred-vasseur-the-potential-candidates-for-ferraris-next-team-principal-including-christian-horner-andrea-stella-massimo-rivola",
-      "title": "Who could replace Vasseur at Ferrari?",
-      "snippet": "Ferrari are searching for their sixth team principal in 13 years after Fred Vasseur's exit from Formula 1's most-scrutinised job was confirmed.",
-      "link": "https://www.skysports.com/f1/news/12433/13623791/fred-vasseur-the-potential-candidates-for-ferraris-next-team-principal-including-christian-horner-andrea-stella-massimo-rivola",
-      "source_name": "Sky Sports",
-      "image_url": "https://e1.365dm.com/26/12/1920x1080/skysports-f1-ferrari-christian-horner_7433088.jpg?20261214150635",
-      "published_at": 1797263580000
+      "id": "https://www.bbc.co.uk/sport/formula1/articles/c6lywezvrrn8o?at_medium=RSS&at_campaign=rss",
+      "title": "Vasseur resigns as Ferrari team boss after difficult season",
+      "snippet": "Frederic Vasseur resigns as Ferrari team principal with immediate effect.",
+      "link": "https://www.bbc.co.uk/sport/formula1/articles/c6lywezvrrn8o?at_medium=RSS&at_campaign=rss",
+      "source_name": "BBC Sport",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c493/live/c0f3a940-f7a3-11f1-b770-bfef53247cca.jpg",
+      "published_at": 1797242936000
     }
   ]
 }
