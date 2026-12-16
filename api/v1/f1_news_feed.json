@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "last_updated": "2026-12-16T00:32:22.036663Z",
+    "last_updated": "2026-12-16T01:02:32.440855Z",
     "total_news": 22
   },
   "news": [
@@ -12,6 +12,15 @@
       "source_name": "Autosport",
       "image_url": "https://cdn-1.motorsport.com/images/amp/YBe5ZPl2/s6/gianpiero-lambiase-red-bull-ra-2.jpg",
       "published_at": 1797352939000
+    },
+    {
+      "id": "https://www.motorsport.com/f1/news/jacques-villeneuve-blasts-hamilton-and-leclerc-as-children-throwing-their-toys-out-of-the-pram/10882942/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "title": "Jacques Villeneuve: Fred Vasseur was powerless in Lewis Hamilton and Charles Leclerc clashes",
+      "snippet": "Jacques Villeneuve is not pinning Ferrari’s leadership collapse solely on Fred Vasseur.Speaking on Sky Sports News after Vasseur resigned from his role as team principal with immediate effect citing \"personal reasons\", the 1997 Formula 1 world champion aimed his sharpest fire straight at Maranello’s cockpit - accusing Lewis Hamilton and Charles Leclerc of turning Ferrari’s 2026 season ...Keep reading",
+      "link": "https://www.motorsport.com/f1/news/jacques-villeneuve-blasts-hamilton-and-leclerc-as-children-throwing-their-toys-out-of-the-pram/10882942/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "source_name": "Motorsport",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/0mXylA46/s6/charles-leclerc-ferrari-lewis-a10882942-b704-2.jpg",
+      "published_at": 1797381618000
     },
     {
       "id": "https://www.motorsport.com/f1/news/cadillac-f1-overhaul-continues-as-hynes-and-symonds-leave/10883049/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
@@ -102,15 +111,6 @@
       "source_name": "Sky Sports",
       "image_url": "https://e2.365dm.com/26/12/1920x1080/skysports-lewis-hamilton-ferrari_7433455.jpg?20261214232154",
       "published_at": 1797325200000
-    },
-    {
-      "id": "https://www.skysports.com/f1/news/12433/13623926/fred-vasseur-lewis-hamilton-and-charles-leclerc-will-be-shocked-by-ferrari-team-principals-sudden-exit-says-martin-brundle",
-      "title": "Brundle: Hamilton and Leclerc will be shocked Vasseur has gone",
-      "snippet": "Ferrari drivers Lewis Hamilton and Charles Leclerc will be \"shocked\" by Fred Vasseur's sudden departure from his role as team principal, according to Martin Brundle.",
-      "link": "https://www.skysports.com/f1/news/12433/13623926/fred-vasseur-lewis-hamilton-and-charles-leclerc-will-be-shocked-by-ferrari-team-principals-sudden-exit-says-martin-brundle",
-      "source_name": "Sky Sports",
-      "image_url": "https://e1.365dm.com/26/12/1920x1080/skysports-lewis-hamilton-charles_7433399.jpg?20261214214447",
-      "published_at": 1797284700000
     },
     {
       "id": "https://www.motorsport.com/f1/news/stella-on-piastri-we-got-the-oscar-that-we-knew/10882802/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
