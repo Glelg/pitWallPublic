@@ -1,9 +1,18 @@
 {
   "metadata": {
-    "last_updated": "2026-12-16T17:32:31.334742Z",
+    "last_updated": "2026-12-16T18:02:27.481085Z",
     "total_news": 22
   },
   "news": [
+    {
+      "id": "https://www.skysports.com/f1/live-blog/12433/12466779/f1-news-rumours-and-gossip-formula-1-latest-updates-on-teams-driver-transfer-market-and-contracts",
+      "title": "Ferrari announce 2027 car launch date and name",
+      "snippet": "",
+      "link": "https://www.skysports.com/f1/live-blog/12433/12466779/f1-news-rumours-and-gossip-formula-1-latest-updates-on-teams-driver-transfer-market-and-contracts",
+      "source_name": "Sky Sports",
+      "image_url": "https://e2.365dm.com/26/11/1920x1080/skysports-f1-charles-leclerc_7401655.jpg?20261108212932",
+      "published_at": 1797442860000
+    },
     {
       "id": "https://www.motorsport.com/f1/news/ferrari-ceo-explains-fred-vasseurs-exit-as-f1-team-boss/10883328/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
       "title": "Ferrari CEO explains Fred Vasseur's exit as F1 team boss",
@@ -19,17 +28,8 @@
       "snippet": "Benedetto Vigna may only be the interim boss of the Ferrari Formula 1 outfit, but he looked very much at home in the seat Fred Vasseur occupied until last Monday. At Ferrari's traditional Christmas media lunch in Maranello, Vigna wanted to express his gratitude to the Frenchman before settling into a long media session.A new team principal will be named, but the impression is that Vigna, who ...Keep reading",
       "link": "https://www.autosport.com/f1/news/5pm-gmt-what-ferrari-wants-in-its-next-team-principal-we-need-leadership-not-big-names/10883324/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
       "source_name": "Autosport",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/0ZqAlKN6/s6/charles-leclerc-ferrari-lewis-.jpg",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/0rVP44G0/s6/benedetto-vigna-ferrari-ceo-2.jpg",
       "published_at": 1797440599000
-    },
-    {
-      "id": "https://www.motorsport.com/f1/news/ferrari-reveals-name-and-launch-date-for-2027-f1-car/10883299/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "title": "Ferrari reveals name and launch date for 2027 F1 car",
-      "snippet": "Ferrari has christened its 2027 Formula 1 challenger the SF-27, following the naming tradition of this year's car, with a launch set for 17 February in Maranello.The Italian marque’s CEO Benedetto Vigna revealed the name and launch date at Ferrari's annual Christmas lunch with select media, including Motorsport.com, at the Scuderia's headquarters in Maranello.F1 is holding its second ...Keep reading",
-      "link": "https://www.motorsport.com/f1/news/ferrari-reveals-name-and-launch-date-for-2027-f1-car/10883299/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "source_name": "Motorsport",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/0mXyZq56/s6/lewis-hamilton-ferrari.jpg",
-      "published_at": 1797440463000
     },
     {
       "id": "https://www.motorsport.com/f1/news/cadillac-f1-owners-cleared-from-criminal-investigation-in-united-states/10883309/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
