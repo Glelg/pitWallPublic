@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "last_updated": "2026-12-16T02:02:39.772368Z",
+    "last_updated": "2026-12-16T02:32:25.566959Z",
     "total_news": 22
   },
   "news": [
@@ -167,15 +167,6 @@
       "published_at": 1797244704000
     },
     {
-      "id": "https://www.bbc.co.uk/sport/formula1/articles/c6lywezvrrn8o?at_medium=RSS&at_campaign=rss",
-      "title": "Vasseur resigns as Ferrari team boss after difficult season",
-      "snippet": "Frederic Vasseur resigns as Ferrari team principal with immediate effect.",
-      "link": "https://www.bbc.co.uk/sport/formula1/articles/c6lywezvrrn8o?at_medium=RSS&at_campaign=rss",
-      "source_name": "BBC Sport",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c493/live/c0f3a940-f7a3-11f1-b770-bfef53247cca.jpg",
-      "published_at": 1797242936000
-    },
-    {
       "id": "https://www.bbc.co.uk/sport/formula1/articles/ck9d7800ej48o?at_medium=RSS&at_campaign=rss",
       "title": "FIA rejects McLaren bid to overturn Norris penalty",
       "snippet": "F1's governing body rejects McLaren's attempt to overturn a penalty for Lando Norris in Abu Dhabi that cost them third place in the constructors' championship.",
@@ -201,6 +192,15 @@
       "source_name": "Sky Sports",
       "image_url": "https://e2.365dm.com/26/12/1920x1080/skysports-f1-start-race-abu-dhabi-gp_7429557.jpg?20261210114758",
       "published_at": 1796906100000
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/formula1/articles/c6lywezvrrn8o?at_medium=RSS&at_campaign=rss",
+      "title": "Vasseur resigns as Ferrari team boss after difficult season",
+      "snippet": "Frederic Vasseur resigns as Ferrari team principal with immediate effect.",
+      "link": "https://www.bbc.co.uk/sport/formula1/articles/c6lywezvrrn8o?at_medium=RSS&at_campaign=rss",
+      "source_name": "BBC Sport",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c493/live/c0f3a940-f7a3-11f1-b770-bfef53247cca.jpg",
+      "published_at": 1797242936000
     }
   ]
 }
