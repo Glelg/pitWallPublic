@@ -1,9 +1,18 @@
 {
   "metadata": {
-    "last_updated": "2026-12-17T16:02:34.684653Z",
+    "last_updated": "2026-12-17T16:32:37.364702Z",
     "total_news": 22
   },
   "news": [
+    {
+      "id": "https://www.motorsport.com/f1/news/former-f1-driver-adrian-sutils-fraud-trial-opens-over-alleged-double-financing-of-hypercars/10883524/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "title": "Former F1 driver Adrian Sutil's fraud trial opens over alleged double-financing of hypercars",
+      "snippet": "Former Formula 1 driver Adrian Sutil's trial began at Stuttgart's Regional Court on Wednesday, after the 43-year-old was arrested in 2025.Prosecutors have charged him with aggravated fraud and embezzlement, both allegedly committed jointly with others. According to the indictment, as reported by the dpa news agency, the case covers 60 counts of embezzlement between November 2020 and October ...Keep reading",
+      "link": "https://www.motorsport.com/f1/news/former-f1-driver-adrian-sutils-fraud-trial-opens-over-alleged-double-financing-of-hypercars/10883524/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "source_name": "Motorsport",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/0oOMPg10/s6/adrian-sutil-force-india-f1-vj-a10883524-b708-2.jpg",
+      "published_at": 1797524258000
+    },
     {
       "id": "https://www.motorsport.com/f1/news/jeremy-clarkson-says-lewis-hamilton-seems-to-get-his-opinions-from-an-algorithm/10883520/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
       "title": "Jeremy Clarkson says Lewis Hamilton \"seems to get his opinions from an algorithm\"",
@@ -192,15 +201,6 @@
       "source_name": "Sky Sports",
       "image_url": "https://e2.365dm.com/26/12/1920x1080/skysports-f1-start-race-abu-dhabi-gp_7429557.jpg?20261210114758",
       "published_at": 1796906100000
-    },
-    {
-      "id": "https://www.motorsport.com/f1/news/kimi-antonelli-record-breaking-campaign-in-numbers/10882026/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "title": "Kimi Antonelli’s record-breaking F1 season in numbers",
-      "snippet": "Youngest polesitterPrevious record: Sebastian Vettel – 21y, 2m, 11d – 2008 Italian GPNew record: Kimi Antonelli – 19y, 6m, 18d – 2026 Chinese GPKimi Antonelli broke a number of age-related records on his way to his maiden Formula 1 title, starting with his pole position at the Chinese Grand Prix. The Italian outpaced team-mate George Russell by 0.222s to clinch pole at Shanghai ...Keep reading",
-      "link": "https://www.motorsport.com/f1/news/kimi-antonelli-record-breaking-campaign-in-numbers/10882026/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "source_name": "Motorsport",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/63Qa3m72/s6/lewis-hamilton-ferrari-max-ver.jpg",
-      "published_at": 1797235876000
     }
   ]
 }
