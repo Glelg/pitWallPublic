@@ -1,17 +1,26 @@
 {
   "metadata": {
-    "last_updated": "2026-12-17T11:32:33.587847Z",
+    "last_updated": "2026-12-17T12:02:39.338446Z",
     "total_news": 22
   },
   "news": [
     {
-      "id": "https://www.motorsport.com/f1/news/inside-ferraris-intriguing-christmas-lunch-as-its-f1-team-boss-search-ramps-up/10883423/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "title": "Inside Ferrari's intriguing Christmas lunch as F1 team boss search ramps up",
-      "snippet": "Until Monday morning, Ferrari's annual Christmas lunch in Maranello was shaping up to be a chance to catch up with its team principal Fred Vasseur to grill him over the team's achievements and failings in the 2026 Formula 1 season.That changed on Monday morning, when Ferrari announced the bombshell news that Vasseur had handed in his badge due to \"personal reasons\". Some wondered if ...Keep reading",
-      "link": "https://www.motorsport.com/f1/news/inside-ferraris-intriguing-christmas-lunch-as-its-f1-team-boss-search-ramps-up/10883423/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "id": "https://www.bbc.co.uk/sport/formula1/articles/cq1433epmm2zo?at_medium=RSS&at_campaign=rss",
+      "title": "Ferrari want 'confident humility' from new team boss",
+      "snippet": "Ferrari chief executive officer Benedetto Vigna outlines the qualities he would want the next team principal to have.",
+      "link": "https://www.bbc.co.uk/sport/formula1/articles/cq1433epmm2zo?at_medium=RSS&at_campaign=rss",
+      "source_name": "BBC Sport",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/25b2/live/cf8ce6c0-fa0e-11f1-9bd3-41cc38a77406.jpg",
+      "published_at": 1797508507000
+    },
+    {
+      "id": "https://www.motorsport.com/f1/news/will-audis-2027-f1-season-actually-be-a-write-off/10883255/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "title": "Will Audi’s 2027 F1 season actually be a write-off?",
+      "snippet": "The 2026 Formula 1 season marked the first time an engine manufacturer made its world championship debut in 24 years – and there were actually two of them at once: Red Bull Ford and Audi.It hasn’t been easy for the German constructor, which has been lagging on pacesetter Red Bull by more than 4% in the ADUO ranking, which is based on the internal combustion engine.Nico Hulkenberg and ...Keep reading",
+      "link": "https://www.motorsport.com/f1/news/will-audis-2027-f1-season-actually-be-a-write-off/10883255/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
       "source_name": "Motorsport",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/YP74kXG2/s6/scuderia-ferrari-lunch.jpg",
-      "published_at": 1797505528000
+      "image_url": "https://cdn-1.motorsport.com/images/amp/0arEJmw2/s6/freddie-slater-audi-f1-team.jpg",
+      "published_at": 1797508064000
     },
     {
       "id": "https://www.motorsport.com/f1/news/john-elkann-delivers-punchy-warning-as-fred-vasseur-resigns-in-front-of-40-senior-staff/10883052/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
@@ -192,15 +201,6 @@
       "source_name": "Sky Sports",
       "image_url": "https://e1.365dm.com/26/12/1920x1080/skysports-gianpiero-lambiase_7433911.jpg?20261215164806",
       "published_at": 1797352800000
-    },
-    {
-      "id": "https://www.autosport.com/f1/news/williams-to-unveil-f1-2027-livery-in-february/10883003/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "title": "Williams to unveil F1 2027 livery on date of 50th anniversary",
-      "snippet": "Williams will unveil its 2027 Formula 1 livery at a London season launch event on 8 February, selecting the day on which Williams Grand Prix Engineering was officially incorporated 50 years ago. The team will then hold a two-week \"immersive fan experience\" in Waterloo from 11-28 February, with a handful of display cars from the team's history, including a showcar with the 2027 livery.The ...Keep reading",
-      "link": "https://www.autosport.com/f1/news/williams-to-unveil-f1-2027-livery-in-february/10883003/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "source_name": "Autosport",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/0R7BbxB2/s6/carlos-sainz-williams-2.jpg",
-      "published_at": 1797348975000
     }
   ]
 }
