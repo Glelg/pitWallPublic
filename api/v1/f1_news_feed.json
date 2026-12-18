@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "last_updated": "2026-12-18T01:32:38.909578Z",
+    "last_updated": "2026-12-18T02:02:32.500541Z",
     "total_news": 22
   },
   "news": [
@@ -149,15 +149,6 @@
       "published_at": 1797419709000
     },
     {
-      "id": "https://www.motorsport.com/f1/news/why-ferraris-deficit-in-f1-is-not-just-about-power/10883135/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "title": "Why Ferrari's deficit in F1 is not just about power",
-      "snippet": "According to Lewis Hamilton, Ferrari could have ended the 2026 Formula 1 season with a world championship had its power unit been better, a view shared by several of its rivals. Last summer, Lando Norris even suggested that the Scuderia would “embarrass” the opposition with a more competitive engine.The reality, however, is considerably more complex than that, as its now former team ...Keep reading",
-      "link": "https://www.motorsport.com/f1/news/why-ferraris-deficit-in-f1-is-not-just-about-power/10883135/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "source_name": "Motorsport",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/27NoL3v0/s6/charles-leclerc-ferrari-lando-.jpg",
-      "published_at": 1797413833000
-    },
-    {
       "id": "https://www.bbc.co.uk/sport/formula1/articles/ck9d7800ej48o?at_medium=RSS&at_campaign=rss",
       "title": "FIA rejects McLaren bid to overturn Norris penalty",
       "snippet": "F1's governing body rejects McLaren's attempt to overturn a penalty for Lando Norris in Abu Dhabi that cost them third place in the constructors' championship.",
@@ -201,6 +192,15 @@
       "source_name": "Autosport",
       "image_url": "https://cdn-1.motorsport.com/images/amp/YBe5ZPl2/s6/gianpiero-lambiase-red-bull-ra-2.jpg",
       "published_at": 1797352939000
+    },
+    {
+      "id": "https://www.motorsport.com/f1/news/why-ferraris-deficit-in-f1-is-not-just-about-power/10883135/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "title": "Why Ferrari's deficit in F1 is not just about power",
+      "snippet": "According to Lewis Hamilton, Ferrari could have ended the 2026 Formula 1 season with a world championship had its power unit been better, a view shared by several of its rivals. Last summer, Lando Norris even suggested that the Scuderia would “embarrass” the opposition with a more competitive engine.The reality, however, is considerably more complex than that, as its now former team ...Keep reading",
+      "link": "https://www.motorsport.com/f1/news/why-ferraris-deficit-in-f1-is-not-just-about-power/10883135/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "source_name": "Motorsport",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/27NoL3v0/s6/charles-leclerc-ferrari-lando-.jpg",
+      "published_at": 1797413833000
     }
   ]
 }
