@@ -1,9 +1,18 @@
 {
   "metadata": {
-    "last_updated": "2026-12-18T13:02:38.535373Z",
+    "last_updated": "2026-12-18T13:32:30.199682Z",
     "total_news": 22
   },
   "news": [
+    {
+      "id": "https://www.motorsport.com/f1/news/isack-hadjar-takes-on-wrc-dakar-and-formula-e-drivers-in-red-bull-off-road-challenge/10883715/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "title": "Isack Hadjar takes on WRC, Dakar and Formula E drivers in Red Bull off-road challenge",
+      "snippet": "Formula 1 driver Isack Hadjar took on an off-road challenge against fellow Red Bull Motorsport drivers: Toyota's World Rally Championship driver Takamoto Katsuta, Dakar Rally driver Mattias Ekström and Formula E driver Pepe Marti.While Hadjar won the long jump competition, it was Katsuta who left as its \"four-wheel champion\".The drivers competed in three tests: a long jump in a Dakar ...Keep reading",
+      "link": "https://www.motorsport.com/f1/news/isack-hadjar-takes-on-wrc-dakar-and-formula-e-drivers-in-red-bull-off-road-challenge/10883715/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "source_name": "Motorsport",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/6DGqX1DY/s6/6-isack-hadjar-red-bull-a10883715-b708-2.jpg",
+      "published_at": 1797598804000
+    },
     {
       "id": "https://www.motorsport.com/f1/news/martin-brundle-calls-ferrari-a-revolving-door-and-explains-why-christian-horner-wont-take-the-poiso/10882952/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
       "title": "Why Martin Brundle says Christian Horner won’t take the \"poisoned chalice\" Ferrari team chief role",
@@ -192,15 +201,6 @@
       "source_name": "Sky Sports",
       "image_url": "https://e1.365dm.com/26/12/1920x1080/skysports-benedetto-vigna-lewis-hamilton_7435957.jpg?20261217191307",
       "published_at": 1797444900000
-    },
-    {
-      "id": "https://www.autosport.com/f1/news/5pm-gmt-what-ferrari-wants-in-its-next-team-principal-we-need-leadership-not-big-names/10883324/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "title": "What Ferrari wants in its next team principal: \"We need leadership, not big names\"",
-      "snippet": "Benedetto Vigna may only be the interim boss of the Ferrari Formula 1 outfit, but he looked very much at home in the seat Fred Vasseur occupied until last Monday. At Ferrari's traditional Christmas media lunch in Maranello, Vigna wanted to express his gratitude to the Frenchman before settling into a long media session.A new team principal will be named, but the impression is that Vigna, who ...Keep reading",
-      "link": "https://www.autosport.com/f1/news/5pm-gmt-what-ferrari-wants-in-its-next-team-principal-we-need-leadership-not-big-names/10883324/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "source_name": "Autosport",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/0rVP44G0/s6/benedetto-vigna-ferrari-ceo-2.jpg",
-      "published_at": 1797440599000
     }
   ]
 }
