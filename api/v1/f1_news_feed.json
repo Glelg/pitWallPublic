@@ -1,9 +1,18 @@
 {
   "metadata": {
-    "last_updated": "2026-12-19T10:32:32.338654Z",
+    "last_updated": "2026-12-19T11:02:33.357563Z",
     "total_news": 22
   },
   "news": [
+    {
+      "id": "https://www.motorsport.com/f1/news/george-russell-teases-january-reveal-for-summery-new-car-he-came-up-with-in-2023/10883898/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "title": "George Russell teases January reveal for \"summery\" new car he came up with in 2023",
+      "snippet": "Mercedes Formula 1 driver George Russell has teased a new car that nobody has seen yet, and he says it will be revealed in January.The Briton mentioned it in a winter break clip filmed at Yas Marina over the season finale in Abu Dhabi, which the team posted on Instagram. Asked what he had planned for the off-season, Russell ran through a crowded few weeks of travel before turning to the ...Keep reading",
+      "link": "https://www.motorsport.com/f1/news/george-russell-teases-january-reveal-for-summery-new-car-he-came-up-with-in-2023/10883898/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "source_name": "Motorsport",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/6DGqXQGY/s6/george-russell-mercedes-a10883898-b708-2.jpg",
+      "published_at": 1797677371000
+    },
     {
       "id": "https://www.motorsport.com/f1/news/ferrari-unhappy-with-fading-finish-to-f1-2026-as-ceo-calls-for-harmony-to-be-restored/10883702/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
       "title": "Ferrari unhappy with fading finish to F1 2026 as CEO calls for harmony to be restored",
@@ -192,15 +201,6 @@
       "source_name": "Motorsport",
       "image_url": "https://cdn-1.motorsport.com/images/amp/2dEoNdDY/s6/mercedes-team-member-with-winn-a10883546-b708-2.jpg",
       "published_at": 1797528563000
-    },
-    {
-      "id": "https://www.motorsport.com/f1/news/mercedes-highlighted-f1-2026-as-our-year-during-ground-effect-struggles/10883498/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "title": "Mercedes highlighted F1 2026 as \"our year\" during ground-effect struggles",
-      "snippet": "Toto Wolff has revealed that Mercedes pinpointed the 2026 Formula 1 campaign as “our year” during its title drought in the ground effect era.The Silver Arrows dominated its way to a ninth constructors’ title and 10th drivers’ crown via Kimi Antonelli this season to end a barren championship run that stretched back to 2021.That is because Mercedes failed to master the switch to ...Keep reading",
-      "link": "https://www.motorsport.com/f1/news/mercedes-highlighted-f1-2026-as-our-year-during-ground-effect-struggles/10883498/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "source_name": "Motorsport",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/YBVjRgJY/s6/george-russell-mercedes-andrea.jpg",
-      "published_at": 1797526803000
     }
   ]
 }
