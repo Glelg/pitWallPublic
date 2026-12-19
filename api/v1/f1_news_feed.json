@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "last_updated": "2026-12-19T07:32:28.929291Z",
+    "last_updated": "2026-12-19T08:02:38.934324Z",
     "total_news": 22
   },
   "news": [
@@ -167,15 +167,6 @@
       "published_at": 1797524258000
     },
     {
-      "id": "https://www.motorsport.com/f1/news/jeremy-clarkson-says-lewis-hamilton-seems-to-get-his-opinions-from-an-algorithm/10883520/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "title": "Jeremy Clarkson says Lewis Hamilton \"seems to get his opinions from an algorithm\"",
-      "snippet": "Jeremy Clarkson has become the latest celebrity to take aim at Lewis Hamilton over the comments the seven-time Formula 1 world champion made about wealth during the Abu Dhabi Grand Prix weekend.Writing in The Sunday Times, Clarkson commented on what Hamilton sai as he urged people of his generation to spend less time on social media.\"Let's examine the case of Lewis Hamilton. He's a lovely ...Keep reading",
-      "link": "https://www.motorsport.com/f1/news/jeremy-clarkson-says-lewis-hamilton-seems-to-get-his-opinions-from-an-algorithm/10883520/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "source_name": "Motorsport",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/0rVPa4O0/s6/lewis-hamilton-ferrari-a10883520-b708-2.jpg",
-      "published_at": 1797522551000
-    },
-    {
       "id": "https://www.bbc.co.uk/sport/formula1/articles/ck9d7800ej48o?at_medium=RSS&at_campaign=rss",
       "title": "FIA rejects McLaren bid to overturn Norris penalty",
       "snippet": "F1's governing body rejects McLaren's attempt to overturn a penalty for Lando Norris in Abu Dhabi that cost them third place in the constructors' championship.",
@@ -201,6 +192,15 @@
       "source_name": "Sky Sports",
       "image_url": "https://e2.365dm.com/26/12/1920x1080/skysports-f1-start-race-abu-dhabi-gp_7429557.jpg?20261210114758",
       "published_at": 1796906100000
+    },
+    {
+      "id": "https://www.autosport.com/f1/news/lambiase-to-join-mclaren-in-july/10883024/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "title": "Lambiase to officially join McLaren in July during 2027 F1 season",
+      "snippet": "Gianpiero Lambiase will start his new role as chief racing officer at McLaren's Formula 1 team on 1 July 2027, when his gardening leave from Red Bull ends.Lambiase concluded his final race with Red Bull at the 2026 Abu Dhabi finale, culminating in victory with Max Verstappen - whom Lambiase has engineered since the Dutchman joined the squad in 2016. After serving a six-month spell of ...Keep reading",
+      "link": "https://www.autosport.com/f1/news/lambiase-to-join-mclaren-in-july/10883024/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "source_name": "Autosport",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/YBe5ZPl2/s6/gianpiero-lambiase-red-bull-ra-2.jpg",
+      "published_at": 1797352939000
     }
   ]
 }
