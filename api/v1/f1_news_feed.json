@@ -1,9 +1,18 @@
 {
   "metadata": {
-    "last_updated": "2026-12-21T06:02:26.460352Z",
+    "last_updated": "2026-12-21T06:32:32.211506Z",
     "total_news": 22
   },
   "news": [
+    {
+      "id": "https://www.skysports.com/f1/news/12433/13625057/max-verstappen-kimi-antonelli-f1-pundits-pick-best-drivers-and-team-principal-of-the-2026-season-in-podcast-debate",
+      "title": "Who are pundits' F1 driver and team boss of the year?",
+      "snippet": "Another year of Formula 1 is complete and another world champion has been crowned, but which drivers stood out from the rest in 2026?",
+      "link": "https://www.skysports.com/f1/news/12433/13625057/max-verstappen-kimi-antonelli-f1-pundits-pick-best-drivers-and-team-principal-of-the-2026-season-in-podcast-debate",
+      "source_name": "Sky Sports",
+      "image_url": "https://e2.365dm.com/26/12/1920x1080/skysports-f1-drivers-group_7436220.jpg?20261217234727",
+      "published_at": 1797832800000
+    },
     {
       "id": "https://www.motorsport.com/f1/news/ferrari-cannot-justify-favouring-lewis-hamilton-or-charles-leclerc-according-to-eddie-irvine/10884111/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
       "title": "Ferrari cannot justify favouring Lewis Hamilton or Charles Leclerc, according to Eddie Irvine",
@@ -86,15 +95,6 @@
       "published_at": 1797691599000
     },
     {
-      "id": "https://www.motorsport.com/f1/news/emily-in-paris-star-lily-collins-recalls-sergio-perez-f1-hot-laps-that-left-her-almost-vomiting/10883912/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "title": "\"Emily in Paris\" star Lily Collins recalls Sergio Perez F1 hot laps that left her \"almost vomiting\"",
-      "snippet": "Emily in Paris star Lily Collins has shared details on the hot laps experience with Cadillac Formula 1 driver Sergio Perez, which was filmed as part of the upcoming series of the Netflix show.Collins was promoting the sixth season of the romantic comedy, which will be released on 24 December. Netflix has said the final season takes Collins’s character to Greece and Monaco, and Collins was ...Keep reading",
-      "link": "https://www.motorsport.com/f1/news/emily-in-paris-star-lily-collins-recalls-sergio-perez-f1-hot-laps-that-left-her-almost-vomiting/10883912/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "source_name": "Motorsport",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/YBVokJnY/s6/lily-collins-sergio-perez-cadi-a10883912-b708-2.jpg",
-      "published_at": 1797690602000
-    },
-    {
       "id": "https://www.bbc.co.uk/sport/formula1/articles/ck9d7800ej48o?at_medium=RSS&at_campaign=rss",
       "title": "FIA rejects McLaren bid to overturn Norris penalty",
       "snippet": "F1's governing body rejects McLaren's attempt to overturn a penalty for Lando Norris in Abu Dhabi that cost them third place in the constructors' championship.",
@@ -138,6 +138,15 @@
       "source_name": "Autosport",
       "image_url": "https://cdn-1.motorsport.com/images/amp/63Qa3m72/s6/lewis-hamilton-ferrari-max-ver.jpg",
       "published_at": 1797235885000
+    },
+    {
+      "id": "https://www.motorsport.com/f1/news/emily-in-paris-star-lily-collins-recalls-sergio-perez-f1-hot-laps-that-left-her-almost-vomiting/10883912/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "title": "\"Emily in Paris\" star Lily Collins recalls Sergio Perez F1 hot laps that left her \"almost vomiting\"",
+      "snippet": "Emily in Paris star Lily Collins has shared details on the hot laps experience with Cadillac Formula 1 driver Sergio Perez, which was filmed as part of the upcoming series of the Netflix show.Collins was promoting the sixth season of the romantic comedy, which will be released on 24 December. Netflix has said the final season takes Collins’s character to Greece and Monaco, and Collins was ...Keep reading",
+      "link": "https://www.motorsport.com/f1/news/emily-in-paris-star-lily-collins-recalls-sergio-perez-f1-hot-laps-that-left-her-almost-vomiting/10883912/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "source_name": "Motorsport",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/YBVokJnY/s6/lily-collins-sergio-perez-cadi-a10883912-b708-2.jpg",
+      "published_at": 1797690602000
     },
     {
       "id": "https://www.motorsport.com/f1/news/martin-brundle-recalls-kim-kardashian-monaco-gp-run-in-and-admits-f1-grid-walk-still-scares-him/10883907/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
@@ -192,15 +201,6 @@
       "source_name": "BBC Sport",
       "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/25b2/live/cf8ce6c0-fa0e-11f1-9bd3-41cc38a77406.jpg",
       "published_at": 1797508507000
-    },
-    {
-      "id": "https://www.bbc.co.uk/sport/motorsport/articles/ckwy99593lx8o?at_medium=RSS&at_campaign=rss",
-      "title": "F1 dream 'not finished' for IndyCar recruit Dunne",
-      "snippet": "Formula 2 champion Alex Dunne says his goal of racing in Formula 1 is \"not finished\" as he eyes up a possible dual-role along with his confirmed IndyCar schedule.",
-      "link": "https://www.bbc.co.uk/sport/motorsport/articles/ckwy99593lx8o?at_medium=RSS&at_campaign=rss",
-      "source_name": "BBC Sport",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/eaf0/live/1cd41980-fa3c-11f1-9bf3-3358e77b22d3.jpg",
-      "published_at": 1797531295000
     }
   ]
 }
