@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "last_updated": "2026-12-22T05:02:23.241369Z",
+    "last_updated": "2026-12-22T05:32:34.693494Z",
     "total_news": 22
   },
   "news": [
@@ -104,15 +104,6 @@
       "published_at": 1797777004000
     },
     {
-      "id": "https://www.motorsport.com/f1/news/why-martin-brundle-names-ayrton-senna-as-greatest-f1-driver/10884054/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "title": "Why Martin Brundle names Ayrton Senna as greatest F1 driver",
-      "snippet": "Former Formula 1 driver and Sky Sports pundit Martin Brundle explained why he rates Ayrton Senna as the greatest driver of all time, and how the Brazilian’s approach differed from Michael Schumacher’s.Speaking on The Chris Evans Breakfast Show on Virgin Radio, the former Benetton driver noted that Sir Jackie Stewart and Sir Stirling Moss both named Juan Manuel Fangio as the best ever, and ...Keep reading",
-      "link": "https://www.motorsport.com/f1/news/why-martin-brundle-names-ayrton-senna-as-greatest-f1-driver/10884054/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "source_name": "Motorsport",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/24Qe79AY/s6/ayrton-senna-mclaren-a10884054-b708-2.jpg",
-      "published_at": 1797773403000
-    },
-    {
       "id": "https://www.bbc.co.uk/sport/formula1/articles/ck9d7800ej48o?at_medium=RSS&at_campaign=rss",
       "title": "FIA rejects McLaren bid to overturn Norris penalty",
       "snippet": "F1's governing body rejects McLaren's attempt to overturn a penalty for Lando Norris in Abu Dhabi that cost them third place in the constructors' championship.",
@@ -156,6 +147,15 @@
       "source_name": "Autosport",
       "image_url": "https://cdn-1.motorsport.com/images/amp/63Qa3m72/s6/lewis-hamilton-ferrari-max-ver.jpg",
       "published_at": 1797235885000
+    },
+    {
+      "id": "https://www.motorsport.com/f1/news/why-martin-brundle-names-ayrton-senna-as-greatest-f1-driver/10884054/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "title": "Why Martin Brundle names Ayrton Senna as greatest F1 driver",
+      "snippet": "Former Formula 1 driver and Sky Sports pundit Martin Brundle explained why he rates Ayrton Senna as the greatest driver of all time, and how the Brazilian’s approach differed from Michael Schumacher’s.Speaking on The Chris Evans Breakfast Show on Virgin Radio, the former Benetton driver noted that Sir Jackie Stewart and Sir Stirling Moss both named Juan Manuel Fangio as the best ever, and ...Keep reading",
+      "link": "https://www.motorsport.com/f1/news/why-martin-brundle-names-ayrton-senna-as-greatest-f1-driver/10884054/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "source_name": "Motorsport",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/24Qe79AY/s6/ayrton-senna-mclaren-a10884054-b708-2.jpg",
+      "published_at": 1797773403000
     },
     {
       "id": "https://www.motorsport.com/f1/news/2027-formula-1-pre-season-testing-all-dates-details-and-key-information/10883772/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
