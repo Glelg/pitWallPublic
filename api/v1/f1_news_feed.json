@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "last_updated": "2026-12-22T15:32:34.553414Z",
+    "last_updated": "2026-12-22T16:02:27.870737Z",
     "total_news": 22
   },
   "news": [
@@ -122,15 +122,6 @@
       "published_at": 1797832800000
     },
     {
-      "id": "https://www.motorsport.com/f1/news/ferrari-cannot-justify-favouring-lewis-hamilton-or-charles-leclerc-according-to-eddie-irvine/10884111/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "title": "Ferrari cannot justify favouring Lewis Hamilton or Charles Leclerc, according to Eddie Irvine",
-      "snippet": "Former Formula 1 driver Eddie Irvine has argued that Ferrari would struggle to justify making either Lewis Hamilton or Charles Leclerc its lead driver.Hamilton and Leclerc were far more evenly matched in their second season as team-mates. The seven-time champion won in Barcelona in June and Leclerc secured a win at the British Grand Prix a month later. The Maranello duo ended the season fifth ...Keep reading",
-      "link": "https://www.motorsport.com/f1/news/ferrari-cannot-justify-favouring-lewis-hamilton-or-charles-leclerc-according-to-eddie-irvine/10884111/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "source_name": "Motorsport",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/6DGgddxY/s6/lewis-hamilton-charles-leclerc-a10884111-b704-2.jpg",
-      "published_at": 1797810912000
-    },
-    {
       "id": "https://www.bbc.co.uk/sport/formula1/articles/ck9d7800ej48o?at_medium=RSS&at_campaign=rss",
       "title": "FIA rejects McLaren bid to overturn Norris penalty",
       "snippet": "F1's governing body rejects McLaren's attempt to overturn a penalty for Lando Norris in Abu Dhabi that cost them third place in the constructors' championship.",
@@ -174,6 +165,15 @@
       "source_name": "Autosport",
       "image_url": "https://cdn-1.motorsport.com/images/amp/63Qa3m72/s6/lewis-hamilton-ferrari-max-ver.jpg",
       "published_at": 1797235885000
+    },
+    {
+      "id": "https://www.motorsport.com/f1/news/ferrari-cannot-justify-favouring-lewis-hamilton-or-charles-leclerc-according-to-eddie-irvine/10884111/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "title": "Ferrari cannot justify favouring Lewis Hamilton or Charles Leclerc, according to Eddie Irvine",
+      "snippet": "Former Formula 1 driver Eddie Irvine has argued that Ferrari would struggle to justify making either Lewis Hamilton or Charles Leclerc its lead driver.Hamilton and Leclerc were far more evenly matched in their second season as team-mates. The seven-time champion won in Barcelona in June and Leclerc secured a win at the British Grand Prix a month later. The Maranello duo ended the season fifth ...Keep reading",
+      "link": "https://www.motorsport.com/f1/news/ferrari-cannot-justify-favouring-lewis-hamilton-or-charles-leclerc-according-to-eddie-irvine/10884111/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "source_name": "Motorsport",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/6DGgddxY/s6/lewis-hamilton-charles-leclerc-a10884111-b704-2.jpg",
+      "published_at": 1797810912000
     },
     {
       "id": "https://www.bbc.co.uk/sport/formula1/articles/cxlyll4y5q9vo?at_medium=RSS&at_campaign=rss",
