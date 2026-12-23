@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "last_updated": "2026-12-23T09:32:30.890706Z",
+    "last_updated": "2026-12-23T10:02:29.050738Z",
     "total_news": 22
   },
   "news": [
@@ -12,6 +12,15 @@
       "source_name": "Motorsport",
       "image_url": "https://cdn-1.motorsport.com/images/amp/24QGEnAY/s6/max-verstappen-red-bull-racing.jpg",
       "published_at": 1798018129000
+    },
+    {
+      "id": "https://www.bbc.co.uk/iplayer/episode/m0035zls?at_mid=3VDDHT8DiA&at_campaign=RAYE_This_Symphony_May_Contain_Hope&at_medium=display_ad&at_campaign_type=owned&at_nation=NET&at_audience_id=SS&at_product=iplayer&at_brand=m0035zls&at_ptr_name=bbc&at_ptr_type=media&at_format=image&at_objective=consumption&at_link_title=RAYE_This_Symphony_May_Contain_Hope&at_bbc_team=BBC",
+      "title": "RAYE performs her Mercury Prize-winning album with a live orchestra",
+      "snippet": "RAYE live at the Royal Albert Hall with the Heritage Orchestra and Flames Collective choir",
+      "link": "https://www.bbc.co.uk/iplayer/episode/m0035zls?at_mid=3VDDHT8DiA&at_campaign=RAYE_This_Symphony_May_Contain_Hope&at_medium=display_ad&at_campaign_type=owned&at_nation=NET&at_audience_id=SS&at_product=iplayer&at_brand=m0035zls&at_ptr_name=bbc&at_ptr_type=media&at_format=image&at_objective=consumption&at_link_title=RAYE_This_Symphony_May_Contain_Hope&at_bbc_team=BBC",
+      "source_name": "BBC Sport",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/aa7a/live/06622340-f86b-11f1-a177-cdd300155b36.jpg",
+      "published_at": 1797987169000
     },
     {
       "id": "https://www.motorsport.com/f1/news/the-structural-disconnect-that-budkowski-is-addressing-at-cadillac/10884304/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
@@ -50,15 +59,6 @@
       "published_at": 1797931553000
     },
     {
-      "id": "https://www.bbc.co.uk/iplayer/episodes/m0033hjn?at_mid=jQKGOajVA1&at_campaign=Cracking_Job_Gromit_Aardman_at_50&at_medium=display_ad&at_campaign_type=owned&at_nation=NET&at_audience_id=SS&at_product=iplayer&at_brand=m0033hjn&at_ptr_name=bbc&at_ptr_type=media&at_format=image&at_objective=consumption&at_link_title=Cracking_Job_Gromit_Aardman_at_50&at_bbc_team=BBC",
-      "title": "Discover the magic behind Wallace & Gromit and Shaun the Sheep",
-      "snippet": "50 years of making a scene. Celebrating the creativity, characters and craft of Aardman",
-      "link": "https://www.bbc.co.uk/iplayer/episodes/m0033hjn?at_mid=jQKGOajVA1&at_campaign=Cracking_Job_Gromit_Aardman_at_50&at_medium=display_ad&at_campaign_type=owned&at_nation=NET&at_audience_id=SS&at_product=iplayer&at_brand=m0033hjn&at_ptr_name=bbc&at_ptr_type=media&at_format=image&at_objective=consumption&at_link_title=Cracking_Job_Gromit_Aardman_at_50&at_bbc_team=BBC",
-      "source_name": "BBC Sport",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/39e3/live/e299ac30-fa22-11f1-83aa-1be806eb3ef7.jpg",
-      "published_at": 1797890460000
-    },
-    {
       "id": "https://www.motorsport.com/f1/news/mclaren-cant-just-put-all-of-their-complaints-on-the-engine-says-bernie-collins/10884291/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
       "title": "McLaren “can’t just put all of their complaints on the engine”, says Bernie Collins",
       "snippet": "Former Aston Martin strategist and Sky Sports Formula 1 analyst Bernie Collins has argued that McLaren cannot blame their difficult 2026 season on the Mercedes engine alone.The Woking outfit finished the 2026 season fourth in the standings after securing consecutive titles in 2024 and 2025.Speaking on The F1 Show’s review of the year, Collins said McLaren was the biggest disappointment ...Keep reading",
@@ -66,15 +66,6 @@
       "source_name": "Motorsport",
       "image_url": "https://cdn-1.motorsport.com/images/amp/2jEAGWk0/s6/lando-norris-mclaren-oscar-pia-a10884291-b706-2.jpg",
       "published_at": 1797879604000
-    },
-    {
-      "id": "https://www.motorsport.com/f1/news/f1-presenter-identifies-one-person-who-could-restore-success-at-ferrari/10884284/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "title": "F1 presenter identifies \"one person\" who could restore success at Ferrari",
-      "snippet": "Sky Sports F1 presenter Simon Lazenby identified former Red Bull Racing CEO and team principal Christian Horner as the man who could turn Ferrari into a winning team.The F1 Show’s review of the year, which was recorded before Fred Vasseur announced his departure from his role as Ferrari team principal, featured a discussion between Lazenby, lead commentator David Croft, former Formula 1 ...Keep reading",
-      "link": "https://www.motorsport.com/f1/news/f1-presenter-identifies-one-person-who-could-restore-success-at-ferrari/10884284/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "source_name": "Motorsport",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/YE9wg8MY/s6/charles-leclerc-ferrari-lewis-a10884284-b704-2.jpg",
-      "published_at": 1797876003000
     },
     {
       "id": "https://www.bbc.co.uk/sport/formula1/articles/ck9d7800ej48o?at_medium=RSS&at_campaign=rss",
@@ -120,6 +111,15 @@
       "source_name": "Autosport",
       "image_url": "https://cdn-1.motorsport.com/images/amp/63Qa3m72/s6/lewis-hamilton-ferrari-max-ver.jpg",
       "published_at": 1797235885000
+    },
+    {
+      "id": "https://www.motorsport.com/f1/news/f1-presenter-identifies-one-person-who-could-restore-success-at-ferrari/10884284/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "title": "F1 presenter identifies \"one person\" who could restore success at Ferrari",
+      "snippet": "Sky Sports F1 presenter Simon Lazenby identified former Red Bull Racing CEO and team principal Christian Horner as the man who could turn Ferrari into a winning team.The F1 Show’s review of the year, which was recorded before Fred Vasseur announced his departure from his role as Ferrari team principal, featured a discussion between Lazenby, lead commentator David Croft, former Formula 1 ...Keep reading",
+      "link": "https://www.motorsport.com/f1/news/f1-presenter-identifies-one-person-who-could-restore-success-at-ferrari/10884284/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "source_name": "Motorsport",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/YE9wg8MY/s6/charles-leclerc-ferrari-lewis-a10884284-b704-2.jpg",
+      "published_at": 1797876003000
     },
     {
       "id": "https://www.motorsport.com/f1/news/the-key-factor-behind-racing-bulls-best-ever-f1-season-in-2026/10883713/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
