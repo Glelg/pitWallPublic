@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "last_updated": "2026-12-23T16:32:35.256838Z",
+    "last_updated": "2026-12-23T17:02:36.391697Z",
     "total_news": 22
   },
   "news": [
@@ -131,24 +131,6 @@
       "published_at": 1797876003000
     },
     {
-      "id": "https://www.motorsport.com/f1/news/the-key-factor-behind-racing-bulls-best-ever-f1-season-in-2026/10883713/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "title": "The key factor behind Racing Bulls' best ever F1 season in 2026",
-      "snippet": "Racing Bulls was arguably the biggest surprise of the 2026 Formula 1 season as the Red Bull ‘B team’ recorded its best finish with fifth in the constructors’ championship.The Faenza outfit often occupied the gap between the midfield and the big four, as drivers Liam Lawson and Arvid Lindblad earned 24 out of a possible 48 Q3 appearances between them (excluding sprints) across the ...Keep reading",
-      "link": "https://www.motorsport.com/f1/news/the-key-factor-behind-racing-bulls-best-ever-f1-season-in-2026/10883713/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "source_name": "Motorsport",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/YE9wLbKY/s6/arvid-lindblad-racing-bulls-li.jpg",
-      "published_at": 1797872424000
-    },
-    {
-      "id": "https://www.motorsport.com/f1/news/ferrari-squandered-an-opportunity-to-have-more-success-in-2026-says-former-f1-driver/10884270/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "title": "Ferrari \"squandered an opportunity to have more success\" in 2026, says former F1 driver",
-      "snippet": "Ferrari wasted another opportunity to challenge for success in 2026, according to Sky Sports pundit and former Formula 1 driver Karun Chandhok, despite the team finishing second in the constructors’ championship.The Maranello outfit finished the season 191 points behind Mercedes. While it secured second in the championship, the performance of Ferrari faded in the closing rounds. The Scuderia ...Keep reading",
-      "link": "https://www.motorsport.com/f1/news/ferrari-squandered-an-opportunity-to-have-more-success-in-2026-says-former-f1-driver/10884270/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "source_name": "Motorsport",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/6DGgjMGY/s6/lewis-hamilton-ferrari-a10884270-b704-2.jpg",
-      "published_at": 1797872402000
-    },
-    {
       "id": "https://www.bbc.co.uk/sport/formula1/articles/cxlyll4y5q9vo?at_medium=RSS&at_campaign=rss",
       "title": "Ferrari fire head of track engineering Togninalli",
       "snippet": "Ferrari fire Matteo Togninalli from his position as head of track engineering.",
@@ -201,6 +183,24 @@
       "source_name": "BBC Sport",
       "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6b8f/live/e1f046f0-de01-11f1-93e1-3b657b665bcf.jpg",
       "published_at": 1794554926000
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/formula1/videos/cr2klvl8zz8jo?at_medium=RSS&at_campaign=rss",
+      "title": "'Russell is living rent free in Verstappen's head!'",
+      "snippet": "BBC Sport's Harry Benjamin, Rebecca Clancy and Abbi Pulling discuss the clash between George Russell and Max Verstappen as their rivalry heats up both on and off the track.",
+      "link": "https://www.bbc.co.uk/sport/formula1/videos/cr2klvl8zz8jo?at_medium=RSS&at_campaign=rss",
+      "source_name": "BBC Sport",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b81d/live/ce793ff0-e69e-11f1-99b6-a35a62fa4264.jpg",
+      "published_at": 1795370740000
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/formula1/articles/c6174zjyn15jo?at_medium=RSS&at_campaign=rss",
+      "title": "Antonelli hugely impressive but who has been a revelation? - 2026 driver ratings",
+      "snippet": "BBC Radio 5 Live F1 commentator Harry Benjamin rates how the drivers performed during the 2026 season.",
+      "link": "https://www.bbc.co.uk/sport/formula1/articles/c6174zjyn15jo?at_medium=RSS&at_campaign=rss",
+      "source_name": "BBC Sport",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/16df/live/302110f0-eff7-11f1-94e8-f5fc2bd6120d.jpg",
+      "published_at": 1796576282000
     }
   ]
 }
