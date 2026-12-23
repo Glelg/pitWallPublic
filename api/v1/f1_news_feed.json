@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "last_updated": "2026-12-23T13:32:25.797799Z",
+    "last_updated": "2026-12-23T14:02:28.667357Z",
     "total_news": 22
   },
   "news": [
@@ -149,24 +149,6 @@
       "published_at": 1797872402000
     },
     {
-      "id": "https://www.motorsport.com/culture/news/why-button-races-in-brawn-colours-ross-brawn-said-of-course-jb/10883853/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "title": "How Jenson Button carried Brawn GP's iconic colours from F1 to electric hypercar",
-      "snippet": "Few paint schemes in Formula 1 history carry more instant mythology than the bare white, fluorescent yellow, and black of Brawn GP.Born from Ross Brawn’s famous £1 management buyout of Honda’s withdrawn team ahead of 2009, the sponsor-sparse BGP 001 carried Jenson Button to six wins in the opening seven races and both world championships in its lone season. Years later, Button has kept ...Keep reading",
-      "link": "https://www.motorsport.com/culture/news/why-button-races-in-brawn-colours-ross-brawn-said-of-course-jb/10883853/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "source_name": "Motorsport",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/24QeLwNY/s6/jenson-button-brawn-gp-ross-br-a10883853-b708-2.jpg",
-      "published_at": 1797861602000
-    },
-    {
-      "id": "https://www.skysports.com/f1/live-blog/12433/12466779/f1-news-rumours-and-gossip-formula-1-latest-updates-on-teams-driver-transfer-market-and-contracts",
-      "title": "Ex-team boss Cowell leaves Aston Martin",
-      "snippet": "",
-      "link": "https://www.skysports.com/f1/live-blog/12433/12466779/f1-news-rumours-and-gossip-formula-1-latest-updates-on-teams-driver-transfer-market-and-contracts",
-      "source_name": "Sky Sports",
-      "image_url": "https://e1.365dm.com/26/12/1920x1080/skysports-andy-cowell-aston-martin_7439312.jpg?20261221135555",
-      "published_at": 1797861600000
-    },
-    {
       "id": "https://www.bbc.co.uk/sport/formula1/articles/cxlyll4y5q9vo?at_medium=RSS&at_campaign=rss",
       "title": "Ferrari fire head of track engineering Togninalli",
       "snippet": "Ferrari fire Matteo Togninalli from his position as head of track engineering.",
@@ -201,6 +183,24 @@
       "source_name": "BBC Sport",
       "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a72e/live/7b4768b0-f739-11f1-8851-fd9b8f0869f1.jpg",
       "published_at": 1797196440000
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/formula1/videos/cwjd78rl39dro?at_medium=RSS&at_campaign=rss",
+      "title": "Ferrari need 'reset' following 'anonymous' end to season",
+      "snippet": "Chequered Flag's Rosanna Tennant, Harry Benjamin and Alice Powell feel following an \"anonymous\" second half of the F1 season that Ferrari need a \"reset\" if they are to achieve greater things in 2027.",
+      "link": "https://www.bbc.co.uk/sport/formula1/videos/cwjd78rl39dro?at_medium=RSS&at_campaign=rss",
+      "source_name": "BBC Sport",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8a2f/live/72d0fe80-f22f-11f1-a094-5fdc692f3e33.jpg",
+      "published_at": 1796642021000
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/formula1/videos/cq4gnxkkm5d4o?at_medium=RSS&at_campaign=rss",
+      "title": "The man behind Monaco's missing diamond",
+      "snippet": "Jaguar Racing's former Director of Communications sat down with BBC Sport to tell the incredible story of one of Formula 1's biggest mysteries.",
+      "link": "https://www.bbc.co.uk/sport/formula1/videos/cq4gnxkkm5d4o?at_medium=RSS&at_campaign=rss",
+      "source_name": "BBC Sport",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6b8f/live/e1f046f0-de01-11f1-93e1-3b657b665bcf.jpg",
+      "published_at": 1794554926000
     }
   ]
 }
