@@ -1,9 +1,18 @@
 {
   "metadata": {
-    "last_updated": "2026-12-23T11:32:40.074125Z",
+    "last_updated": "2026-12-23T12:02:37.956724Z",
     "total_news": 22
   },
   "news": [
+    {
+      "id": "https://www.motorsport.com/f1/news/official-2027-formula-1-entry-list-whats-new/10884573/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "title": "Official 2027 F1 entry list: What's new?",
+      "snippet": "Just ahead of the Christmas holidays, motorsport's governing body, the FIA, has published the official entry list for the 2027 Formula 1 season.Although there are no driver changes compared to the 2026 season finale in Abu Dhabi – something that would mark only the second such occurrence in F1 history – there are still several changes worth noting.The most striking feature is the ...Keep reading",
+      "link": "https://www.motorsport.com/f1/news/official-2027-formula-1-entry-list-whats-new/10884573/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "source_name": "Motorsport",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/2wlK8GbY/s6/andrea-kimi-antonelli-mercedes.jpg",
+      "published_at": 1798026132000
+    },
     {
       "id": "https://www.motorsport.com/f1/news/why-laurent-mekies-will-never-regret-red-bulls-2025-push-that-led-to-2026-compromise/10884407/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
       "title": "Why Laurent Mekies will never regret Red Bull's 2025 push that led to 2026 compromise",
@@ -192,15 +201,6 @@
       "source_name": "BBC Sport",
       "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/eaf0/live/1cd41980-fa3c-11f1-9bf3-3358e77b22d3.jpg",
       "published_at": 1797531295000
-    },
-    {
-      "id": "https://www.bbc.co.uk/sport/formula1/articles/c6zxvznrkvpko?at_medium=RSS&at_campaign=rss",
-      "title": "Aston Martin ditch sponsor that supplies Israeli army",
-      "snippet": "Aston Martin has ended its sponsorship contract with a company that makes drones for the Israeli army.",
-      "link": "https://www.bbc.co.uk/sport/formula1/articles/c6zxvznrkvpko?at_medium=RSS&at_campaign=rss",
-      "source_name": "BBC Sport",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a72e/live/7b4768b0-f739-11f1-8851-fd9b8f0869f1.jpg",
-      "published_at": 1797196440000
     }
   ]
 }
