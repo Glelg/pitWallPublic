@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "last_updated": "2026-12-23T01:02:35.138123Z",
+    "last_updated": "2026-12-23T01:32:32.585426Z",
     "total_news": 22
   },
   "news": [
@@ -113,15 +113,6 @@
       "published_at": 1797856088000
     },
     {
-      "id": "https://www.motorsport.com/f1/news/red-bull-picks-out-the-key-factors-to-its-2026-f1-turnaround-/10883805/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "title": "Red Bull picks out the key factors to its 2026 F1 turnaround",
-      "snippet": "Red Bull’s transformation from narrowly beating the Formula 1 midfield in the opener to defeating McLaren for third in the world constructors’ championship was down to multiple factors, explains Pierre Wache.The Milton Keynes-based team entered the new era of regulations knowing it would be on the backfoot having developed deep into 2025 to support Max Verstappen’s world title battle ...Keep reading",
-      "link": "https://www.motorsport.com/f1/news/red-bull-picks-out-the-key-factors-to-its-2026-f1-turnaround-/10883805/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "source_name": "Motorsport",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/YpbAJvJ0/s6/max-verstappen-red-bull-racing.jpg",
-      "published_at": 1797845092000
-    },
-    {
       "id": "https://www.bbc.co.uk/sport/formula1/articles/ck9d7800ej48o?at_medium=RSS&at_campaign=rss",
       "title": "FIA rejects McLaren bid to overturn Norris penalty",
       "snippet": "F1's governing body rejects McLaren's attempt to overturn a penalty for Lando Norris in Abu Dhabi that cost them third place in the constructors' championship.",
@@ -165,6 +156,15 @@
       "source_name": "Autosport",
       "image_url": "https://cdn-1.motorsport.com/images/amp/63Qa3m72/s6/lewis-hamilton-ferrari-max-ver.jpg",
       "published_at": 1797235885000
+    },
+    {
+      "id": "https://www.motorsport.com/f1/news/red-bull-picks-out-the-key-factors-to-its-2026-f1-turnaround-/10883805/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "title": "Red Bull picks out the key factors to its 2026 F1 turnaround",
+      "snippet": "Red Bull’s transformation from narrowly beating the Formula 1 midfield in the opener to defeating McLaren for third in the world constructors’ championship was down to multiple factors, explains Pierre Wache.The Milton Keynes-based team entered the new era of regulations knowing it would be on the backfoot having developed deep into 2025 to support Max Verstappen’s world title battle ...Keep reading",
+      "link": "https://www.motorsport.com/f1/news/red-bull-picks-out-the-key-factors-to-its-2026-f1-turnaround-/10883805/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "source_name": "Motorsport",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/YpbAJvJ0/s6/max-verstappen-red-bull-racing.jpg",
+      "published_at": 1797845092000
     },
     {
       "id": "https://www.skysports.com/f1/news/12433/13625057/max-verstappen-kimi-antonelli-f1-pundits-pick-best-drivers-and-team-principal-of-the-2026-season-in-podcast-debate",
