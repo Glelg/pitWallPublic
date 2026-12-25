@@ -1,12 +1,12 @@
 {
   "metadata": {
-    "last_updated": "2026-12-25T09:02:37.108195Z",
+    "last_updated": "2026-12-25T09:32:28.187643Z",
     "total_news": 22
   },
   "news": [
     {
       "id": "https://www.motorsport.com/f1/news/fia-reflects-on-f1s-2026-rules-far-more-complex-than-we-would-like-it-to-be/10884868/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "title": "FIA reflects on F1's 2026 rules: \"Far more complex than we would like it to be\"",
+      "title": "FIA on F1 2026 rules: \"Far more complex than we would like it to be\"",
       "snippet": "The 2026 Formula 1 season has certainly got both drivers and fans talking, and not just because it produced the youngest world champion in the series' history.At the start of the year, the all-new technical regulations sharply divided opinion, with drivers and diehard fans feeling that they were too artificial – Max Verstappen even going so far as to call them Formula E on steroids – while ...Keep reading",
       "link": "https://www.motorsport.com/f1/news/fia-reflects-on-f1s-2026-rules-far-more-complex-than-we-would-like-it-to-be/10884868/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
       "source_name": "Motorsport",
@@ -149,24 +149,6 @@
       "published_at": 1798052404000
     },
     {
-      "id": "https://www.motorsport.com/f1/news/f1-power-units-2027-all-engine-suppliers-and-contract-durations/10884593/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "title": "F1 power units 2027: All engine suppliers and contract durations",
-      "snippet": "The introduction of new technical regulations for 2026 also reshaped Formula 1's engine manufacturer landscape: Audi joined as a new power unit manufacturer, Honda returned in an official works capacity, and Red Bull developed its own F1 power unit for the first time in partnership with Ford. Renault, meanwhile, withdrew from the championship as an engine manufacturer.The line-up of power unit ...Keep reading",
-      "link": "https://www.motorsport.com/f1/news/f1-power-units-2027-all-engine-suppliers-and-contract-durations/10884593/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "source_name": "Motorsport",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/25dLdEQ0/s6/race-start.jpg",
-      "published_at": 1798045818000
-    },
-    {
-      "id": "https://www.motorsport.com/f1/news/oscar-piastri-swaps-f1-circuits-for-snowy-subaru-rally-car-during-winter-break/10884662/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "title": "Oscar Piastri swaps F1 circuits for snowy Subaru rally car during winter break",
-      "snippet": "McLaren driver Oscar Piastri has traded the usual Formula 1 circuits for something a little colder during the winter break.The 25-year-old shared a set of photos and a video from a snowy trip on Instagram on Tuesday, with the deadpan caption: “Slightly different track conditions.”The post has racked up more than 600,000 likes and around 1,500 comments in less than a day.One clip ...Keep reading",
-      "link": "https://www.motorsport.com/f1/news/oscar-piastri-swaps-f1-circuits-for-snowy-subaru-rally-car-during-winter-break/10884662/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "source_name": "Motorsport",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/0o5PDx1Y/s6/oscar-piastri-mclaren-a10884662-b708-2.jpg",
-      "published_at": 1798045481000
-    },
-    {
       "id": "https://www.bbc.co.uk/sport/formula1/articles/ck9d7800ej48o?at_medium=RSS&at_campaign=rss",
       "title": "FIA rejects McLaren bid to overturn Norris penalty",
       "snippet": "F1's governing body rejects McLaren's attempt to overturn a penalty for Lando Norris in Abu Dhabi that cost them third place in the constructors' championship.",
@@ -201,6 +183,24 @@
       "source_name": "Autosport",
       "image_url": "https://cdn-1.motorsport.com/images/amp/YBe5ZPl2/s6/gianpiero-lambiase-red-bull-ra-2.jpg",
       "published_at": 1797352939000
+    },
+    {
+      "id": "https://www.autosport.com/f1/news/kimi-antonellis-record-breaking-f1-campaign-in-numbers/10882685/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "title": "Antonelli’s record-breaking F1 campaign in numbers",
+      "snippet": "Youngest polesitterPrevious record: Sebastian Vettel – 21y, 2m, 11d – 2008 Italian GPNew record: Kimi Antonelli – 19y, 6m, 18d – 2026 Chinese GPKimi Antonelli broke a number of age-related records on his way to his maiden Formula 1 title, starting with his pole position at the Chinese Grand Prix. The Italian outpaced team-mate George Russell by 0.222s to clinch pole at Shanghai ...Keep reading",
+      "link": "https://www.autosport.com/f1/news/kimi-antonellis-record-breaking-f1-campaign-in-numbers/10882685/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "source_name": "Autosport",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/63Qa3m72/s6/lewis-hamilton-ferrari-max-ver.jpg",
+      "published_at": 1797235885000
+    },
+    {
+      "id": "https://www.motorsport.com/f1/news/f1-power-units-2027-all-engine-suppliers-and-contract-durations/10884593/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "title": "F1 power units 2027: All engine suppliers and contract durations",
+      "snippet": "The introduction of new technical regulations for 2026 also reshaped Formula 1's engine manufacturer landscape: Audi joined as a new power unit manufacturer, Honda returned in an official works capacity, and Red Bull developed its own F1 power unit for the first time in partnership with Ford. Renault, meanwhile, withdrew from the championship as an engine manufacturer.The line-up of power unit ...Keep reading",
+      "link": "https://www.motorsport.com/f1/news/f1-power-units-2027-all-engine-suppliers-and-contract-durations/10884593/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "source_name": "Motorsport",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/25dLdEQ0/s6/race-start.jpg",
+      "published_at": 1798045818000
     }
   ]
 }
