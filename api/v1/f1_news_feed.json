@@ -1,9 +1,18 @@
 {
   "metadata": {
-    "last_updated": "2026-12-26T09:32:31.330391Z",
+    "last_updated": "2026-12-26T10:02:27.053089Z",
     "total_news": 22
   },
   "news": [
+    {
+      "id": "https://www.autosport.com/f1/news/honda-details-why-it-struggled-in-f1-2026/10885001/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "title": "Honda details the reasons behind its struggles in F1 2026",
+      "snippet": "The first year of Honda’s partnership with Aston Martin in Formula 1 has proved to be a major challenge. The Silverstone-based team finished ahead of only Cadillac in the constructors' championship and suffered a total of 23 retirements in 2026, a retirement rate of no less than 50%.In an exclusive end-of-year interview with Autosport, Honda went into greater detail about the underlying ...Keep reading",
+      "link": "https://www.autosport.com/f1/news/honda-details-why-it-struggled-in-f1-2026/10885001/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "source_name": "Autosport",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/YvKBzEe6/s6/fernando-alonso-aston-martin-r-2.jpg",
+      "published_at": 1798277749000
+    },
     {
       "id": "https://www.motorsport.com/f1/news/honda-reveals-why-its-unique-technology-no-longer-worked-under-f1s-new-rules/10884961/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
       "title": "Honda reveals why its \"unique technology\" no longer worked under F1's new rules",
@@ -41,15 +50,6 @@
       "published_at": 1798212605000
     },
     {
-      "id": "https://www.motorsport.com/f1/news/f1-2026-recap-aston-martins-nightmare-start-to-its-honda-partnership/10884267/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "title": "F1 2026 recap: Aston Martin’s nightmare start to its Honda partnership",
-      "snippet": "When Adrian Newey faced the media at the 2026 Formula 1 opener to admit Aston Martin was in for a tough year, probably few believed it would be as painful as it ended up.A new Honda partnership and a fresh set of chassis and engine regulations were marked as the opportunity for Aston Martin to strike, a plan years in the making and one that convinced Newey to leave Red Bull to head up the ...Keep reading",
-      "link": "https://www.motorsport.com/f1/news/f1-2026-recap-aston-martins-nightmare-start-to-its-honda-partnership/10884267/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "source_name": "Motorsport",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/2Qe8xBN2/s6/fernando-alonso-aston-martin-r.jpg",
-      "published_at": 1798207204000
-    },
-    {
       "id": "https://www.motorsport.com/f1/news/fia-reflects-on-f1s-2026-rules-far-more-complex-than-we-would-like-it-to-be/10884868/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
       "title": "FIA reflects on F1 2026 rules: \"Far more complex than we would like it to be\"",
       "snippet": "The 2026 Formula 1 season has certainly got both drivers and fans talking, and not just because it produced the youngest world champion in the series' history.At the start of the year, the all-new technical regulations sharply divided opinion, with drivers and diehard fans feeling that they were too artificial – Max Verstappen even going so far as to call them Formula E on steroids – while ...Keep reading",
@@ -66,15 +66,6 @@
       "source_name": "Sky Sports",
       "image_url": "https://e0.365dm.com/26/12/1920x1080/skysports-eoy-eoy-2026-end-of-year_7428551.jpg?20261209093138",
       "published_at": 1798185600000
-    },
-    {
-      "id": "https://www.motorsport.com/f1/news/lewis-hamilton-gives-cheeky-response-when-las-vegas-fans-held-out-cash-/10884758/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "title": "Lewis Hamilton gives cheeky response when Las Vegas fans held out cash",
-      "snippet": "Seven-time Formula 1 champion Lewis Hamilton was asked to sign something a little different in Las Vegas last month, as fans held out US dollar bills for his autograph.Footage of the moment was posted on Instagram in the lead-up to the Las Vegas Grand Prix. It shows the Ferrari driver signing autographs for fans when one person in the crowd reaches out with some US dollar bills.“For me? ...Keep reading",
-      "link": "https://www.motorsport.com/f1/news/lewis-hamilton-gives-cheeky-response-when-las-vegas-fans-held-out-cash-/10884758/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "source_name": "Motorsport",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/6b8jBjj2/s6/lewis-hamilton-ferrari-a10884758-b708-2.jpg",
-      "published_at": 1798135203000
     },
     {
       "id": "https://www.bbc.co.uk/sport/formula1/articles/ck9d7800ej48o?at_medium=RSS&at_campaign=rss",
@@ -129,6 +120,15 @@
       "source_name": "Autosport",
       "image_url": "https://cdn-1.motorsport.com/images/amp/63Qa3m72/s6/lewis-hamilton-ferrari-max-ver.jpg",
       "published_at": 1797235885000
+    },
+    {
+      "id": "https://www.motorsport.com/f1/news/lewis-hamilton-gives-cheeky-response-when-las-vegas-fans-held-out-cash-/10884758/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "title": "Lewis Hamilton gives cheeky response when Las Vegas fans held out cash",
+      "snippet": "Seven-time Formula 1 champion Lewis Hamilton was asked to sign something a little different in Las Vegas last month, as fans held out US dollar bills for his autograph.Footage of the moment was posted on Instagram in the lead-up to the Las Vegas Grand Prix. It shows the Ferrari driver signing autographs for fans when one person in the crowd reaches out with some US dollar bills.“For me? ...Keep reading",
+      "link": "https://www.motorsport.com/f1/news/lewis-hamilton-gives-cheeky-response-when-las-vegas-fans-held-out-cash-/10884758/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "source_name": "Motorsport",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/6b8jBjj2/s6/lewis-hamilton-ferrari-a10884758-b708-2.jpg",
+      "published_at": 1798135203000
     },
     {
       "id": "https://www.motorsport.com/f1/news/red-bull-rivals-did-well-politically-to-get-f1-engine-upgrades-says-bernie-collins/10884769/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
