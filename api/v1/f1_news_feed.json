@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "last_updated": "2026-12-26T13:32:35.031496Z",
+    "last_updated": "2026-12-26T14:02:27.118932Z",
     "total_news": 22
   },
   "news": [
@@ -176,15 +176,6 @@
       "published_at": 1798132267000
     },
     {
-      "id": "https://www.motorsport.com/f1/news/christian-horner-relaxes-ownership-demand-as-ferrari-considers-fred-vasseur-replacement/10884737/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "title": "Christian Horner relaxes ownership demand as Ferrari considers Fred Vasseur replacement",
-      "snippet": "Former Red Bull Racing CEO and team principal Christian Horner has recently said he would be willing to drop his demand for an ownership stake to become Ferrari’s new team principal.The Maranello outfit is searching for a replacement for Fred Vasseur, who resigned on 14 December, with CEO Benedetto Vigna in charge on an interim basis.Horner has been out of the Formula 1 paddock since he ...Keep reading",
-      "link": "https://www.motorsport.com/f1/news/christian-horner-relaxes-ownership-demand-as-ferrari-considers-fred-vasseur-replacement/10884737/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "source_name": "Motorsport",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/68VwdaV2/s6/christian-horner-a10884737-b704-2.jpg",
-      "published_at": 1798120802000
-    },
-    {
       "id": "https://www.bbc.co.uk/sport/formula1/articles/cxlyll4y5q9vo?at_medium=RSS&at_campaign=rss",
       "title": "Ferrari fire head of track engineering Togninalli",
       "snippet": "Ferrari fire Matteo Togninalli from his position as head of track engineering.",
@@ -201,6 +192,15 @@
       "source_name": "BBC Sport",
       "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/25b2/live/cf8ce6c0-fa0e-11f1-9bd3-41cc38a77406.jpg",
       "published_at": 1797508507000
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/motorsport/articles/ckwy99593lx8o?at_medium=RSS&at_campaign=rss",
+      "title": "F1 dream 'not finished' for IndyCar recruit Dunne",
+      "snippet": "Formula 2 champion Alex Dunne says his goal of racing in Formula 1 is \"not finished\" as he eyes up a possible dual-role along with his confirmed IndyCar schedule.",
+      "link": "https://www.bbc.co.uk/sport/motorsport/articles/ckwy99593lx8o?at_medium=RSS&at_campaign=rss",
+      "source_name": "BBC Sport",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/eaf0/live/1cd41980-fa3c-11f1-9bf3-3358e77b22d3.jpg",
+      "published_at": 1797531295000
     }
   ]
 }
