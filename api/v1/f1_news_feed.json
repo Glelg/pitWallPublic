@@ -1,9 +1,27 @@
 {
   "metadata": {
-    "last_updated": "2026-12-26T15:02:32.825669Z",
+    "last_updated": "2026-12-26T15:32:36.753303Z",
     "total_news": 22
   },
   "news": [
+    {
+      "id": "https://www.motorsport.com/f1/news/sergio-perez-reveals-scale-of-cadillac-f1s-shortcomings/10885046/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "title": "Sergio Perez reveals scale of Cadillac F1's infrastructure shortcomings",
+      "snippet": "For Sergio Perez, Cadillac’s ongoing brake issues through the 2026 Formula 1 season summed up the key challenges facing the team behind the scenes. Something which might sound to non-engineers like a relatively straightforward fix took much longer than expected, because the team doesn’t yet have enough strength in depth.Just to get two cars to the grid for the Melbourne opener required the ...Keep reading",
+      "link": "https://www.motorsport.com/f1/news/sergio-perez-reveals-scale-of-cadillac-f1s-shortcomings/10885046/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "source_name": "Motorsport",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/YK154L80/s6/sergio-perez-cadillac-racing.jpg",
+      "published_at": 1798297202000
+    },
+    {
+      "id": "https://www.autosport.com/f1/news/what-cadillacs-ongoing-brake-issues-says-about-its-infrastructure/10885051/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "title": "What Cadillac's ongoing brake issues says about its inferior infrastructure",
+      "snippet": "For Sergio Perez, Cadillac’s ongoing brake issues through the 2026 Formula 1 season summed up the key challenges facing the team behind the scenes. Something which might sound to non-engineers like a relatively straightforward fix took much longer than expected, because the team doesn’t yet have enough strength in depth.Just to get two cars to the grid for the Melbourne opener required the ...Keep reading",
+      "link": "https://www.autosport.com/f1/news/what-cadillacs-ongoing-brake-issues-says-about-its-infrastructure/10885051/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "source_name": "Autosport",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/0Ld5b1j0/s6/valtteri-bottas-cadillac-racin-2.jpg",
+      "published_at": 1798297202000
+    },
     {
       "id": "https://www.motorsport.com/f1/news/he-wasnt-belittling-them-how-sebastian-vettels-kindness-to-renault-inspired-daniel-ricciardo/10883177/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
       "title": "“He wasn’t belittling them” – How Sebastian Vettel’s kindness to Renault inspired Daniel Ricciardo",
@@ -183,24 +201,6 @@
       "source_name": "BBC Sport",
       "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/afa4/live/2fac7620-facc-11f1-8681-e74b0f3b9c42.jpg",
       "published_at": 1797589404000
-    },
-    {
-      "id": "https://www.bbc.co.uk/sport/formula1/articles/cq1433epmm2zo?at_medium=RSS&at_campaign=rss",
-      "title": "Ferrari want 'confident humility' from new team boss",
-      "snippet": "Ferrari chief executive officer Benedetto Vigna outlines the qualities he would want the next team principal to have.",
-      "link": "https://www.bbc.co.uk/sport/formula1/articles/cq1433epmm2zo?at_medium=RSS&at_campaign=rss",
-      "source_name": "BBC Sport",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/25b2/live/cf8ce6c0-fa0e-11f1-9bd3-41cc38a77406.jpg",
-      "published_at": 1797508507000
-    },
-    {
-      "id": "https://www.bbc.co.uk/sport/motorsport/articles/ckwy99593lx8o?at_medium=RSS&at_campaign=rss",
-      "title": "F1 dream 'not finished' for IndyCar recruit Dunne",
-      "snippet": "Formula 2 champion Alex Dunne says his goal of racing in Formula 1 is \"not finished\" as he eyes up a possible dual-role along with his confirmed IndyCar schedule.",
-      "link": "https://www.bbc.co.uk/sport/motorsport/articles/ckwy99593lx8o?at_medium=RSS&at_campaign=rss",
-      "source_name": "BBC Sport",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/eaf0/live/1cd41980-fa3c-11f1-9bf3-3358e77b22d3.jpg",
-      "published_at": 1797531295000
     }
   ]
 }
