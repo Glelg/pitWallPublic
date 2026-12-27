@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "last_updated": "2026-12-26T23:32:34.167885Z",
+    "last_updated": "2026-12-27T00:02:34.357265Z",
     "total_news": 22
   },
   "news": [
@@ -104,15 +104,6 @@
       "published_at": 1798189202000
     },
     {
-      "id": "https://www.skysports.com/football/news/12433/13619995/englands-familiar-failings-rory-mcilroy-goes-back-to-back-luke-littler-makes-more-history-the-stories-that-defined-sport-in-2026",
-      "title": "The stories that defined sport in 2026",
-      "snippet": "England's World Cup shortcomings, Rory McIlroy's back-to-back Masters titles and Luke Littler's history-making season were among the defining moments of a remarkable sporting year. Here, Sky Sports looks back at some of the biggest stories that shaped sport in 2026...",
-      "link": "https://www.skysports.com/football/news/12433/13619995/englands-familiar-failings-rory-mcilroy-goes-back-to-back-luke-littler-makes-more-history-the-stories-that-defined-sport-in-2026",
-      "source_name": "Sky Sports",
-      "image_url": "https://e0.365dm.com/26/12/1920x1080/skysports-eoy-eoy-2026-end-of-year_7428551.jpg?20261209093138",
-      "published_at": 1798185600000
-    },
-    {
       "id": "https://www.bbc.co.uk/sport/formula1/articles/ck9d7800ej48o?at_medium=RSS&at_campaign=rss",
       "title": "FIA rejects McLaren bid to overturn Norris penalty",
       "snippet": "F1's governing body rejects McLaren's attempt to overturn a penalty for Lando Norris in Abu Dhabi that cost them third place in the constructors' championship.",
@@ -165,6 +156,15 @@
       "source_name": "Autosport",
       "image_url": "https://cdn-1.motorsport.com/images/amp/63Qa3m72/s6/lewis-hamilton-ferrari-max-ver.jpg",
       "published_at": 1797235885000
+    },
+    {
+      "id": "https://www.skysports.com/football/news/12433/13619995/englands-familiar-failings-rory-mcilroy-goes-back-to-back-luke-littler-makes-more-history-the-stories-that-defined-sport-in-2026",
+      "title": "The stories that defined sport in 2026",
+      "snippet": "England's World Cup shortcomings, Rory McIlroy's back-to-back Masters titles and Luke Littler's history-making season were among the defining moments of a remarkable sporting year. Here, Sky Sports looks back at some of the biggest stories that shaped sport in 2026...",
+      "link": "https://www.skysports.com/football/news/12433/13619995/englands-familiar-failings-rory-mcilroy-goes-back-to-back-luke-littler-makes-more-history-the-stories-that-defined-sport-in-2026",
+      "source_name": "Sky Sports",
+      "image_url": "https://e0.365dm.com/26/12/1920x1080/skysports-eoy-eoy-2026-end-of-year_7428551.jpg?20261209093138",
+      "published_at": 1798185600000
     },
     {
       "id": "https://www.bbc.co.uk/sport/formula1/articles/cxlyll4y5q9vo?at_medium=RSS&at_campaign=rss",
