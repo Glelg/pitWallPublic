@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "last_updated": "2026-12-28T17:32:31.529537Z",
+    "last_updated": "2026-12-28T18:02:28.392385Z",
     "total_news": 22
   },
   "news": [
@@ -12,6 +12,24 @@
       "source_name": "Motorsport",
       "image_url": "https://cdn-1.motorsport.com/images/amp/YWKAW1VY/s6/isack-hadjar-red-bull-racing-a10885330-b707-2.jpg",
       "published_at": 1798477205000
+    },
+    {
+      "id": "https://www.motorsport.com/f1/news/laurent-mekies-credited-with-bringing-calm-and-harmony-to-red-bull/10885334/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "title": "Laurent Mekies credited with bringing calm and harmony to Red Bull",
+      "snippet": "Red Bull team principal Laurent Mekies has been credited with bringing calm and “harmony” to the Milton Keynes outfit in his first full season in charge, according to Sky Sports F1 lead commentator David Croft.Mekies replaced Christian Horner in July 2025, and his first full campaign coincided with Red Bull’s debut as an engine manufacturer, in partnership with Ford.Many expected a ...Keep reading",
+      "link": "https://www.motorsport.com/f1/news/laurent-mekies-credited-with-bringing-calm-and-harmony-to-red-bull/10885334/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "source_name": "Motorsport",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/0arEV5G2/s6/laurent-mekies-red-bull-racing-a10885334-b707-2.jpg",
+      "published_at": 1798480803000
+    },
+    {
+      "id": "https://www.motorsport.com/f1/news/f1-2026-recap-haas-making-steps-forward-despite-turmoil/10884366/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "title": "F1 2026 recap: Haas making steps forward despite turmoil",
+      "snippet": "Depending on which way you want to analyse Haas' 2026 Formula 1 season, you could say that the team enjoyed a positive run or rather disappointed with its performances.On a positive note, the American-owned outfit made its now-typical fast start out of the blocks, proving its ability to manufacture a strong package at the beginning of the season. This was evidenced by Oliver Bearman's ...Keep reading",
+      "link": "https://www.motorsport.com/f1/news/f1-2026-recap-haas-making-steps-forward-despite-turmoil/10884366/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "source_name": "Motorsport",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/0R7wmkZ2/s6/oliver-bearman-haas-f1-team-es.jpg",
+      "published_at": 1798480504000
     },
     {
       "id": "https://www.bbc.co.uk/sport/formula1/articles/cqd00j2734pxo?at_medium=RSS&at_campaign=rss",
@@ -183,24 +201,6 @@
       "source_name": "Autosport",
       "image_url": "https://cdn-1.motorsport.com/images/amp/63Qa3m72/s6/lewis-hamilton-ferrari-max-ver.jpg",
       "published_at": 1797235885000
-    },
-    {
-      "id": "https://www.bbc.co.uk/sport/formula1/articles/cm5y11jj84zyo?at_medium=RSS&at_campaign=rss",
-      "title": "From caravans to Las Vegas - Palmowski's road to F1 Academy glory",
-      "snippet": "After winning the F1 Academy title, Alisha Palmowski is preparing to compete at the Race of Champions, an event she once watched as a young fan.",
-      "link": "https://www.bbc.co.uk/sport/formula1/articles/cm5y11jj84zyo?at_medium=RSS&at_campaign=rss",
-      "source_name": "BBC Sport",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b46d/live/98565230-fde8-11f1-aeca-836e7cd560a6.jpg",
-      "published_at": 1798271679000
-    },
-    {
-      "id": "https://www.bbc.co.uk/sport/formula1/articles/cxlyll4y5q9vo?at_medium=RSS&at_campaign=rss",
-      "title": "Ferrari fire head of track engineering Togninalli",
-      "snippet": "Ferrari fire Matteo Togninalli from his position as head of track engineering.",
-      "link": "https://www.bbc.co.uk/sport/formula1/articles/cxlyll4y5q9vo?at_medium=RSS&at_campaign=rss",
-      "source_name": "BBC Sport",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/afa4/live/2fac7620-facc-11f1-8681-e74b0f3b9c42.jpg",
-      "published_at": 1797589404000
     }
   ]
 }
