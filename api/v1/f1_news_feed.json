@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "last_updated": "2026-12-28T20:02:34.561382Z",
+    "last_updated": "2026-12-28T20:32:34.363899Z",
     "total_news": 22
   },
   "news": [
@@ -14,6 +14,15 @@
       "published_at": 1798477205000
     },
     {
+      "id": "https://www.motorsport.com/f1/news/red-bull-ties-down-two-more-key-f1-figures-after-max-verstappen-and-laurent-mekies/10885352/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "title": "Red Bull ties down two more key F1 figures after Max Verstappen and Laurent Mekies",
+      "snippet": "Red Bull has prioritised stability in 2026. Max Verstappen announced a contract extension until the end of 2030 ahead of his final home race at Zandvoort, and Laurent Mekies followed suit two months later. Having signed his new deal in October, the team principal is under contract at Red Bull until the end of 2031.Following the conclusion of the 2026 Formula 1 season, Red Bull has announced ...Keep reading",
+      "link": "https://www.motorsport.com/f1/news/red-bull-ties-down-two-more-key-f1-figures-after-max-verstappen-and-laurent-mekies/10885352/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "source_name": "Motorsport",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/YMXbjZg2/s6/max-verstappen-red-bull-racing.jpg",
+      "published_at": 1798489541000
+    },
+    {
       "id": "https://www.motorsport.com/f1/news/lewis-hamilton-and-mission-44-says-f1-lacks-data-to-assess-diversity-efforts/10885343/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
       "title": "Lewis Hamilton and Mission 44 says F1 lacks data to assess diversity efforts",
       "snippet": "Seven-time Formula 1 champion Lewis Hamilton has said there is \"much still to do\" to make the series more diverse, as his Mission 44 charity called on the championship to start measuring whether its efforts are working.The charity published a report to mark five years since it was launched by the Ferrari driver in 2021. The report noted the steps that have already been taken, but said the ...Keep reading",
@@ -21,15 +30,6 @@
       "source_name": "Motorsport",
       "image_url": "https://cdn-1.motorsport.com/images/amp/0rVx9rJ0/s6/lewis-hamilton-ferrari-a10885343-b708-2.jpg",
       "published_at": 1798484404000
-    },
-    {
-      "id": "https://www.motorsport.com/f1/news/laurent-mekies-credited-with-bringing-calm-and-harmony-to-red-bull/10885334/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "title": "Laurent Mekies credited with bringing calm and harmony to Red Bull",
-      "snippet": "Red Bull team principal Laurent Mekies has been credited with bringing calm and “harmony” to the Milton Keynes outfit in his first full season in charge, according to Sky Sports F1 lead commentator David Croft.Mekies replaced Christian Horner in July 2025, and his first full campaign coincided with Red Bull’s debut as an engine manufacturer, in partnership with Ford.Many expected a ...Keep reading",
-      "link": "https://www.motorsport.com/f1/news/laurent-mekies-credited-with-bringing-calm-and-harmony-to-red-bull/10885334/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "source_name": "Motorsport",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/0arEV5G2/s6/laurent-mekies-red-bull-racing-a10885334-b707-2.jpg",
-      "published_at": 1798480803000
     },
     {
       "id": "https://www.motorsport.com/f1/news/f1-2026-recap-haas-making-steps-forward-despite-turmoil/10884366/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
@@ -185,15 +185,6 @@
       "published_at": 1794550340000
     },
     {
-      "id": "https://www.motorsport.com/f1/news/official-2027-formula-1-entry-list-whats-new/10884573/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "title": "Official 2027 F1 entry list: What's new?",
-      "snippet": "Just ahead of the Christmas holidays, motorsport's governing body, the FIA, has published the official entry list for the 2027 Formula 1 season.Although there are no driver changes compared to the 2026 season finale in Abu Dhabi – something that would mark only the second such occurrence in F1 history – there are still several changes worth noting.The most striking feature is the ...Keep reading",
-      "link": "https://www.motorsport.com/f1/news/official-2027-formula-1-entry-list-whats-new/10884573/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "source_name": "Motorsport",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/2wlK8GbY/s6/andrea-kimi-antonelli-mercedes.jpg",
-      "published_at": 1798026132000
-    },
-    {
       "id": "https://www.autosport.com/f1/news/lambiase-to-join-mclaren-in-july/10883024/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
       "title": "Lambiase to officially join McLaren in July during 2027 F1 season",
       "snippet": "Gianpiero Lambiase will start his new role as chief racing officer at McLaren's Formula 1 team on 1 July 2027, when his gardening leave from Red Bull ends.Lambiase concluded his final race with Red Bull at the 2026 Abu Dhabi finale, culminating in victory with Max Verstappen - whom Lambiase has engineered since the Dutchman joined the squad in 2016. After serving a six-month spell of ...Keep reading",
@@ -201,6 +192,15 @@
       "source_name": "Autosport",
       "image_url": "https://cdn-1.motorsport.com/images/amp/YBe5ZPl2/s6/gianpiero-lambiase-red-bull-ra-2.jpg",
       "published_at": 1797352939000
+    },
+    {
+      "id": "https://www.autosport.com/f1/news/kimi-antonellis-record-breaking-f1-campaign-in-numbers/10882685/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "title": "Antonelli’s record-breaking F1 campaign in numbers",
+      "snippet": "Youngest polesitterPrevious record: Sebastian Vettel – 21y, 2m, 11d – 2008 Italian GPNew record: Kimi Antonelli – 19y, 6m, 18d – 2026 Chinese GPKimi Antonelli broke a number of age-related records on his way to his maiden Formula 1 title, starting with his pole position at the Chinese Grand Prix. The Italian outpaced team-mate George Russell by 0.222s to clinch pole at Shanghai ...Keep reading",
+      "link": "https://www.autosport.com/f1/news/kimi-antonellis-record-breaking-f1-campaign-in-numbers/10882685/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "source_name": "Autosport",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/63Qa3m72/s6/lewis-hamilton-ferrari-max-ver.jpg",
+      "published_at": 1797235885000
     }
   ]
 }
