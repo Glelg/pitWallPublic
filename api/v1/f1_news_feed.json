@@ -1,9 +1,18 @@
 {
   "metadata": {
-    "last_updated": "2026-12-28T14:32:35.465721Z",
+    "last_updated": "2026-12-28T15:02:28.114219Z",
     "total_news": 22
   },
   "news": [
+    {
+      "id": "https://www.motorsport.com/f1/news/the-crucial-lesson-sergio-perez-didnt-expect-to-learn-at-cadillac/10885308/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "title": "The crucial lesson Sergio Perez didn’t expect to learn at Cadillac",
+      "snippet": "“It’s better to be alone than in bad company,” a quote popularly attributed to George Washington, ought to be a lesson to all Formula 1 drivers who have struggled in some regard and found their teams unsympathetic. Sergio Perez won five grands prix with Red Bull but was dropped at the end of 2024 after a season wrestling with the recalcitrant RB20 yielded just one GP podium finish ...Keep reading",
+      "link": "https://www.motorsport.com/f1/news/the-crucial-lesson-sergio-perez-didnt-expect-to-learn-at-cadillac/10885308/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "source_name": "Motorsport",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/01QNodQ0/s6/sergio-perez-cadillac-racing.jpg",
+      "published_at": 1798470003000
+    },
     {
       "id": "https://www.motorsport.com/f1/news/domenicali-says-f1-movie-sequel-is-already-being-made-with-different-projects-following/10885291/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
       "title": "Domenicali says F1 movie sequel is already being made with different projects following",
@@ -149,24 +158,6 @@
       "published_at": 1797235885000
     },
     {
-      "id": "https://www.motorsport.com/f1/news/sergio-perez-reveals-scale-of-cadillac-f1s-shortcomings/10885046/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "title": "Sergio Perez reveals scale of Cadillac F1's infrastructure shortcomings",
-      "snippet": "For Sergio Perez, Cadillac’s ongoing brake issues through the 2026 Formula 1 season summed up the key challenges facing the team behind the scenes. Something which might sound to non-engineers like a relatively straightforward fix took much longer than expected, because the team doesn’t yet have enough strength in depth.Just to get two cars to the grid for the Melbourne opener required the ...Keep reading",
-      "link": "https://www.motorsport.com/f1/news/sergio-perez-reveals-scale-of-cadillac-f1s-shortcomings/10885046/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "source_name": "Motorsport",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/YK154L80/s6/sergio-perez-cadillac-racing.jpg",
-      "published_at": 1798297202000
-    },
-    {
-      "id": "https://www.autosport.com/f1/news/what-cadillacs-ongoing-brake-issues-says-about-its-infrastructure/10885051/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "title": "What Cadillac's ongoing brake issues says about its inferior infrastructure",
-      "snippet": "For Sergio Perez, Cadillac’s ongoing brake issues through the 2026 Formula 1 season summed up the key challenges facing the team behind the scenes. Something which might sound to non-engineers like a relatively straightforward fix took much longer than expected, because the team doesn’t yet have enough strength in depth.Just to get two cars to the grid for the Melbourne opener required the ...Keep reading",
-      "link": "https://www.autosport.com/f1/news/what-cadillacs-ongoing-brake-issues-says-about-its-infrastructure/10885051/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "source_name": "Autosport",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/0Ld5b1j0/s6/valtteri-bottas-cadillac-racin-2.jpg",
-      "published_at": 1798297202000
-    },
-    {
       "id": "https://www.bbc.co.uk/sport/formula1/articles/cm5y11jj84zyo?at_medium=RSS&at_campaign=rss",
       "title": "From caravans to Las Vegas - Palmowski's road to F1 Academy glory",
       "snippet": "After winning the F1 Academy title, Alisha Palmowski is preparing to compete at the Race of Champions, an event she once watched as a young fan.",
@@ -201,6 +192,15 @@
       "source_name": "BBC Sport",
       "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/eaf0/live/1cd41980-fa3c-11f1-9bf3-3358e77b22d3.jpg",
       "published_at": 1797531295000
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/formula1/videos/cwjd78rl39dro?at_medium=RSS&at_campaign=rss",
+      "title": "Ferrari need 'reset' following 'anonymous' end to season",
+      "snippet": "Chequered Flag's Rosanna Tennant, Harry Benjamin and Alice Powell feel following an \"anonymous\" second half of the F1 season that Ferrari need a \"reset\" if they are to achieve greater things in 2027.",
+      "link": "https://www.bbc.co.uk/sport/formula1/videos/cwjd78rl39dro?at_medium=RSS&at_campaign=rss",
+      "source_name": "BBC Sport",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8a2f/live/72d0fe80-f22f-11f1-a094-5fdc692f3e33.jpg",
+      "published_at": 1796642021000
     }
   ]
 }
