@@ -1,9 +1,18 @@
 {
   "metadata": {
-    "last_updated": "2026-12-28T13:32:39.733928Z",
+    "last_updated": "2026-12-28T14:02:28.912677Z",
     "total_news": 22
   },
   "news": [
+    {
+      "id": "https://www.motorsport.com/f1/news/why-haas-switched-between-brembo-and-carbone-industrie-brakes-throughout-2026/10885242/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "title": "Why Haas switched between Brembo and Carbone Industrie brakes throughout 2026",
+      "snippet": "In the first part of our exclusive interview with Haas technical director Andrea De Zordo, we looked back on the American team's 2026 season and discussed why seventh place in the constructors' championship meant far more than the final standings suggested. The result also reflected the maturity of the technical team, which managed to overcome setbacks and find a way to make the VF-26 competitive ...Keep reading",
+      "link": "https://www.motorsport.com/f1/news/why-haas-switched-between-brembo-and-carbone-industrie-brakes-throughout-2026/10885242/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "source_name": "Motorsport",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/0R7wWvB2/s6/oliver-bearman-haas-f1-team-2.jpg",
+      "published_at": 1798464603000
+    },
     {
       "id": "https://www.skysports.com/football/story-telling/12433/13628055/the-most-eye-catching-sports-images-of-2026",
       "title": "The most eye-catching sports images of 2026",
@@ -192,15 +201,6 @@
       "source_name": "BBC Sport",
       "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8a2f/live/72d0fe80-f22f-11f1-a094-5fdc692f3e33.jpg",
       "published_at": 1796642021000
-    },
-    {
-      "id": "https://www.bbc.co.uk/sport/formula1/videos/cq4gnxkkm5d4o?at_medium=RSS&at_campaign=rss",
-      "title": "The man behind Monaco's missing diamond",
-      "snippet": "Jaguar Racing's former Director of Communications sat down with BBC Sport to tell the incredible story of one of Formula 1's biggest mysteries.",
-      "link": "https://www.bbc.co.uk/sport/formula1/videos/cq4gnxkkm5d4o?at_medium=RSS&at_campaign=rss",
-      "source_name": "BBC Sport",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6b8f/live/e1f046f0-de01-11f1-93e1-3b657b665bcf.jpg",
-      "published_at": 1794554926000
     }
   ]
 }
