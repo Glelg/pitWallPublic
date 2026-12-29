@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "last_updated": "2026-12-29T06:32:30.372691Z",
+    "last_updated": "2026-12-29T07:02:40.122389Z",
     "total_news": 22
   },
   "news": [
@@ -122,15 +122,6 @@
       "published_at": 1798441200000
     },
     {
-      "id": "https://www.motorsport.com/f1/news/f1-2026-recap-audis-solid-if-unspectacular-debut-season/10884475/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "title": "F1 2026 recap: Audi’s solid if unspectacular debut season",
-      "snippet": "Audi’s highly-anticipated Formula 1 debut was respectable if unspectacular, as the theme of the season went from new era to transition year.The German marque forced itself into making a statement by being the first team to hit the track in January during a shakedown that preceded the behind closed doors test in Barcelona.It had been working behind the scenes since its takeover of Sauber ...Keep reading",
-      "link": "https://www.motorsport.com/f1/news/f1-2026-recap-audis-solid-if-unspectacular-debut-season/10884475/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "source_name": "Motorsport",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/2QedeE32/s6/gabriel-bortoleto-audi.jpg",
-      "published_at": 1798383604000
-    },
-    {
       "id": "https://www.bbc.co.uk/sport/formula1/articles/ck9d7800ej48o?at_medium=RSS&at_campaign=rss",
       "title": "FIA rejects McLaren bid to overturn Norris penalty",
       "snippet": "F1's governing body rejects McLaren's attempt to overturn a penalty for Lando Norris in Abu Dhabi that cost them third place in the constructors' championship.",
@@ -165,6 +156,15 @@
       "source_name": "Autosport",
       "image_url": "https://cdn-1.motorsport.com/images/amp/63Qa3m72/s6/lewis-hamilton-ferrari-max-ver.jpg",
       "published_at": 1797235885000
+    },
+    {
+      "id": "https://www.motorsport.com/f1/news/f1-2026-recap-audis-solid-if-unspectacular-debut-season/10884475/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "title": "F1 2026 recap: Audi’s solid if unspectacular debut season",
+      "snippet": "Audi’s highly-anticipated Formula 1 debut was respectable if unspectacular, as the theme of the season went from new era to transition year.The German marque forced itself into making a statement by being the first team to hit the track in January during a shakedown that preceded the behind closed doors test in Barcelona.It had been working behind the scenes since its takeover of Sauber ...Keep reading",
+      "link": "https://www.motorsport.com/f1/news/f1-2026-recap-audis-solid-if-unspectacular-debut-season/10884475/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "source_name": "Motorsport",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/2QedeE32/s6/gabriel-bortoleto-audi.jpg",
+      "published_at": 1798383604000
     },
     {
       "id": "https://www.autosport.com/f1/news/verstappen-considered-f1-retirement-in-2026/10885133/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
