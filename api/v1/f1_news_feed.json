@@ -1,9 +1,18 @@
 {
   "metadata": {
-    "last_updated": "2026-12-30T17:02:26.088153Z",
+    "last_updated": "2026-12-30T17:32:26.081190Z",
     "total_news": 22
   },
   "news": [
+    {
+      "id": "https://www.motorsport.com/f1/news/f1-2026-recap-racing-bulls-leads-the-midfield-after-best-ever-season/10885610/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "title": "F1 2026 Recap: Racing Bulls leads the midfield after best-ever season",
+      "snippet": "Following four sixth-place finishes through its existence, Racing Bulls went one step further and led Formula 1's midfield for the very first time.The Anglo-Italian team may not have scaled the dizzy heights of Isack Hadjar's shock 2025 podium in Zandvoort, as the team's highlights were Monaco, where Liam Lawson and Arvid Lindblad benefitted from penalties for rivals to take fifth and sixth ...Keep reading",
+      "link": "https://www.motorsport.com/f1/news/f1-2026-recap-racing-bulls-leads-the-midfield-after-best-ever-season/10885610/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "source_name": "Motorsport",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/2GdwM91Y/s6/arvid-lindblad-racing-bulls-al.jpg",
+      "published_at": 1798650005000
+    },
     {
       "id": "https://www.skysports.com/f1/news/12433/13622098/mercedes-boss-toto-wolff-opens-up-on-being-a-parent-to-child-in-motorsport-with-son-in-go-karting",
       "title": "Wolff reveals 'yellow card' warning from go-karting son",
@@ -192,15 +201,6 @@
       "source_name": "BBC Sport",
       "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d37f/live/21b02a30-f617-11f1-9520-2f0ea40690d1.jpg",
       "published_at": 1797074876000
-    },
-    {
-      "id": "https://www.bbc.co.uk/sport/formula1/articles/c60735md0jrpo?at_medium=RSS&at_campaign=rss",
-      "title": "Whatever happened to the diamond that went missing in F1 crash?",
-      "snippet": "Whatever happened to the diamond that went missing after the Formula 1 car it was attached to crashed?",
-      "link": "https://www.bbc.co.uk/sport/formula1/articles/c60735md0jrpo?at_medium=RSS&at_campaign=rss",
-      "source_name": "BBC Sport",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d8b0/live/da7ae610-deaa-11f1-8253-3f203a001288.jpg",
-      "published_at": 1794550340000
     }
   ]
 }
