@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "last_updated": "2026-12-30T06:32:35.315994Z",
+    "last_updated": "2026-12-30T07:02:39.060435Z",
     "total_news": 22
   },
   "news": [
@@ -167,15 +167,6 @@
       "published_at": 1798474926000
     },
     {
-      "id": "https://www.motorsport.com/f1/news/the-crucial-lesson-sergio-perez-didnt-expect-to-learn-at-cadillac/10885308/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "title": "The crucial lesson Sergio Perez didn’t expect to learn at Cadillac",
-      "snippet": "“It’s better to be alone than in bad company,” a quote popularly attributed to George Washington, ought to be a lesson to all Formula 1 drivers who have struggled in some regard and found their teams unsympathetic. Sergio Perez won five grands prix with Red Bull but was dropped at the end of 2024 after a season wrestling with the recalcitrant RB20 yielded just one GP podium finish ...Keep reading",
-      "link": "https://www.motorsport.com/f1/news/the-crucial-lesson-sergio-perez-didnt-expect-to-learn-at-cadillac/10885308/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "source_name": "Motorsport",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/01QNodQ0/s6/sergio-perez-cadillac-racing.jpg",
-      "published_at": 1798470003000
-    },
-    {
       "id": "https://www.bbc.co.uk/sport/formula1/articles/ck9d7800ej48o?at_medium=RSS&at_campaign=rss",
       "title": "FIA rejects McLaren bid to overturn Norris penalty",
       "snippet": "F1's governing body rejects McLaren's attempt to overturn a penalty for Lando Norris in Abu Dhabi that cost them third place in the constructors' championship.",
@@ -201,6 +192,15 @@
       "source_name": "Autosport",
       "image_url": "https://cdn-1.motorsport.com/images/amp/YBe5ZPl2/s6/gianpiero-lambiase-red-bull-ra-2.jpg",
       "published_at": 1797352939000
+    },
+    {
+      "id": "https://www.autosport.com/f1/news/kimi-antonellis-record-breaking-f1-campaign-in-numbers/10882685/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "title": "Antonelli’s record-breaking F1 campaign in numbers",
+      "snippet": "Youngest polesitterPrevious record: Sebastian Vettel – 21y, 2m, 11d – 2008 Italian GPNew record: Kimi Antonelli – 19y, 6m, 18d – 2026 Chinese GPKimi Antonelli broke a number of age-related records on his way to his maiden Formula 1 title, starting with his pole position at the Chinese Grand Prix. The Italian outpaced team-mate George Russell by 0.222s to clinch pole at Shanghai ...Keep reading",
+      "link": "https://www.autosport.com/f1/news/kimi-antonellis-record-breaking-f1-campaign-in-numbers/10882685/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "source_name": "Autosport",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/63Qa3m72/s6/lewis-hamilton-ferrari-max-ver.jpg",
+      "published_at": 1797235885000
     }
   ]
 }
