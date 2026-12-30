@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "last_updated": "2026-12-30T04:32:30.782820Z",
+    "last_updated": "2026-12-30T05:02:38.585325Z",
     "total_news": 22
   },
   "news": [
@@ -194,13 +194,13 @@
       "published_at": 1798464603000
     },
     {
-      "id": "https://www.skysports.com/football/story-telling/12433/13628055/the-most-eye-catching-sports-images-of-2026",
-      "title": "The most eye-catching sports images of 2026",
-      "snippet": "",
-      "link": "https://www.skysports.com/football/story-telling/12433/13628055/the-most-eye-catching-sports-images-of-2026",
-      "source_name": "Sky Sports",
-      "image_url": "https://e1.365dm.com/26/12/1920x1080/skysports-best-sports-pics_7442985.jpg?20261228113159",
-      "published_at": 1798462800000
+      "id": "https://www.bbc.co.uk/sport/formula1/articles/ck9d7800ej48o?at_medium=RSS&at_campaign=rss",
+      "title": "FIA rejects McLaren bid to overturn Norris penalty",
+      "snippet": "F1's governing body rejects McLaren's attempt to overturn a penalty for Lando Norris in Abu Dhabi that cost them third place in the constructors' championship.",
+      "link": "https://www.bbc.co.uk/sport/formula1/articles/ck9d7800ej48o?at_medium=RSS&at_campaign=rss",
+      "source_name": "BBC Sport",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d37f/live/21b02a30-f617-11f1-9520-2f0ea40690d1.jpg",
+      "published_at": 1797074876000
     }
   ]
 }
