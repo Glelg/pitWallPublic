@@ -1,9 +1,18 @@
 {
   "metadata": {
-    "last_updated": "2026-12-30T11:32:27.449811Z",
+    "last_updated": "2026-12-30T12:02:27.754239Z",
     "total_news": 22
   },
   "news": [
+    {
+      "id": "https://www.motorsport.com/f1/news/michael-schumachers-bugatti-eb110-super-sport-heads-to-auction-with-seven-figure-estimate/10885574/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "title": "Michael Schumacher’s Bugatti EB110 Super Sport heads to auction with seven-figure estimate",
+      "snippet": "Seven-time Formula 1 champion Michael Schumacher’s Bugatti EB110 Super Sport is set to go under the hammer in Paris, with an estimate of €7-8 million.The 1994 car, which is in Giallo Bugatti yellow with a dark blue interior, will be offered by RM Sotheby’s at its Paris sale on 3 February, held at the Louvre Palace. It has covered just 6,047km (3,758 miles) from new, and has recently been ...Keep reading",
+      "link": "https://www.motorsport.com/f1/news/michael-schumachers-bugatti-eb110-super-sport-heads-to-auction-with-seven-figure-estimate/10885574/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "source_name": "Motorsport",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/YXyKrp76/s6/cc892a21eb67d1f184b1ba0fcfb5d7-a10885574-b708-2.jpg",
+      "published_at": 1798631270000
+    },
     {
       "id": "https://www.motorsport.com/f1/news/charles-leclerc-spotted-with-alexandra-and-bianca-in-what-could-be-latest-car-in-his-collection/10885568/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
       "title": "Charles Leclerc spotted in what could be latest luxury car in his collection",
@@ -192,15 +201,6 @@
       "source_name": "Autosport",
       "image_url": "https://cdn-1.motorsport.com/images/amp/63Qa3m72/s6/lewis-hamilton-ferrari-max-ver.jpg",
       "published_at": 1797235885000
-    },
-    {
-      "id": "https://www.motorsport.com/f1/news/lewis-hamilton-and-mission-44-says-f1-lacks-data-to-assess-diversity-efforts/10885343/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "title": "Lewis Hamilton and Mission 44 says F1 lacks data to assess diversity efforts",
-      "snippet": "Seven-time Formula 1 champion Lewis Hamilton has said there is \"much still to do\" to make the series more diverse, as his Mission 44 charity called on the championship to start measuring whether its efforts are working.The charity published a report to mark five years since it was launched by the Ferrari driver in 2021. The report noted the steps that have already been taken, but said the ...Keep reading",
-      "link": "https://www.motorsport.com/f1/news/lewis-hamilton-and-mission-44-says-f1-lacks-data-to-assess-diversity-efforts/10885343/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "source_name": "Motorsport",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/0rVx9rJ0/s6/lewis-hamilton-ferrari-a10885343-b708-2.jpg",
-      "published_at": 1798484404000
     }
   ]
 }
