@@ -1,9 +1,18 @@
 {
   "metadata": {
-    "last_updated": "2026-12-31T13:32:26.786818Z",
+    "last_updated": "2026-12-31T14:02:26.232234Z",
     "total_news": 22
   },
   "news": [
+    {
+      "id": "https://www.motorsport.com/f1/news/f1-power-units-in-2026-the-striking-differences-between-manufacturers/10885711/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "title": "F1 power units in 2026: The striking differences between manufacturers",
+      "snippet": "Only three drivers made it through the first season under Formula 1's new power unit regulations without exceeding their allocation of power unit components, as every other driver required at least one additional component.A total of 118 additional power unit components were used over the course of the season. However, there were significant differences between the five power unit ...Keep reading",
+      "link": "https://www.motorsport.com/f1/news/f1-power-units-in-2026-the-striking-differences-between-manufacturers/10885711/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "source_name": "Motorsport",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/YE9EQnLY/s6/start-action.jpg",
+      "published_at": 1798723805000
+    },
     {
       "id": "https://www.motorsport.com/f1/news/isack-hadjar-reveals-the-lucky-charm-that-never-leaves-his-pre-race-routine/10885737/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
       "title": "Isack Hadjar reveals the lucky charm that never leaves his pre-race routine",
@@ -192,15 +201,6 @@
       "source_name": "Motorsport",
       "image_url": "https://cdn-1.motorsport.com/images/amp/6x7L4wjY/s6/simone-resta-mercedes.jpg",
       "published_at": 1798565503000
-    },
-    {
-      "id": "https://www.autosport.com/f1/news/then-im-like-the-pogacar-of-f1-max-verstappen-jokes-about-yo-yo-racing-in-2026/10885470/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "title": "\"Then I'm like the Pogacar of F1\" – Verstappen jokes about yo-yo racing in 2026",
-      "snippet": "Although Max Verstappen is certainly no fan of the current Formula 1 regulations, the Dutchman demonstrated in both Las Vegas and Abu Dhabi that he has mastered the energy management game.Pierre Gasly described the night race on the Strip as a Tour de France stage, with the Grand Prix producing an all-time record of 352 overtakes. The combination of the slipstream and overtake mode proved ...Keep reading",
-      "link": "https://www.autosport.com/f1/news/then-im-like-the-pogacar-of-f1-max-verstappen-jokes-about-yo-yo-racing-in-2026/10885470/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "source_name": "Autosport",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/YBVjdjBY/s6/max-verstappen-red-bull-racing.jpg",
-      "published_at": 1798558460000
     }
   ]
 }
