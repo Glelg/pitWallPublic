@@ -1,9 +1,18 @@
 {
   "metadata": {
-    "last_updated": "2026-12-31T16:02:28.531402Z",
+    "last_updated": "2026-12-31T16:32:26.062186Z",
     "total_news": 22
   },
   "news": [
+    {
+      "id": "https://www.motorsport.com/f1/news/lego-f1-wind-tunnel-set-with-an-audi-car-rumoured-for-2027-release/10885752/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "title": "LEGO F1 wind tunnel set with an Audi car rumoured for 2027 release",
+      "snippet": "LEGO may be about to add a wind tunnel to its growing Formula 1 range.LEGO news site Brick Fanatics reported that Buggyleaks had shared details of a LEGO City set called F1 Wind Tunnel with Audi F1 Race Car, although this is yet to be confirmed by F1 or LEGO. The set is said to contain 274 pieces and to go on sale in March 2027.While the claim currently rests on that one leak, LEGO has ...Keep reading",
+      "link": "https://www.motorsport.com/f1/news/lego-f1-wind-tunnel-set-with-an-audi-car-rumoured-for-2027-release/10885752/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "source_name": "Motorsport",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/6DGqAyOY/s6/nico-hulkenberg-audi-f1-team-a10885752-b708-2.jpg",
+      "published_at": 1798732803000
+    },
     {
       "id": "https://www.motorsport.com/f1/news/max-verstappen-reveals-what-stopped-him-from-f1-exit-in-2026/10885739/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
       "title": "Max Verstappen reveals what stopped him from F1 exit in 2026",
@@ -192,15 +201,6 @@
       "source_name": "Motorsport",
       "image_url": "https://cdn-1.motorsport.com/images/amp/0rVxZXW0/s6/the-2026-f1-drivers-photo-a10885417-b708-2.jpg",
       "published_at": 1798586302000
-    },
-    {
-      "id": "https://www.skysports.com/f1/news/12433/13628391/christian-horner-ferrari-hold-exploratory-talks-with-former-red-bull-team-boss-amid-assessment-of-internal-external-candidates",
-      "title": "Ferrari hold talks with Horner and other candidates",
-      "snippet": "Ferrari have held talks with Christian Horner as they evaluate who will replace Fred Vasseur as team principal, Sky Sports News understands.",
-      "link": "https://www.skysports.com/f1/news/12433/13628391/christian-horner-ferrari-hold-exploratory-talks-with-former-red-bull-team-boss-amid-assessment-of-internal-external-candidates",
-      "source_name": "Sky Sports",
-      "image_url": "https://e0.365dm.com/26/12/1920x1080/skysports-christian-horner_7443817.jpg?20261229182037",
-      "published_at": 1798566120000
     }
   ]
 }
