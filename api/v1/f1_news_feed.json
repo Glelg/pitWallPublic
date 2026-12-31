@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "last_updated": "2026-12-31T21:32:43.166250Z",
+    "last_updated": "2026-12-31T22:02:22.967704Z",
     "total_news": 22
   },
   "news": [
@@ -158,15 +158,6 @@
       "published_at": 1798629488000
     },
     {
-      "id": "https://www.bbc.co.uk/iplayer/episode/m0035ykc?at_mid=TeeI7uUiLi&at_campaign=The_Secret_Genius_of_The_Traitors&at_medium=display_ad&at_campaign_type=owned&at_nation=NET&at_audience_id=SS&at_product=iplayer&at_brand=m0035ykc&at_ptr_name=bbc&at_ptr_type=media&at_format=image&at_objective=consumption&at_link_title=The_Secret_Genius_of_The_Traitors&at_bbc_team=BBC",
-      "title": "The hidden psychology behind The Traitors' twists and betrayals",
-      "snippet": "Professor Hannah Fry goes behind the scenes to reveal the science driving every dramatic curveball",
-      "link": "https://www.bbc.co.uk/iplayer/episode/m0035ykc?at_mid=TeeI7uUiLi&at_campaign=The_Secret_Genius_of_The_Traitors&at_medium=display_ad&at_campaign_type=owned&at_nation=NET&at_audience_id=SS&at_product=iplayer&at_brand=m0035ykc&at_ptr_name=bbc&at_ptr_type=media&at_format=image&at_objective=consumption&at_link_title=The_Secret_Genius_of_The_Traitors&at_bbc_team=BBC",
-      "source_name": "BBC Sport",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3fc6/live/ee096fe0-fab0-11f1-b462-6bbda1ac84cb.jpg",
-      "published_at": 1798610400000
-    },
-    {
       "id": "https://www.bbc.co.uk/sport/formula1/articles/ck9d7800ej48o?at_medium=RSS&at_campaign=rss",
       "title": "FIA rejects McLaren bid to overturn Norris penalty",
       "snippet": "F1's governing body rejects McLaren's attempt to overturn a penalty for Lando Norris in Abu Dhabi that cost them third place in the constructors' championship.",
@@ -201,6 +192,15 @@
       "source_name": "Autosport",
       "image_url": "https://cdn-1.motorsport.com/images/amp/63Qa3m72/s6/lewis-hamilton-ferrari-max-ver.jpg",
       "published_at": 1797235885000
+    },
+    {
+      "id": "https://www.bbc.co.uk/iplayer/episode/m0035ykc?at_mid=TeeI7uUiLi&at_campaign=The_Secret_Genius_of_The_Traitors&at_medium=display_ad&at_campaign_type=owned&at_nation=NET&at_audience_id=SS&at_product=iplayer&at_brand=m0035ykc&at_ptr_name=bbc&at_ptr_type=media&at_format=image&at_objective=consumption&at_link_title=The_Secret_Genius_of_The_Traitors&at_bbc_team=BBC",
+      "title": "The hidden psychology behind The Traitors' twists and betrayals",
+      "snippet": "Professor Hannah Fry goes behind the scenes to reveal the science driving every dramatic curveball",
+      "link": "https://www.bbc.co.uk/iplayer/episode/m0035ykc?at_mid=TeeI7uUiLi&at_campaign=The_Secret_Genius_of_The_Traitors&at_medium=display_ad&at_campaign_type=owned&at_nation=NET&at_audience_id=SS&at_product=iplayer&at_brand=m0035ykc&at_ptr_name=bbc&at_ptr_type=media&at_format=image&at_objective=consumption&at_link_title=The_Secret_Genius_of_The_Traitors&at_bbc_team=BBC",
+      "source_name": "BBC Sport",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3fc6/live/ee096fe0-fab0-11f1-b462-6bbda1ac84cb.jpg",
+      "published_at": 1798610400000
     }
   ]
 }
