@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "last_updated": "2027-01-01T09:31:24.424118Z",
+    "last_updated": "2027-01-01T10:01:40.273244Z",
     "total_news": 22
   },
   "news": [
@@ -131,15 +131,6 @@
       "published_at": 1798660804000
     },
     {
-      "id": "https://www.motorsport.com/f1/news/ayrton-sennas-monaco-qualifying-lap-flow-explained-by-nephew-bruno-senna/10885618/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "title": "Ayrton Senna’s Monaco qualifying lap \"flow\" explained by nephew Bruno Senna",
-      "snippet": "Former Formula 1 driver Bruno Senna has opened up on the mental state that allowed his uncle, three-time champion and F1 legend Ayrton Senna, to produce one of the greatest qualifying laps in the history of the series.At Monaco in 1988, Ayrton put his McLaren on pole by almost a second and a half from team-mate Alain Prost, and later described the lap as an almost out-of-body ...Keep reading",
-      "link": "https://www.motorsport.com/f1/news/ayrton-sennas-monaco-qualifying-lap-flow-explained-by-nephew-bruno-senna/10885618/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "source_name": "Motorsport",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/6xEDEKm0/s6/ayrton-senna-mclaren-mp4-4-hon-a10885618-b708-2.jpg",
-      "published_at": 1798653602000
-    },
-    {
       "id": "https://www.bbc.co.uk/sport/formula1/articles/ck9d7800ej48o?at_medium=RSS&at_campaign=rss",
       "title": "FIA rejects McLaren bid to overturn Norris penalty",
       "snippet": "F1's governing body rejects McLaren's attempt to overturn a penalty for Lando Norris in Abu Dhabi that cost them third place in the constructors' championship.",
@@ -174,6 +165,15 @@
       "source_name": "Autosport",
       "image_url": "https://cdn-1.motorsport.com/images/amp/63Qa3m72/s6/lewis-hamilton-ferrari-max-ver.jpg",
       "published_at": 1797235885000
+    },
+    {
+      "id": "https://www.motorsport.com/f1/news/ayrton-sennas-monaco-qualifying-lap-flow-explained-by-nephew-bruno-senna/10885618/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "title": "Ayrton Senna’s Monaco qualifying lap \"flow\" explained by nephew Bruno Senna",
+      "snippet": "Former Formula 1 driver Bruno Senna has opened up on the mental state that allowed his uncle, three-time champion and F1 legend Ayrton Senna, to produce one of the greatest qualifying laps in the history of the series.At Monaco in 1988, Ayrton put his McLaren on pole by almost a second and a half from team-mate Alain Prost, and later described the lap as an almost out-of-body ...Keep reading",
+      "link": "https://www.motorsport.com/f1/news/ayrton-sennas-monaco-qualifying-lap-flow-explained-by-nephew-bruno-senna/10885618/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "source_name": "Motorsport",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/6xEDEKm0/s6/ayrton-senna-mclaren-mp4-4-hon-a10885618-b708-2.jpg",
+      "published_at": 1798653602000
     },
     {
       "id": "https://www.skysports.com/f1/news/12433/13622098/mercedes-boss-toto-wolff-opens-up-on-being-a-parent-to-child-in-motorsport-with-son-in-go-karting",
