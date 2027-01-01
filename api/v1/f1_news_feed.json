@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "last_updated": "2027-01-01T22:31:20.322096Z",
+    "last_updated": "2027-01-01T23:01:33.925606Z",
     "total_news": 22
   },
   "news": [
@@ -158,15 +158,6 @@
       "published_at": 1798708386000
     },
     {
-      "id": "https://www.skysports.com/football/news/12433/13627820/sport-in-2027-premier-league-f1-ryder-cup-rugby-world-cup-the-ashes-pdc-darts-super-league-and-more",
-      "title": "What unmissable sporting moments are coming up in 2027?",
-      "snippet": "2027 promises to be one of the biggest sporting years yet! Can Team Europe defend the Ryder Cup, will Arsenal win back-to-back Premier Legue titles, and who will be crowned Formula 1 World Champion? Here are the top storylines to follow&#8230;",
-      "link": "https://www.skysports.com/football/news/12433/13627820/sport-in-2027-premier-league-f1-ryder-cup-rugby-world-cup-the-ashes-pdc-darts-super-league-and-more",
-      "source_name": "Sky Sports",
-      "image_url": "https://e0.365dm.com/26/12/1920x1080/skysports-eoy-eoy-2026-golf_7444033.jpg?20261229220915",
-      "published_at": 1798700400000
-    },
-    {
       "id": "https://www.bbc.co.uk/sport/formula1/articles/ck9d7800ej48o?at_medium=RSS&at_campaign=rss",
       "title": "FIA rejects McLaren bid to overturn Norris penalty",
       "snippet": "F1's governing body rejects McLaren's attempt to overturn a penalty for Lando Norris in Abu Dhabi that cost them third place in the constructors' championship.",
@@ -201,6 +192,15 @@
       "source_name": "Autosport",
       "image_url": "https://cdn-1.motorsport.com/images/amp/63Qa3m72/s6/lewis-hamilton-ferrari-max-ver.jpg",
       "published_at": 1797235885000
+    },
+    {
+      "id": "https://www.skysports.com/football/news/12433/13627820/sport-in-2027-premier-league-f1-ryder-cup-rugby-world-cup-the-ashes-pdc-darts-super-league-and-more",
+      "title": "What unmissable sporting moments are coming up in 2027?",
+      "snippet": "2027 promises to be one of the biggest sporting years yet! Can Team Europe defend the Ryder Cup, will Arsenal win back-to-back Premier Legue titles, and who will be crowned Formula 1 World Champion? Here are the top storylines to follow&#8230;",
+      "link": "https://www.skysports.com/football/news/12433/13627820/sport-in-2027-premier-league-f1-ryder-cup-rugby-world-cup-the-ashes-pdc-darts-super-league-and-more",
+      "source_name": "Sky Sports",
+      "image_url": "https://e0.365dm.com/26/12/1920x1080/skysports-eoy-eoy-2026-golf_7444033.jpg?20261229220915",
+      "published_at": 1798700400000
     }
   ]
 }
