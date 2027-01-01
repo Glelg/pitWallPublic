@@ -1,9 +1,18 @@
 {
   "metadata": {
-    "last_updated": "2027-01-01T18:31:15.884511Z",
+    "last_updated": "2027-01-01T19:01:27.511394Z",
     "total_news": 22
   },
   "news": [
+    {
+      "id": "https://www.motorsport.com/f1/news/gabriel-bortoleto-audis-debut-f1-season-was-better-than-what-everyone-expected/10885892/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "title": "Gabriel Bortoleto: Audi's debut F1 season was \"better than what everyone expected\"",
+      "snippet": "Gabriel Bortoleto believes Audi's first season in Formula 1 was \"better than what everyone expected\", pointing out that the team could easily have found itself struggling at the back of the grid alongside Aston Martin and Cadillac.The German marque made its F1 debut last year after taking over the Sauber squad and signalled its intent by becoming the first team to run its 2026 car in January ...Keep reading",
+      "link": "https://www.motorsport.com/f1/news/gabriel-bortoleto-audis-debut-f1-season-was-better-than-what-everyone-expected/10885892/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "source_name": "Motorsport",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/YK15W1B0/s6/gabriel-bortoleto-audi-f1-team.jpg",
+      "published_at": 1798828629000
+    },
     {
       "id": "https://www.motorsport.com/f1/news/fia-2027-f1-tweaks-will-make-noticeable-difference/10885888/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
       "title": "FIA: 2027 F1 tweaks will make \"noticeable difference\"",
@@ -192,15 +201,6 @@
       "source_name": "Motorsport",
       "image_url": "https://cdn-1.motorsport.com/images/amp/6DGgddxY/s6/lewis-hamilton-charles-leclerc-a10885624-b704-2.jpg",
       "published_at": 1798660804000
-    },
-    {
-      "id": "https://www.bbc.co.uk/sport/formula1/articles/c9y7rrpyyzlmo?at_medium=RSS&at_campaign=rss",
-      "title": "From dream debut to Vegas heartbreak - Lindblad's first F1 season",
-      "snippet": "Arvid Lindblad reflects on the highs and lows of his debut Formula 1 season, from an emotional first race in Melbourne to a painful mistake in Las Vegas.",
-      "link": "https://www.bbc.co.uk/sport/formula1/articles/c9y7rrpyyzlmo?at_medium=RSS&at_campaign=rss",
-      "source_name": "BBC Sport",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/07e0/live/7afdc2d0-fa29-11f1-89f2-4ff09550d950.jpg",
-      "published_at": 1798534770000
     }
   ]
 }
