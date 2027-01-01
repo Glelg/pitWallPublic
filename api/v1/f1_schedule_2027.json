@@ -1,0 +1,1153 @@
+{
+  "metadata": {
+    "last_updated": "2027-01-01T00:01:28.136213Z",
+    "year": 2027,
+    "total_meetings": 25
+  },
+  "meetings": [
+    {
+      "meeting_key": 1309,
+      "meeting_name": "Pre-Season Testing",
+      "location": "Sakhir",
+      "country_name": "Bahrain",
+      "country_code": "bh",
+      "circuit_name": "Sakhir",
+      "date_start": "2027-02-24T04:00:00+00:00",
+      "date_end": "2027-02-27T12:00:00+00:00",
+      "status": "UPCOMING",
+      "is_cancelled": false,
+      "is_testing": true,
+      "top_results": null,
+      "sessions": [
+        {
+          "session_key": 92713091,
+          "session_name": "Day 1",
+          "session_type": "Practice",
+          "date_start": "2027-02-24T04:00:00+00:00"
+        },
+        {
+          "session_key": 92713092,
+          "session_name": "Day 2",
+          "session_type": "Practice",
+          "date_start": "2027-02-25T04:00:00+00:00"
+        },
+        {
+          "session_key": 92713093,
+          "session_name": "Day 3",
+          "session_type": "Practice",
+          "date_start": "2027-02-26T04:00:00+00:00"
+        },
+        {
+          "session_key": 92713094,
+          "session_name": "Day 4",
+          "session_type": "Practice",
+          "date_start": "2027-02-27T04:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "meeting_key": 1310,
+      "meeting_name": "Bahrain Grand Prix",
+      "location": "Bahrain",
+      "country_name": "Bahrain",
+      "country_code": "bh",
+      "circuit_name": "Sakhir",
+      "date_start": "2027-03-12T11:30:00+00:00",
+      "date_end": "2027-03-14T17:00:00+00:00",
+      "status": "UPCOMING",
+      "is_cancelled": false,
+      "is_testing": false,
+      "top_results": null,
+      "sessions": [
+        {
+          "session_key": 92713101,
+          "session_name": "Practice 1",
+          "session_type": "Practice",
+          "date_start": "2027-03-12T11:30:00+00:00"
+        },
+        {
+          "session_key": 92713102,
+          "session_name": "Sprint Qualifying",
+          "session_type": "Qualifying",
+          "date_start": "2027-03-12T15:30:00+00:00"
+        },
+        {
+          "session_key": 92713103,
+          "session_name": "Sprint",
+          "session_type": "Race",
+          "date_start": "2027-03-13T12:00:00+00:00"
+        },
+        {
+          "session_key": 92713104,
+          "session_name": "Qualifying",
+          "session_type": "Qualifying",
+          "date_start": "2027-03-13T16:00:00+00:00"
+        },
+        {
+          "session_key": 92713105,
+          "session_name": "Race",
+          "session_type": "Race",
+          "date_start": "2027-03-14T15:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "meeting_key": 1311,
+      "meeting_name": "Saudi Arabian Grand Prix",
+      "location": "Jeddah",
+      "country_name": "Saudi Arabia",
+      "country_code": "sa",
+      "circuit_name": "Jeddah",
+      "date_start": "2027-03-19T13:30:00+00:00",
+      "date_end": "2027-03-21T20:00:00+00:00",
+      "status": "UPCOMING",
+      "is_cancelled": false,
+      "is_testing": false,
+      "top_results": null,
+      "sessions": [
+        {
+          "session_key": 92713111,
+          "session_name": "Practice 1",
+          "session_type": "Practice",
+          "date_start": "2027-03-19T13:30:00+00:00"
+        },
+        {
+          "session_key": 92713112,
+          "session_name": "Practice 2",
+          "session_type": "Practice",
+          "date_start": "2027-03-19T17:00:00+00:00"
+        },
+        {
+          "session_key": 92713113,
+          "session_name": "Practice 3",
+          "session_type": "Practice",
+          "date_start": "2027-03-20T13:30:00+00:00"
+        },
+        {
+          "session_key": 92713114,
+          "session_name": "Qualifying",
+          "session_type": "Qualifying",
+          "date_start": "2027-03-20T17:00:00+00:00"
+        },
+        {
+          "session_key": 92713115,
+          "session_name": "Race",
+          "session_type": "Race",
+          "date_start": "2027-03-21T18:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "meeting_key": 1312,
+      "meeting_name": "Australian Grand Prix",
+      "location": "Melbourne",
+      "country_name": "Australia",
+      "country_code": "au",
+      "circuit_name": "Melbourne",
+      "date_start": "2027-04-02T02:30:00+00:00",
+      "date_end": "2027-04-04T07:00:00+00:00",
+      "status": "UPCOMING",
+      "is_cancelled": false,
+      "is_testing": false,
+      "top_results": null,
+      "sessions": [
+        {
+          "session_key": 92713121,
+          "session_name": "Practice 1",
+          "session_type": "Practice",
+          "date_start": "2027-04-02T02:30:00+00:00"
+        },
+        {
+          "session_key": 92713122,
+          "session_name": "Sprint Qualifying",
+          "session_type": "Qualifying",
+          "date_start": "2027-04-02T06:30:00+00:00"
+        },
+        {
+          "session_key": 92713123,
+          "session_name": "Sprint",
+          "session_type": "Race",
+          "date_start": "2027-04-03T02:00:00+00:00"
+        },
+        {
+          "session_key": 92713124,
+          "session_name": "Qualifying",
+          "session_type": "Qualifying",
+          "date_start": "2027-04-03T06:00:00+00:00"
+        },
+        {
+          "session_key": 92713125,
+          "session_name": "Race",
+          "session_type": "Race",
+          "date_start": "2027-04-04T05:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "meeting_key": 1313,
+      "meeting_name": "Japanese Grand Prix",
+      "location": "Suzuka",
+      "country_name": "Japan",
+      "country_code": "jp",
+      "circuit_name": "Suzuka",
+      "date_start": "2027-04-09T02:30:00+00:00",
+      "date_end": "2027-04-11T08:00:00+00:00",
+      "status": "UPCOMING",
+      "is_cancelled": false,
+      "is_testing": false,
+      "top_results": null,
+      "sessions": [
+        {
+          "session_key": 92713131,
+          "session_name": "Practice 1",
+          "session_type": "Practice",
+          "date_start": "2027-04-09T02:30:00+00:00"
+        },
+        {
+          "session_key": 92713132,
+          "session_name": "Sprint Qualifying",
+          "session_type": "Qualifying",
+          "date_start": "2027-04-09T06:30:00+00:00"
+        },
+        {
+          "session_key": 92713133,
+          "session_name": "Sprint",
+          "session_type": "Race",
+          "date_start": "2027-04-10T02:00:00+00:00"
+        },
+        {
+          "session_key": 92713134,
+          "session_name": "Qualifying",
+          "session_type": "Qualifying",
+          "date_start": "2027-04-10T06:00:00+00:00"
+        },
+        {
+          "session_key": 92713135,
+          "session_name": "Race",
+          "session_type": "Race",
+          "date_start": "2027-04-11T06:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "meeting_key": 1314,
+      "meeting_name": "Chinese Grand Prix",
+      "location": "Shanghai",
+      "country_name": "China",
+      "country_code": "cn",
+      "circuit_name": "Shanghai",
+      "date_start": "2027-04-16T05:30:00+00:00",
+      "date_end": "2027-04-18T09:00:00+00:00",
+      "status": "UPCOMING",
+      "is_cancelled": false,
+      "is_testing": false,
+      "top_results": null,
+      "sessions": [
+        {
+          "session_key": 92713141,
+          "session_name": "Practice 1",
+          "session_type": "Practice",
+          "date_start": "2027-04-16T05:30:00+00:00"
+        },
+        {
+          "session_key": 92713142,
+          "session_name": "Practice 2",
+          "session_type": "Practice",
+          "date_start": "2027-04-16T09:00:00+00:00"
+        },
+        {
+          "session_key": 92713143,
+          "session_name": "Practice 3",
+          "session_type": "Practice",
+          "date_start": "2027-04-17T04:30:00+00:00"
+        },
+        {
+          "session_key": 92713144,
+          "session_name": "Qualifying",
+          "session_type": "Qualifying",
+          "date_start": "2027-04-17T08:00:00+00:00"
+        },
+        {
+          "session_key": 92713145,
+          "session_name": "Race",
+          "session_type": "Race",
+          "date_start": "2027-04-18T07:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "meeting_key": 1315,
+      "meeting_name": "Miami Grand Prix",
+      "location": "Miami Gardens",
+      "country_name": "United States",
+      "country_code": "us",
+      "circuit_name": "Miami",
+      "date_start": "2027-04-30T17:30:00+00:00",
+      "date_end": "2027-05-02T22:00:00+00:00",
+      "status": "UPCOMING",
+      "is_cancelled": false,
+      "is_testing": false,
+      "top_results": null,
+      "sessions": [
+        {
+          "session_key": 92713151,
+          "session_name": "Practice 1",
+          "session_type": "Practice",
+          "date_start": "2027-04-30T17:30:00+00:00"
+        },
+        {
+          "session_key": 92713152,
+          "session_name": "Practice 2",
+          "session_type": "Practice",
+          "date_start": "2027-04-30T21:00:00+00:00"
+        },
+        {
+          "session_key": 92713153,
+          "session_name": "Practice 3",
+          "session_type": "Practice",
+          "date_start": "2027-05-01T16:30:00+00:00"
+        },
+        {
+          "session_key": 92713154,
+          "session_name": "Qualifying",
+          "session_type": "Qualifying",
+          "date_start": "2027-05-01T20:00:00+00:00"
+        },
+        {
+          "session_key": 92713155,
+          "session_name": "Race",
+          "session_type": "Race",
+          "date_start": "2027-05-02T20:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "meeting_key": 1316,
+      "meeting_name": "Canadian Grand Prix",
+      "location": "Montréal",
+      "country_name": "Canada",
+      "country_code": "ca",
+      "circuit_name": "Montreal",
+      "date_start": "2027-05-21T16:30:00+00:00",
+      "date_end": "2027-05-23T21:00:00+00:00",
+      "status": "UPCOMING",
+      "is_cancelled": false,
+      "is_testing": false,
+      "top_results": null,
+      "sessions": [
+        {
+          "session_key": 92713161,
+          "session_name": "Practice 1",
+          "session_type": "Practice",
+          "date_start": "2027-05-21T16:30:00+00:00"
+        },
+        {
+          "session_key": 92713162,
+          "session_name": "Sprint Qualifying",
+          "session_type": "Qualifying",
+          "date_start": "2027-05-21T20:30:00+00:00"
+        },
+        {
+          "session_key": 92713163,
+          "session_name": "Sprint",
+          "session_type": "Race",
+          "date_start": "2027-05-22T16:00:00+00:00"
+        },
+        {
+          "session_key": 92713164,
+          "session_name": "Qualifying",
+          "session_type": "Qualifying",
+          "date_start": "2027-05-22T20:00:00+00:00"
+        },
+        {
+          "session_key": 92713165,
+          "session_name": "Race",
+          "session_type": "Race",
+          "date_start": "2027-05-23T19:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "meeting_key": 1317,
+      "meeting_name": "Monaco Grand Prix",
+      "location": "Monte Carlo",
+      "country_name": "Monaco",
+      "country_code": "mc",
+      "circuit_name": "Monte Carlo",
+      "date_start": "2027-06-04T10:30:00+00:00",
+      "date_end": "2027-06-06T15:00:00+00:00",
+      "status": "UPCOMING",
+      "is_cancelled": false,
+      "is_testing": false,
+      "top_results": null,
+      "sessions": [
+        {
+          "session_key": 92713171,
+          "session_name": "Practice 1",
+          "session_type": "Practice",
+          "date_start": "2027-06-04T10:30:00+00:00"
+        },
+        {
+          "session_key": 92713172,
+          "session_name": "Sprint Qualifying",
+          "session_type": "Qualifying",
+          "date_start": "2027-06-04T14:30:00+00:00"
+        },
+        {
+          "session_key": 92713173,
+          "session_name": "Sprint",
+          "session_type": "Race",
+          "date_start": "2027-06-05T10:00:00+00:00"
+        },
+        {
+          "session_key": 92713174,
+          "session_name": "Qualifying",
+          "session_type": "Qualifying",
+          "date_start": "2027-06-05T14:00:00+00:00"
+        },
+        {
+          "session_key": 92713175,
+          "session_name": "Race",
+          "session_type": "Race",
+          "date_start": "2027-06-06T13:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "meeting_key": 1318,
+      "meeting_name": "Portuguese Grand Prix",
+      "location": "Portimão",
+      "country_name": "Portugal",
+      "country_code": "po",
+      "circuit_name": "Algarve International Circuit",
+      "date_start": "2027-06-18T12:30:00+00:00",
+      "date_end": "2027-06-20T16:00:00+00:00",
+      "status": "UPCOMING",
+      "is_cancelled": false,
+      "is_testing": false,
+      "top_results": null,
+      "sessions": [
+        {
+          "session_key": 92713181,
+          "session_name": "Practice 1",
+          "session_type": "Practice",
+          "date_start": "2027-06-18T12:30:00+00:00"
+        },
+        {
+          "session_key": 92713182,
+          "session_name": "Practice 2",
+          "session_type": "Practice",
+          "date_start": "2027-06-18T16:00:00+00:00"
+        },
+        {
+          "session_key": 92713183,
+          "session_name": "Practice 3",
+          "session_type": "Practice",
+          "date_start": "2027-06-19T11:30:00+00:00"
+        },
+        {
+          "session_key": 92713184,
+          "session_name": "Qualifying",
+          "session_type": "Qualifying",
+          "date_start": "2027-06-19T15:00:00+00:00"
+        },
+        {
+          "session_key": 92713185,
+          "session_name": "Race",
+          "session_type": "Race",
+          "date_start": "2027-06-20T14:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "meeting_key": 1319,
+      "meeting_name": "British Grand Prix",
+      "location": "Silverstone",
+      "country_name": "United Kingdom",
+      "country_code": "gb",
+      "circuit_name": "Silverstone",
+      "date_start": "2027-07-02T11:30:00+00:00",
+      "date_end": "2027-07-04T16:00:00+00:00",
+      "status": "UPCOMING",
+      "is_cancelled": false,
+      "is_testing": false,
+      "top_results": null,
+      "sessions": [
+        {
+          "session_key": 92713191,
+          "session_name": "Practice 1",
+          "session_type": "Practice",
+          "date_start": "2027-07-02T11:30:00+00:00"
+        },
+        {
+          "session_key": 92713192,
+          "session_name": "Sprint Qualifying",
+          "session_type": "Qualifying",
+          "date_start": "2027-07-02T15:30:00+00:00"
+        },
+        {
+          "session_key": 92713193,
+          "session_name": "Sprint",
+          "session_type": "Race",
+          "date_start": "2027-07-03T11:00:00+00:00"
+        },
+        {
+          "session_key": 92713194,
+          "session_name": "Qualifying",
+          "session_type": "Qualifying",
+          "date_start": "2027-07-03T15:00:00+00:00"
+        },
+        {
+          "session_key": 92713195,
+          "session_name": "Race",
+          "session_type": "Race",
+          "date_start": "2027-07-04T14:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "meeting_key": 1320,
+      "meeting_name": "Austrian Grand Prix",
+      "location": "Spielberg",
+      "country_name": "Austria",
+      "country_code": "at",
+      "circuit_name": "Spielberg",
+      "date_start": "2027-07-09T11:30:00+00:00",
+      "date_end": "2027-07-11T15:00:00+00:00",
+      "status": "UPCOMING",
+      "is_cancelled": false,
+      "is_testing": false,
+      "top_results": null,
+      "sessions": [
+        {
+          "session_key": 92713201,
+          "session_name": "Practice 1",
+          "session_type": "Practice",
+          "date_start": "2027-07-09T11:30:00+00:00"
+        },
+        {
+          "session_key": 92713202,
+          "session_name": "Practice 2",
+          "session_type": "Practice",
+          "date_start": "2027-07-09T15:00:00+00:00"
+        },
+        {
+          "session_key": 92713203,
+          "session_name": "Practice 3",
+          "session_type": "Practice",
+          "date_start": "2027-07-10T10:30:00+00:00"
+        },
+        {
+          "session_key": 92713204,
+          "session_name": "Qualifying",
+          "session_type": "Qualifying",
+          "date_start": "2027-07-10T14:00:00+00:00"
+        },
+        {
+          "session_key": 92713205,
+          "session_name": "Race",
+          "session_type": "Race",
+          "date_start": "2027-07-11T13:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "meeting_key": 1321,
+      "meeting_name": "Belgian Grand Prix",
+      "location": "Spa-Francorchamps",
+      "country_name": "Belgium",
+      "country_code": "be",
+      "circuit_name": "Spa-Francorchamps",
+      "date_start": "2027-07-23T11:30:00+00:00",
+      "date_end": "2027-07-25T15:00:00+00:00",
+      "status": "UPCOMING",
+      "is_cancelled": false,
+      "is_testing": false,
+      "top_results": null,
+      "sessions": [
+        {
+          "session_key": 92713211,
+          "session_name": "Practice 1",
+          "session_type": "Practice",
+          "date_start": "2027-07-23T11:30:00+00:00"
+        },
+        {
+          "session_key": 92713212,
+          "session_name": "Practice 2",
+          "session_type": "Practice",
+          "date_start": "2027-07-23T15:00:00+00:00"
+        },
+        {
+          "session_key": 92713213,
+          "session_name": "Practice 3",
+          "session_type": "Practice",
+          "date_start": "2027-07-24T10:30:00+00:00"
+        },
+        {
+          "session_key": 92713214,
+          "session_name": "Qualifying",
+          "session_type": "Qualifying",
+          "date_start": "2027-07-24T14:00:00+00:00"
+        },
+        {
+          "session_key": 92713215,
+          "session_name": "Race",
+          "session_type": "Race",
+          "date_start": "2027-07-25T13:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "meeting_key": 1322,
+      "meeting_name": "Hungarian Grand Prix",
+      "location": "Budapest",
+      "country_name": "Hungary",
+      "country_code": "hu",
+      "circuit_name": "Hungaroring",
+      "date_start": "2027-07-30T11:30:00+00:00",
+      "date_end": "2027-08-01T15:00:00+00:00",
+      "status": "UPCOMING",
+      "is_cancelled": false,
+      "is_testing": false,
+      "top_results": null,
+      "sessions": [
+        {
+          "session_key": 92713221,
+          "session_name": "Practice 1",
+          "session_type": "Practice",
+          "date_start": "2027-07-30T11:30:00+00:00"
+        },
+        {
+          "session_key": 92713222,
+          "session_name": "Practice 2",
+          "session_type": "Practice",
+          "date_start": "2027-07-30T15:00:00+00:00"
+        },
+        {
+          "session_key": 92713223,
+          "session_name": "Practice 3",
+          "session_type": "Practice",
+          "date_start": "2027-07-31T10:30:00+00:00"
+        },
+        {
+          "session_key": 92713224,
+          "session_name": "Qualifying",
+          "session_type": "Qualifying",
+          "date_start": "2027-07-31T14:00:00+00:00"
+        },
+        {
+          "session_key": 92713225,
+          "session_name": "Race",
+          "session_type": "Race",
+          "date_start": "2027-08-01T13:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "meeting_key": 1323,
+      "meeting_name": "Italian Grand Prix",
+      "location": "Monza",
+      "country_name": "Italy",
+      "country_code": "it",
+      "circuit_name": "Monza",
+      "date_start": "2027-09-03T10:30:00+00:00",
+      "date_end": "2027-09-05T15:00:00+00:00",
+      "status": "UPCOMING",
+      "is_cancelled": false,
+      "is_testing": false,
+      "top_results": null,
+      "sessions": [
+        {
+          "session_key": 92713231,
+          "session_name": "Practice 1",
+          "session_type": "Practice",
+          "date_start": "2027-09-03T10:30:00+00:00"
+        },
+        {
+          "session_key": 92713232,
+          "session_name": "Sprint Qualifying",
+          "session_type": "Qualifying",
+          "date_start": "2027-09-03T14:30:00+00:00"
+        },
+        {
+          "session_key": 92713233,
+          "session_name": "Sprint",
+          "session_type": "Race",
+          "date_start": "2027-09-04T10:00:00+00:00"
+        },
+        {
+          "session_key": 92713234,
+          "session_name": "Qualifying",
+          "session_type": "Qualifying",
+          "date_start": "2027-09-04T14:00:00+00:00"
+        },
+        {
+          "session_key": 92713235,
+          "session_name": "Race",
+          "session_type": "Race",
+          "date_start": "2027-09-05T13:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "meeting_key": 1324,
+      "meeting_name": "Spanish Grand Prix",
+      "location": "Madrid",
+      "country_name": "Spain",
+      "country_code": "es",
+      "circuit_name": "Madring",
+      "date_start": "2027-09-10T11:30:00+00:00",
+      "date_end": "2027-09-12T15:00:00+00:00",
+      "status": "UPCOMING",
+      "is_cancelled": false,
+      "is_testing": false,
+      "top_results": null,
+      "sessions": [
+        {
+          "session_key": 92713241,
+          "session_name": "Practice 1",
+          "session_type": "Practice",
+          "date_start": "2027-09-10T11:30:00+00:00"
+        },
+        {
+          "session_key": 92713242,
+          "session_name": "Practice 2",
+          "session_type": "Practice",
+          "date_start": "2027-09-10T15:00:00+00:00"
+        },
+        {
+          "session_key": 92713243,
+          "session_name": "Practice 3",
+          "session_type": "Practice",
+          "date_start": "2027-09-11T10:30:00+00:00"
+        },
+        {
+          "session_key": 92713244,
+          "session_name": "Qualifying",
+          "session_type": "Qualifying",
+          "date_start": "2027-09-11T14:00:00+00:00"
+        },
+        {
+          "session_key": 92713245,
+          "session_name": "Race",
+          "session_type": "Race",
+          "date_start": "2027-09-12T13:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "meeting_key": 1325,
+      "meeting_name": "Azerbaijan Grand Prix",
+      "location": "Baku",
+      "country_name": "Azerbaijan",
+      "country_code": "az",
+      "circuit_name": "Baku",
+      "date_start": "2027-09-24T08:30:00+00:00",
+      "date_end": "2027-09-26T13:00:00+00:00",
+      "status": "UPCOMING",
+      "is_cancelled": false,
+      "is_testing": false,
+      "top_results": null,
+      "sessions": [
+        {
+          "session_key": 92713251,
+          "session_name": "Practice 1",
+          "session_type": "Practice",
+          "date_start": "2027-09-24T08:30:00+00:00"
+        },
+        {
+          "session_key": 92713252,
+          "session_name": "Practice 2",
+          "session_type": "Practice",
+          "date_start": "2027-09-24T12:00:00+00:00"
+        },
+        {
+          "session_key": 92713253,
+          "session_name": "Practice 3",
+          "session_type": "Practice",
+          "date_start": "2027-09-25T08:30:00+00:00"
+        },
+        {
+          "session_key": 92713254,
+          "session_name": "Qualifying",
+          "session_type": "Qualifying",
+          "date_start": "2027-09-25T12:00:00+00:00"
+        },
+        {
+          "session_key": 92713255,
+          "session_name": "Race",
+          "session_type": "Race",
+          "date_start": "2027-09-26T11:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "meeting_key": 1326,
+      "meeting_name": "Turkish Grand Prix",
+      "location": "Istanbul",
+      "country_name": "Turkey",
+      "country_code": "tu",
+      "circuit_name": "Istanbul",
+      "date_start": "2027-10-01T10:30:00+00:00",
+      "date_end": "2027-10-03T14:00:00+00:00",
+      "status": "UPCOMING",
+      "is_cancelled": false,
+      "is_testing": false,
+      "top_results": null,
+      "sessions": [
+        {
+          "session_key": 92713261,
+          "session_name": "Practice 1",
+          "session_type": "Practice",
+          "date_start": "2027-10-01T10:30:00+00:00"
+        },
+        {
+          "session_key": 92713262,
+          "session_name": "Practice 2",
+          "session_type": "Practice",
+          "date_start": "2027-10-01T14:00:00+00:00"
+        },
+        {
+          "session_key": 92713263,
+          "session_name": "Practice 3",
+          "session_type": "Practice",
+          "date_start": "2027-10-02T09:30:00+00:00"
+        },
+        {
+          "session_key": 92713264,
+          "session_name": "Qualifying",
+          "session_type": "Qualifying",
+          "date_start": "2027-10-02T13:00:00+00:00"
+        },
+        {
+          "session_key": 92713265,
+          "session_name": "Race",
+          "session_type": "Race",
+          "date_start": "2027-10-03T12:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "meeting_key": 1327,
+      "meeting_name": "Singapore Grand Prix",
+      "location": "Marina Bay",
+      "country_name": "Singapore",
+      "country_code": "sg",
+      "circuit_name": "Singapore",
+      "date_start": "2027-10-08T09:30:00+00:00",
+      "date_end": "2027-10-10T14:00:00+00:00",
+      "status": "UPCOMING",
+      "is_cancelled": false,
+      "is_testing": false,
+      "top_results": null,
+      "sessions": [
+        {
+          "session_key": 92713271,
+          "session_name": "Practice 1",
+          "session_type": "Practice",
+          "date_start": "2027-10-08T09:30:00+00:00"
+        },
+        {
+          "session_key": 92713272,
+          "session_name": "Practice 2",
+          "session_type": "Practice",
+          "date_start": "2027-10-08T13:00:00+00:00"
+        },
+        {
+          "session_key": 92713273,
+          "session_name": "Practice 3",
+          "session_type": "Practice",
+          "date_start": "2027-10-09T09:30:00+00:00"
+        },
+        {
+          "session_key": 92713274,
+          "session_name": "Qualifying",
+          "session_type": "Qualifying",
+          "date_start": "2027-10-09T13:00:00+00:00"
+        },
+        {
+          "session_key": 92713275,
+          "session_name": "Race",
+          "session_type": "Race",
+          "date_start": "2027-10-10T12:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "meeting_key": 1328,
+      "meeting_name": "United States Grand Prix",
+      "location": "Austin",
+      "country_name": "United States",
+      "country_code": "us",
+      "circuit_name": "Austin",
+      "date_start": "2027-10-22T17:30:00+00:00",
+      "date_end": "2027-10-24T22:00:00+00:00",
+      "status": "UPCOMING",
+      "is_cancelled": false,
+      "is_testing": false,
+      "top_results": null,
+      "sessions": [
+        {
+          "session_key": 92713281,
+          "session_name": "Practice 1",
+          "session_type": "Practice",
+          "date_start": "2027-10-22T17:30:00+00:00"
+        },
+        {
+          "session_key": 92713282,
+          "session_name": "Practice 2",
+          "session_type": "Practice",
+          "date_start": "2027-10-22T21:00:00+00:00"
+        },
+        {
+          "session_key": 92713283,
+          "session_name": "Practice 3",
+          "session_type": "Practice",
+          "date_start": "2027-10-23T17:30:00+00:00"
+        },
+        {
+          "session_key": 92713284,
+          "session_name": "Qualifying",
+          "session_type": "Qualifying",
+          "date_start": "2027-10-23T21:00:00+00:00"
+        },
+        {
+          "session_key": 92713285,
+          "session_name": "Race",
+          "session_type": "Race",
+          "date_start": "2027-10-24T20:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "meeting_key": 1329,
+      "meeting_name": "Mexican Grand Prix",
+      "location": "Mexico City",
+      "country_name": "Mexico",
+      "country_code": "mx",
+      "circuit_name": "Mexico City",
+      "date_start": "2027-10-29T17:30:00+00:00",
+      "date_end": "2027-10-31T22:00:00+00:00",
+      "status": "UPCOMING",
+      "is_cancelled": false,
+      "is_testing": false,
+      "top_results": null,
+      "sessions": [
+        {
+          "session_key": 92713291,
+          "session_name": "Practice 1",
+          "session_type": "Practice",
+          "date_start": "2027-10-29T17:30:00+00:00"
+        },
+        {
+          "session_key": 92713292,
+          "session_name": "Practice 2",
+          "session_type": "Practice",
+          "date_start": "2027-10-29T21:00:00+00:00"
+        },
+        {
+          "session_key": 92713293,
+          "session_name": "Practice 3",
+          "session_type": "Practice",
+          "date_start": "2027-10-30T17:30:00+00:00"
+        },
+        {
+          "session_key": 92713294,
+          "session_name": "Qualifying",
+          "session_type": "Qualifying",
+          "date_start": "2027-10-30T21:00:00+00:00"
+        },
+        {
+          "session_key": 92713295,
+          "session_name": "Race",
+          "session_type": "Race",
+          "date_start": "2027-10-31T20:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "meeting_key": 1330,
+      "meeting_name": "São Paulo Grand Prix",
+      "location": "São Paulo",
+      "country_name": "Brazil",
+      "country_code": "br",
+      "circuit_name": "Interlagos",
+      "date_start": "2027-11-05T14:30:00+00:00",
+      "date_end": "2027-11-07T19:00:00+00:00",
+      "status": "UPCOMING",
+      "is_cancelled": false,
+      "is_testing": false,
+      "top_results": null,
+      "sessions": [
+        {
+          "session_key": 92713301,
+          "session_name": "Practice 1",
+          "session_type": "Practice",
+          "date_start": "2027-11-05T14:30:00+00:00"
+        },
+        {
+          "session_key": 92713302,
+          "session_name": "Sprint Qualifying",
+          "session_type": "Qualifying",
+          "date_start": "2027-11-05T18:30:00+00:00"
+        },
+        {
+          "session_key": 92713303,
+          "session_name": "Sprint",
+          "session_type": "Race",
+          "date_start": "2027-11-06T14:00:00+00:00"
+        },
+        {
+          "session_key": 92713304,
+          "session_name": "Qualifying",
+          "session_type": "Qualifying",
+          "date_start": "2027-11-06T18:00:00+00:00"
+        },
+        {
+          "session_key": 92713305,
+          "session_name": "Race",
+          "session_type": "Race",
+          "date_start": "2027-11-07T17:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "meeting_key": 1331,
+      "meeting_name": "Las Vegas Grand Prix",
+      "location": "Las Vegas",
+      "country_name": "United States",
+      "country_code": "us",
+      "circuit_name": "Las Vegas",
+      "date_start": "2027-11-19T00:30:00+00:00",
+      "date_end": "2027-11-21T06:00:00+00:00",
+      "status": "UPCOMING",
+      "is_cancelled": false,
+      "is_testing": false,
+      "top_results": null,
+      "sessions": [
+        {
+          "session_key": 92713311,
+          "session_name": "Practice 1",
+          "session_type": "Practice",
+          "date_start": "2027-11-19T00:30:00+00:00"
+        },
+        {
+          "session_key": 92713312,
+          "session_name": "Practice 2",
+          "session_type": "Practice",
+          "date_start": "2027-11-19T04:00:00+00:00"
+        },
+        {
+          "session_key": 92713313,
+          "session_name": "Practice 3",
+          "session_type": "Practice",
+          "date_start": "2027-11-20T00:30:00+00:00"
+        },
+        {
+          "session_key": 92713314,
+          "session_name": "Qualifying",
+          "session_type": "Qualifying",
+          "date_start": "2027-11-20T04:00:00+00:00"
+        },
+        {
+          "session_key": 92713315,
+          "session_name": "Race",
+          "session_type": "Race",
+          "date_start": "2027-11-21T04:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "meeting_key": 1332,
+      "meeting_name": "Qatar Grand Prix",
+      "location": "Lusail",
+      "country_name": "Qatar",
+      "country_code": "qa",
+      "circuit_name": "Lusail",
+      "date_start": "2027-12-03T13:30:00+00:00",
+      "date_end": "2027-12-05T18:00:00+00:00",
+      "status": "UPCOMING",
+      "is_cancelled": false,
+      "is_testing": false,
+      "top_results": null,
+      "sessions": [
+        {
+          "session_key": 92713321,
+          "session_name": "Practice 1",
+          "session_type": "Practice",
+          "date_start": "2027-12-03T13:30:00+00:00"
+        },
+        {
+          "session_key": 92713322,
+          "session_name": "Sprint Qualifying",
+          "session_type": "Qualifying",
+          "date_start": "2027-12-03T17:30:00+00:00"
+        },
+        {
+          "session_key": 92713323,
+          "session_name": "Sprint",
+          "session_type": "Race",
+          "date_start": "2027-12-04T14:00:00+00:00"
+        },
+        {
+          "session_key": 92713324,
+          "session_name": "Qualifying",
+          "session_type": "Qualifying",
+          "date_start": "2027-12-04T18:00:00+00:00"
+        },
+        {
+          "session_key": 92713325,
+          "session_name": "Race",
+          "session_type": "Race",
+          "date_start": "2027-12-05T16:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "meeting_key": 1333,
+      "meeting_name": "Abu Dhabi Grand Prix",
+      "location": "Yas Marina",
+      "country_name": "United Arab Emirates",
+      "country_code": "ae",
+      "circuit_name": "Yas Marina Circuit",
+      "date_start": "2027-12-10T09:30:00+00:00",
+      "date_end": "2027-12-12T15:00:00+00:00",
+      "status": "UPCOMING",
+      "is_cancelled": false,
+      "is_testing": false,
+      "top_results": null,
+      "sessions": [
+        {
+          "session_key": 92713331,
+          "session_name": "Practice 1",
+          "session_type": "Practice",
+          "date_start": "2027-12-10T09:30:00+00:00"
+        },
+        {
+          "session_key": 92713332,
+          "session_name": "Sprint Qualifying",
+          "session_type": "Qualifying",
+          "date_start": "2027-12-10T13:30:00+00:00"
+        },
+        {
+          "session_key": 92713333,
+          "session_name": "Sprint",
+          "session_type": "Race",
+          "date_start": "2027-12-11T10:00:00+00:00"
+        },
+        {
+          "session_key": 92713334,
+          "session_name": "Qualifying",
+          "session_type": "Qualifying",
+          "date_start": "2027-12-11T14:00:00+00:00"
+        },
+        {
+          "session_key": 92713335,
+          "session_name": "Race",
+          "session_type": "Race",
+          "date_start": "2027-12-12T13:00:00+00:00"
+        }
+      ]
+    }
+  ]
+}
