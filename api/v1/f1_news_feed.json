@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "last_updated": "2027-01-01T05:31:14.767053Z",
+    "last_updated": "2027-01-01T06:01:32.449151Z",
     "total_news": 22
   },
   "news": [
@@ -194,13 +194,13 @@
       "published_at": 1798629488000
     },
     {
-      "id": "https://www.bbc.co.uk/iplayer/episode/m0035ykc?at_mid=TeeI7uUiLi&at_campaign=The_Secret_Genius_of_The_Traitors&at_medium=display_ad&at_campaign_type=owned&at_nation=NET&at_audience_id=SS&at_product=iplayer&at_brand=m0035ykc&at_ptr_name=bbc&at_ptr_type=media&at_format=image&at_objective=consumption&at_link_title=The_Secret_Genius_of_The_Traitors&at_bbc_team=BBC",
-      "title": "The hidden psychology behind The Traitors' twists and betrayals",
-      "snippet": "Professor Hannah Fry goes behind the scenes to reveal the science driving every dramatic curveball",
-      "link": "https://www.bbc.co.uk/iplayer/episode/m0035ykc?at_mid=TeeI7uUiLi&at_campaign=The_Secret_Genius_of_The_Traitors&at_medium=display_ad&at_campaign_type=owned&at_nation=NET&at_audience_id=SS&at_product=iplayer&at_brand=m0035ykc&at_ptr_name=bbc&at_ptr_type=media&at_format=image&at_objective=consumption&at_link_title=The_Secret_Genius_of_The_Traitors&at_bbc_team=BBC",
+      "id": "https://www.bbc.co.uk/sport/formula1/articles/c9y7rrpyyzlmo?at_medium=RSS&at_campaign=rss",
+      "title": "From dream debut to Vegas heartbreak - Lindblad's first F1 season",
+      "snippet": "Arvid Lindblad reflects on the highs and lows of his debut Formula 1 season, from an emotional first race in Melbourne to a painful mistake in Las Vegas.",
+      "link": "https://www.bbc.co.uk/sport/formula1/articles/c9y7rrpyyzlmo?at_medium=RSS&at_campaign=rss",
       "source_name": "BBC Sport",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3fc6/live/ee096fe0-fab0-11f1-b462-6bbda1ac84cb.jpg",
-      "published_at": 1798610400000
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/07e0/live/7afdc2d0-fa29-11f1-89f2-4ff09550d950.jpg",
+      "published_at": 1798534770000
     }
   ]
 }
