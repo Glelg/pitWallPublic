@@ -1,9 +1,18 @@
 {
   "metadata": {
-    "last_updated": "2027-01-01T11:01:32.695489Z",
+    "last_updated": "2027-01-01T11:31:21.292662Z",
     "total_news": 22
   },
   "news": [
+    {
+      "id": "https://www.motorsport.com/f1/news/f1-2026-recap-red-bull-recovers-from-tough-start-to-earn-2027-favourites-tag/10884391/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "title": "F1 2026 recap: Red Bull recovers from \"tough\" start to earn 2027 favourites tag",
+      "snippet": "Red Bull knew it was in for a ride when star driver Max Verstappen delivered a scathing review of the 2026 Formula 1 regulations during pre-season testing. “To drive, not a lot of fun to be honest,” he said in Bahrain. “I would say the right word is management. It’s not very Formula 1-like. It feels a bit more like Formula E on steroids.”The four-time world champion put it bluntly ...Keep reading",
+      "link": "https://www.motorsport.com/f1/news/f1-2026-recap-red-bull-recovers-from-tough-start-to-earn-2027-favourites-tag/10884391/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "source_name": "Motorsport",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/2dEo4aDY/s6/verstappen-at-abu-dhabi-3.jpg",
+      "published_at": 1798801300000
+    },
     {
       "id": "https://www.autosport.com/f1/news/the-dream-max-verstappen-shared-with-dietrich-mateschitz-and-why-he-may-never-drive-for-ferrari/10885820/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
       "title": "Verstappen on the dream he shared with Mateschitz and why he may never drive for Ferrari",
@@ -77,12 +86,12 @@
       "published_at": 1798719875000
     },
     {
-      "id": "https://www.motorsport.com/f1/news/how-red-bull-made-major-strides-with-its-f1-engine-in-2026-without-aduo-upgrades/10885659/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "title": "How Red Bull made major strides with its F1 engine in 2026 without ADUO upgrades",
+      "id": "https://www.autosport.com/f1/news/how-red-bull-made-major-strides-with-its-f1-engine-without-aduo-upgrades/10885705/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "title": "How Red Bull made major strides with its F1 engine without ADUO upgrades",
       "snippet": "There was considerable surprise when the outcome of the first ADUO period (Additional Development and Upgrade Opportunities) filtered through the Formula 1 paddock in Monaco. It was Red Bull rather than Mercedes that had been ranked highest by the FIA – partly because only the internal combustion engine was assessed rather than the entire power unit.Toto Wolff subsequently acknowledged that ...Keep reading",
-      "link": "https://www.motorsport.com/f1/news/how-red-bull-made-major-strides-with-its-f1-engine-in-2026-without-aduo-upgrades/10885659/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "source_name": "Motorsport",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/6lmAxw80/s6/max-verstappen-red-bull-racing-3.jpg",
+      "link": "https://www.autosport.com/f1/news/how-red-bull-made-major-strides-with-its-f1-engine-without-aduo-upgrades/10885705/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "source_name": "Autosport",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/Y9lLDxL2/s6/max-verstappen-red-bull-racing-4.jpg",
       "published_at": 1798718403000
     },
     {
@@ -192,15 +201,6 @@
       "source_name": "Motorsport",
       "image_url": "https://cdn-1.motorsport.com/images/amp/0Lde97P0/s6/franco-colapinto-alpine.jpg",
       "published_at": 1798635603000
-    },
-    {
-      "id": "https://www.motorsport.com/f1/news/michael-schumachers-bugatti-eb110-super-sport-heads-to-auction-with-seven-figure-estimate/10885574/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "title": "Michael Schumacher’s Bugatti EB110 Super Sport heads to auction with seven-figure estimate",
-      "snippet": "Seven-time Formula 1 champion Michael Schumacher’s Bugatti EB110 Super Sport is set to go under the hammer in Paris, with an estimate of €7-8 million.The 1994 car, which is in Giallo Bugatti yellow with a dark blue interior, will be offered by RM Sotheby’s at its Paris sale on 3 February, held at the Louvre Palace. It has covered just 6,047km (3,758 miles) from new, and has recently been ...Keep reading",
-      "link": "https://www.motorsport.com/f1/news/michael-schumachers-bugatti-eb110-super-sport-heads-to-auction-with-seven-figure-estimate/10885574/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "source_name": "Motorsport",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/YXyKrp76/s6/cc892a21eb67d1f184b1ba0fcfb5d7-a10885574-b708-2.jpg",
-      "published_at": 1798631270000
     }
   ]
 }
