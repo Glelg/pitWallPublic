@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "last_updated": "2027-01-02T05:31:15.619970Z",
+    "last_updated": "2027-01-02T06:01:34.032634Z",
     "total_news": 22
   },
   "news": [
@@ -95,15 +95,6 @@
       "published_at": 1798732803000
     },
     {
-      "id": "https://www.motorsport.com/f1/news/max-verstappen-reveals-what-stopped-him-from-f1-exit-in-2026/10885739/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "title": "Max Verstappen reveals what stopped him from F1 exit in 2026",
-      "snippet": "Four-time Formula 1 champion Max Verstappen has revealed that racing on the Nordschleife helped keep him in F1 during the opening months of 2026.Verstappen made the admission in To The Max, an end-of-season interview with Allard Kalff that Viaplay released on 31 December. Speaking in Dutch, Verstappen was asked when he had stopped thinking about the championship, according to excerpts ...Keep reading",
-      "link": "https://www.motorsport.com/f1/news/max-verstappen-reveals-what-stopped-him-from-f1-exit-in-2026/10885739/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "source_name": "Motorsport",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/2GdKqdoY/s6/max-verstappen-red-bull-racing-a10885739-b707-2.jpg",
-      "published_at": 1798725604000
-    },
-    {
       "id": "https://www.bbc.co.uk/sport/formula1/articles/ck9d7800ej48o?at_medium=RSS&at_campaign=rss",
       "title": "FIA rejects McLaren bid to overturn Norris penalty",
       "snippet": "F1's governing body rejects McLaren's attempt to overturn a penalty for Lando Norris in Abu Dhabi that cost them third place in the constructors' championship.",
@@ -147,6 +138,15 @@
       "source_name": "Autosport",
       "image_url": "https://cdn-1.motorsport.com/images/amp/63Qa3m72/s6/lewis-hamilton-ferrari-max-ver.jpg",
       "published_at": 1797235885000
+    },
+    {
+      "id": "https://www.motorsport.com/f1/news/max-verstappen-reveals-what-stopped-him-from-f1-exit-in-2026/10885739/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "title": "Max Verstappen reveals what stopped him from F1 exit in 2026",
+      "snippet": "Four-time Formula 1 champion Max Verstappen has revealed that racing on the Nordschleife helped keep him in F1 during the opening months of 2026.Verstappen made the admission in To The Max, an end-of-season interview with Allard Kalff that Viaplay released on 31 December. Speaking in Dutch, Verstappen was asked when he had stopped thinking about the championship, according to excerpts ...Keep reading",
+      "link": "https://www.motorsport.com/f1/news/max-verstappen-reveals-what-stopped-him-from-f1-exit-in-2026/10885739/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "source_name": "Motorsport",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/2GdKqdoY/s6/max-verstappen-red-bull-racing-a10885739-b707-2.jpg",
+      "published_at": 1798725604000
     },
     {
       "id": "https://www.motorsport.com/f1/news/f1-power-units-in-2026-the-striking-differences-between-manufacturers/10885711/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
