@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "last_updated": "2027-01-02T12:01:27.432460Z",
+    "last_updated": "2027-01-02T12:31:19.358161Z",
     "total_news": 22
   },
   "news": [
@@ -176,15 +176,6 @@
       "published_at": 1798723805000
     },
     {
-      "id": "https://www.motorsport.com/f1/news/legos-new-f1-collectors-pack-puts-the-whole-2026-grid-in-one-box/10885734/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "title": "LEGO’s new F1 collector’s pack puts the whole 2026 grid in one box",
-      "snippet": "LEGO has announced a new Speed Champions F1 Collector’s Pack, which features every car and every driver from the 2026 Formula 1 grid.The LEGO Speed Champions F1 Collector’s Pack has appeared on Amazon’s US store, which lists it as an Amazon exclusive with 2,331 pieces, 11 car builds and 22 driver minifigures. It is rated 18+ and comes with an exclusive poster.Inside are the 11 Speed ...Keep reading",
-      "link": "https://www.motorsport.com/f1/news/legos-new-f1-collectors-pack-puts-the-whole-2026-grid-in-one-box/10885734/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "source_name": "Motorsport",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/2jEAkX90/s6/lego-speed-champions-a10885734-b708-2.jpg",
-      "published_at": 1798719875000
-    },
-    {
       "id": "https://www.bbc.co.uk/sport/formula1/articles/c9y7rrpyyzlmo?at_medium=RSS&at_campaign=rss",
       "title": "From dream debut to Vegas heartbreak - Lindblad's first F1 season",
       "snippet": "Arvid Lindblad reflects on the highs and lows of his debut Formula 1 season, from an emotional first race in Melbourne to a painful mistake in Las Vegas.",
@@ -201,6 +192,15 @@
       "source_name": "BBC Sport",
       "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f6c0/live/a41f46d0-0202-11f2-a9ee-63164e9a10c6.jpg",
       "published_at": 1798475132000
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/formula1/articles/cm5y11jj84zyo?at_medium=RSS&at_campaign=rss",
+      "title": "From caravans to Las Vegas - Palmowski's road to F1 Academy glory",
+      "snippet": "After winning the F1 Academy title, Alisha Palmowski is preparing to compete at the Race of Champions, an event she once watched as a young fan.",
+      "link": "https://www.bbc.co.uk/sport/formula1/articles/cm5y11jj84zyo?at_medium=RSS&at_campaign=rss",
+      "source_name": "BBC Sport",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b46d/live/98565230-fde8-11f1-aeca-836e7cd560a6.jpg",
+      "published_at": 1798271679000
     }
   ]
 }
