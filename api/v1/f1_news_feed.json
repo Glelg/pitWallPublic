@@ -1,9 +1,18 @@
 {
   "metadata": {
-    "last_updated": "2027-01-02T01:01:28.401410Z",
+    "last_updated": "2027-01-02T01:31:22.533957Z",
     "total_news": 22
   },
   "news": [
+    {
+      "id": "https://www.motorsport.com/f1/news/charles-leclerc-opens-up-on-racing-childhood-hero-lewis-hamilton-and-why-support-ferrari-first-matt/10885865/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "title": "Charles Leclerc opens up on racing childhood inspiration Lewis Hamilton at Ferrari",
+      "snippet": "Sharing a Ferrari garage with a seven-time world champion was always going to test even the calmest partnership.After a bruising second season alongside Lewis Hamilton, Charles Leclerc is drawing a clear line between fierce internal competition and the badge on both cars.In a Sky Sport F1 interview, Leclerc reflected on racing beside a driver whose dominance defined his own junior years ...Keep reading",
+      "link": "https://www.motorsport.com/f1/news/charles-leclerc-opens-up-on-racing-childhood-hero-lewis-hamilton-and-why-support-ferrari-first-matt/10885865/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "source_name": "Motorsport",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/6AlvmAwY/s6/charles-leclerc-ferrari-lewis-a10885865-b704-2.jpg",
+      "published_at": 1798851602000
+    },
     {
       "id": "https://www.motorsport.com/f1/news/how-winning-the-f1-title-early-affected-kimi-antonellis-focus/10885916/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
       "title": "How winning the F1 title early affected Kimi Antonelli's focus",
@@ -149,15 +158,6 @@
       "published_at": 1798710833000
     },
     {
-      "id": "https://www.motorsport.com/f1/news/f1-2026-recap-mclarens-title-defence-falls-flat-in-a-season-of-contrasts/10884639/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "title": "F1 2026 recap: McLaren’s title defence falls flat in a season of contrasts",
-      "snippet": "For a team that effectively made one race start across its two cars for the opening two rounds, McLaren ending the year with three grand prix wins, one sprint win and nine further podiums was a turnaround to be proud of. Yet, in Abu Dhabi when it missed out on third to Red Bull in the FIA stewards' room, it felt flat.A season-long slog against Max Verstappen and Red Bull in 2025 put McLaren ...Keep reading",
-      "link": "https://www.motorsport.com/f1/news/f1-2026-recap-mclarens-title-defence-falls-flat-in-a-season-of-contrasts/10884639/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "source_name": "Motorsport",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/2GdK19KY/s6/lando-norris-mclaren.jpg",
-      "published_at": 1798708386000
-    },
-    {
       "id": "https://www.bbc.co.uk/sport/formula1/articles/ck9d7800ej48o?at_medium=RSS&at_campaign=rss",
       "title": "FIA rejects McLaren bid to overturn Norris penalty",
       "snippet": "F1's governing body rejects McLaren's attempt to overturn a penalty for Lando Norris in Abu Dhabi that cost them third place in the constructors' championship.",
@@ -194,13 +194,13 @@
       "published_at": 1797235885000
     },
     {
-      "id": "https://www.skysports.com/football/news/12433/13627820/sport-in-2027-premier-league-f1-ryder-cup-rugby-world-cup-the-ashes-pdc-darts-super-league-and-more",
-      "title": "What unmissable sporting moments are coming up in 2027?",
-      "snippet": "2027 promises to be one of the biggest sporting years yet! Can Team Europe defend the Ryder Cup, will Arsenal win back-to-back Premier Legue titles, and who will be crowned Formula 1 World Champion? Here are the top storylines to follow&#8230;",
-      "link": "https://www.skysports.com/football/news/12433/13627820/sport-in-2027-premier-league-f1-ryder-cup-rugby-world-cup-the-ashes-pdc-darts-super-league-and-more",
-      "source_name": "Sky Sports",
-      "image_url": "https://e0.365dm.com/26/12/1920x1080/skysports-eoy-eoy-2026-golf_7444033.jpg?20261229220915",
-      "published_at": 1798700400000
+      "id": "https://www.motorsport.com/f1/news/f1-2026-recap-mclarens-title-defence-falls-flat-in-a-season-of-contrasts/10884639/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "title": "F1 2026 recap: McLaren’s title defence falls flat in a season of contrasts",
+      "snippet": "For a team that effectively made one race start across its two cars for the opening two rounds, McLaren ending the year with three grand prix wins, one sprint win and nine further podiums was a turnaround to be proud of. Yet, in Abu Dhabi when it missed out on third to Red Bull in the FIA stewards' room, it felt flat.A season-long slog against Max Verstappen and Red Bull in 2025 put McLaren ...Keep reading",
+      "link": "https://www.motorsport.com/f1/news/f1-2026-recap-mclarens-title-defence-falls-flat-in-a-season-of-contrasts/10884639/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "source_name": "Motorsport",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/2GdK19KY/s6/lando-norris-mclaren.jpg",
+      "published_at": 1798708386000
     }
   ]
 }
