@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "last_updated": "2027-01-02T09:01:22.979220Z",
+    "last_updated": "2027-01-02T09:31:12.001038Z",
     "year": 2027,
     "total_meetings": 25
   },
@@ -48,7 +48,7 @@
     {
       "meeting_key": 1310,
       "meeting_name": "Bahrain Grand Prix",
-      "location": "Bahrain",
+      "location": "Sakhir",
       "country_name": "Bahrain",
       "country_code": "bh",
       "circuit_name": "Sakhir",
@@ -278,7 +278,7 @@
     {
       "meeting_key": 1315,
       "meeting_name": "Miami Grand Prix",
-      "location": "Miami Gardens",
+      "location": "Miami",
       "country_name": "United States",
       "country_code": "us",
       "circuit_name": "Miami",
@@ -921,7 +921,7 @@
     },
     {
       "meeting_key": 1329,
-      "meeting_name": "Mexican Grand Prix",
+      "meeting_name": "Mexico City Grand Prix",
       "location": "Mexico City",
       "country_name": "Mexico",
       "country_code": "mx",
@@ -1106,7 +1106,7 @@
     {
       "meeting_key": 1333,
       "meeting_name": "Abu Dhabi Grand Prix",
-      "location": "Yas Marina",
+      "location": "Yas Island",
       "country_name": "United Arab Emirates",
       "country_code": "ae",
       "circuit_name": "Yas Marina Circuit",
